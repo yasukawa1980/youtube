@@ -33,7 +33,7 @@ assert len(title_ja) <= 100 and len(title_en) <= 100
 tags_hash = '#勉強用BGM #作業用BGM #集中BGM'
 desc_ja = ('25分の作業と5分の休憩を6回。3時間ぶんのポモドーロです。\n'
            'まだ暗い冬の朝4時、窓辺の机で勉強をはじめて、夜が明けるまで。\n\n'
-           '画面の左上に残り時間を出しています。\n'
+           '画面の上の隅に残り時間を出しています。\n'
            '作業の25分はLo-fiのビート、休憩の5分はビートのない静かな曲に変わります。\n'
            '切り替わりには小さなチャイムが鳴ります（休憩へは下がる2音、作業へは上がる2音）。\n\n'
            'ハープ、チェレスタ、ファゴット、マンドリン、ハンマーダルシマー、ハーモニウム。\n'
@@ -45,7 +45,7 @@ desc_ja = ('25分の作業と5分の休憩を6回。3時間ぶんのポモドー
            '── 章 ──\n' + '\n'.join(ch_ja) + '\n\n' + tags_hash)
 desc_en = ('Six rounds of 25 minutes of focus and 5 minutes of rest — a three-hour Pomodoro session.\n'
            'Starting at a desk by the window at 4 a.m. on a dark winter morning, studying until the sun comes up.\n\n'
-           'A countdown timer is shown in the upper left.\n'
+           'A countdown timer is shown in the top corner.\n'
            'Focus rounds play lo-fi beats; breaks switch to quiet, beatless music.\n'
            'A soft chime marks each change (two falling notes into a break, two rising notes back to focus).\n\n'
            'Harp, celesta, bassoon, mandolin, hammered dulcimer and harmonium — the tracks rotate between different lead instruments.\n'

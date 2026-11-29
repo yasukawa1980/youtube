@@ -45,6 +45,7 @@ def plan():
         if a['監視'].get('Saxophone', 0) >= 0.1: why[n] = f"サックスの反応 {a['監視']['Saxophone']}（IRO24で使った楽器）"; continue
         if q['途中無音秒'] >= 2: why[n] = f"途中の無音 {q['途中無音秒']}秒"; continue
         if n[0] in 'ABCDEF' and not (200 <= q['秒'] <= 300): why[n] = f"長さ {q['秒']}秒"; continue
+        if n[0] in 'GH' and q['秒'] < 305: why[n] = f"休憩には短い {q['秒']}秒"; continue
         if q['最後1秒dB'] > TAIL_DB: tail.add(n)
         ok.setdefault(n[0], []).append(n)
     for k in ok: ok[k].sort(key=lambda n: AST['iro26_' + n]['人声の最大'])
