@@ -1,6 +1,6 @@
 # Quiet Origins 第17話「古代エジプト人は猫を崇拝していたのか」：テーマ設計と台本 v02（2026-11-30 Claude）
 
-管理ID：`wom17`（神話シリーズ第17話。エピソードのフォルダは制作依頼のときに `episodes/EP017_SacredCats/` を作る）。状態：**v01は本人了承（2026-11-30「推奨どおりでOK」：題材はエジプトの猫・点検型、題は案A *Did Ancient Egyptians Really Worship Cats?*、公開12/8（火）18:00（遅れたら12/11）、依頼をCodexへ）。史実はCodexが照合済み（11/30、コミット af62e3a）→ **台本v02に反映（11/30 Claude・本人確認待ち）**。[素材探し・原典照合の依頼](wom17_素材探し依頼_20261130.md)をCodexへ渡す。音声・映像は未制作。
+管理ID：`wom17`（神話シリーズ第17話。エピソードのフォルダは制作依頼のときに `episodes/EP017_SacredCats/` を作る）。状態：**v01は本人了承（2026-11-30「推奨どおりでOK」：題材はエジプトの猫・点検型、題は案A *Did Ancient Egyptians Really Worship Cats?*、公開12/8（火）18:00（遅れたら12/11）、依頼をCodexへ）。史実はCodexが照合済み（11/30、コミット af62e3a）→ **台本v02に反映（11/30 Claude）**。**v02は本人承認（11/30「v02で進める」：下の本人確認の1〜4）**→ [制作依頼](wom17_制作依頼_20261130.md)をCodexへ。[素材探し・原典照合の依頼](wom17_素材探し依頼_20261130.md)をCodexへ渡す。音声・映像は未制作。
 
 - 本人（11/30）「QO第17話の作成をお願いします」。題材は柱を決めずにその都度選ぶ（11/27本人決定）ため、Claudeが選んだ。
 - 公開は **12/8（火）18:00** の予定（QOの本編は火・金18時）。間に合わなければ 12/11（金）18:00。
@@ -75,7 +75,7 @@ v01の本文は git の履歴（コミット bca2e96）に残っている。Code
 | P12 | 「1890年に墓地が掘り出され、19トン、大半が畑にまかれた」 | 発見は**1888年夏**（1889年のコンウェイの記事）。**1890年2月**、推定19トン半の積み荷がリバプールで競売、その多くが肥料の原料として売られた。畑にまいた量は言わない |
 | P13 | 「暴力にまで及んだ」「おびただしい数」 | 照合に合わせて言い方をそろえた |
 
-- 尺（v02）：**英語768語・日本語1,859字**（11/30に数えた値。P01〜P14）。第12話の話速なら**約6分25秒**の見込み。
+- 尺（v02）：**英語768語・日本語1,859字**（11/30に数えた値。P01〜P15。v02承認時にP14の結びとクレジットを分けて15区間にした。文は同じ）。第12話の話速なら**約6分25秒**の見込み。
 - 題は案A *Did Ancient Egyptians Really Worship Cats?* のまま（本人了承）。案Bの「何百万」は照合で確かめられなかったので、使わない。
 
 ## サムネ（v02）
@@ -103,7 +103,8 @@ v01の本文は git の履歴（コミット bca2e96）に残っている。Code
 | P11 | C13-A（サッカラを望むナイル、1846）→ C06-A（猫のミイラ）→ C07-A（親猫と子猫を載せた容器） | — |
 | P12 | C13-B（ベニ・ハサンの岩窟墓の入口、1847）→ C08-B（コンウェイ p.253）→ C08-C・C08-D（1890年4月の記事 pp.88–89） | — |
 | P13 | 点検カード3枚の全体（素材なし） | — |
-| P14 | C17-B（ナイルの夕景、1847）＋終わりのカード | — |
+| P14 | C17-B（ナイルの夕景、1847） | — |
+| P15 | 終わりのカード（credits） | — |
 
 - 画面の注記：P03のC02-Aに `Sakhmet, a lion-headed goddess`。P11のC06-Aは包帯の外形だけで、寄りは顔の布まで。C11-Aは館が「大幅な復元を伴う模写」としているので、出典の欄に書く。
 
@@ -149,7 +150,9 @@ v01の本文は git の履歴（コミット bca2e96）に残っている。Code
 
 **P13** So, did the ancient Egyptians worship cats? They worshipped gods who could take the shape of a cat. They protected cats fiercely, and at least once, a crowd killed for one. And they honored the goddess by offering her cats, in very large numbers. Love and sacrifice lived side by side.
 
-**P14** Every story has an origin. Sometimes, reverence and loss share the same tomb. This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching.
+**P14** Every story has an origin. Sometimes, reverence and loss share the same tomb.
+
+**P15** This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching.
 
 ## 台本（日本語）v02
 
@@ -179,7 +182,9 @@ v01の本文は git の履歴（コミット bca2e96）に残っている。Code
 
 **P13** では、古代エジプトの人々は猫を崇拝していたのでしょうか。崇めたのは、猫の姿をとる神々でした。猫を激しく守り、少なくとも一度は、群衆が猫のために人を殺しました。そして女神を敬うために、たいへんな数の猫を捧げました。愛情と犠牲が、すぐ隣り合っていたのです。
 
-**P14** すべての物語には、はじまりがあります。ときには、敬う心と失われた命が、同じ墓に眠っています。この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。
+**P14** すべての物語には、はじまりがあります。ときには、敬う心と失われた命が、同じ墓に眠っています。
+
+**P15** この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。
 
 ## ショートの見出し案（v02）
 
