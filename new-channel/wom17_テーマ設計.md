@@ -1,6 +1,6 @@
-# Quiet Origins 第17話「古代エジプト人は猫を崇拝していたのか」：テーマ設計と台本 v01（2026-11-30 Claude）
+# Quiet Origins 第17話「古代エジプト人は猫を崇拝していたのか」：テーマ設計と台本 v02（2026-11-30 Claude）
 
-管理ID：`wom17`（神話シリーズ第17話。エピソードのフォルダは制作依頼のときに `episodes/EP017_SacredCats/` を作る）。状態：**v01は本人了承（2026-11-30「推奨どおりでOK」：題材はエジプトの猫・点検型、題は案A *Did Ancient Egyptians Really Worship Cats?*、公開12/8（火）18:00（遅れたら12/11）、依頼をCodexへ）。下の史実はClaudeの知識による下調べで、未照合。** [素材探し・原典照合の依頼](wom17_素材探し依頼_20261130.md)をCodexへ渡す。音声・映像は未制作。
+管理ID：`wom17`（神話シリーズ第17話。エピソードのフォルダは制作依頼のときに `episodes/EP017_SacredCats/` を作る）。状態：**v01は本人了承（2026-11-30「推奨どおりでOK」：題材はエジプトの猫・点検型、題は案A *Did Ancient Egyptians Really Worship Cats?*、公開12/8（火）18:00（遅れたら12/11）、依頼をCodexへ）。史実はCodexが照合済み（11/30、コミット af62e3a）→ **台本v02に反映（11/30 Claude・本人確認待ち）**。[素材探し・原典照合の依頼](wom17_素材探し依頼_20261130.md)をCodexへ渡す。音声・映像は未制作。
 
 - 本人（11/30）「QO第17話の作成をお願いします」。題材は柱を決めずにその都度選ぶ（11/27本人決定）ため、Claudeが選んだ。
 - 公開は **12/8（火）18:00** の予定（QOの本編は火・金18時）。間に合わなければ 12/11（金）18:00。
@@ -58,32 +58,56 @@
 - 第1話アヌビス・第6話スフィンクス・第8話ツタンカーメンの呪い・第11話心臓の計量で使ったエジプトの作品は使わない。
 - **読み**：Bastet、Bubastis、Herodotus、Histories、Diodorus of Sicily（Diodorus Siculus）、Ptolemy、Ra、Apep（Apophis）、Book of the Dead、Thutmose、Ta-miu、miw、Saqqara、Beni Hasan、Liverpool。日本語は、バステト、ブバスティス、ヘロドトス、シケリアのディオドロス、プトレマイオス、ラー、アポピス、『死者の書』、トトメス、タ・ミウ、ミウ、サッカラ、ベニ・ハサン、リバプール。
 
-## サムネ案
+## 台本 v02 で変えたこと（2026-11-30 Claude・Codexの[原典照合](research/wom17_原典訳文_20261130.md)と[素材候補](wom17_素材候補_20261130.md)を反映）
 
-- **A（推奨）**：古代エジプトの青銅の座る猫の像（カラー、Met・Clevelandなど）1点を大きく。文字 `GODS? NOT QUITE`。168px幅で耳と首飾りが分かるもの。
-- **B**：同じ猫の像か、猫の形のミイラの棺。文字 `MILLIONS OF CAT MUMMIES`（数は照合の結果に合わせる）。
-- どちらも確認版で168pxで比べる。
+v01の本文は git の履歴（コミット bca2e96）に残っている。Codexの照合は11項目すべて、素材は16区分27点（原寸27点のSHA-256はClaudeがESD-02で照合し全一致、権利は全点PD・CC0・PDM）。
 
-## 素材の案（ID は[素材探し依頼](wom17_素材探し依頼_20261130.md)）
+| 段落 | v01 | v02（照合の結果） |
+|---|---|---|
+| P03 | 「いちばん古い姿のバステトは猫ではない」「セクメトとよく似る」 | 「古王国の図像ではしばしば雌ライオンの頭」。セクメトにも同じ姿、に弱めた。画面のC02-Aは**セクメト**の像（館の同定）と札に書く |
+| P04 | 「何世紀もかけて穏やかになった」「何千もの青銅の猫が作られた」 | 一方向に穏やかになったとは言わない。前1千年紀には猫や猫頭の女性としても表された、シストルムや子猫の像がある。青銅の数は言わず「神殿に奉納され、数多く残る」 |
+| P05 | 「ヘリオポリスの木の下で猫が蛇の首を切り落とす」 | 『死者の書』第17章の**一つの伝本**が、木のそばで戦った猫を「ラー自身」と呼ぶ。センネジェムの墓の壁画に、蛇の首に刃を当てる斑点の猫 |
+| P07 | （維持） | ヘロドトスの記述として語る形はそのまま。トキとハヤブサの像（C15）を添える |
+| P08 | 「400年後」「群衆は男を殺した」 | 「約4世紀後」「自分が目撃したと書く」。事件の文が直接言うのは**王の役人も男を群衆から救えなかった**まで |
+| P09 | 「決めたのは裁判ではなく群衆」 | 「この記録で動いたのは群衆」。裁判の有無は言わない |
+| P10 | 「聖なる部屋」、トトメス王子とタ・ミウの石棺、「猫はただミウ」 | 「聖なる建物」「ヘロドトスによれば」。**タ・ミウは削除**（使える画像がなく、石棺の真正性にも異論）。代わりにイプイの墓の絵（妻の椅子の下の猫・膝の子猫、C11-A）。言葉は「雄猫を表す言葉の一つは、ふつう miu と表記される」 |
+| P11 | 「多くは飼い猫ではない」「何十万〜何百万」「若いうちに殺され巡礼者に売られた」 | 数は言わない。3か所に大きな猫の墓地、**サッカラで調べた猫の多くは若くして死んだ**、奉納のために育てられた動物もいて、人々はミイラを買って捧げることができた |
+| P12 | 「1890年に墓地が掘り出され、19トン、大半が畑にまかれた」 | 発見は**1888年夏**（1889年のコンウェイの記事）。**1890年2月**、推定19トン半の積み荷がリバプールで競売、その多くが肥料の原料として売られた。畑にまいた量は言わない |
+| P13 | 「暴力にまで及んだ」「おびただしい数」 | 照合に合わせて言い方をそろえた |
+
+- 尺（v02）：**英語768語・日本語1,859字**（11/30に数えた値。P01〜P14）。第12話の話速なら**約6分25秒**の見込み。
+- 題は案A *Did Ancient Egyptians Really Worship Cats?* のまま（本人了承）。案Bの「何百万」は照合で確かめられなかったので、使わない。
+
+## サムネ（v02）
+
+- **A（推奨）**：**C01-A**（Met 56.16.1、青銅の座る猫・CC0。P01のC01-Bとは別の作品）。文字 `GODS? NOT QUITE`。
+- **B**：**C06-A**（Met 15.6.50、包帯を巻いた外形の猫のミイラ・CC0。露出した遺体は写らない）。文字 `TONS OF CAT MUMMIES`（照合で数が確かめられたのは「推定19トン半の積み荷」なので、数字は入れない）。
+- 確認版で168pxで比べる。
+
+## 素材の割り当て（v02）
+
+1本の中で同じ所蔵番号・同じ頁は1回だけ使う。
 
 | 段落 | 主 | 補助・代替 |
 |---|---|---|
-| P01 | C01（青銅の座る猫・サムネと別の作品） | C17（ナイルの風景画） |
+| P01 | C01-B（Cleveland 1942.776、青銅の猫）＋背景 C17-C（ルクソールから見るナイル、1846） | — |
 | P02 | 点検カード3枚（素材なし） | — |
-| P03 | C02（獅子の頭のバステト／セクメト） | — |
-| P04 | C03（猫の頭のバステト・子猫つき） | C01の別作品 |
-| P05 | C04（「大いなる猫」が蛇を切る場面の模写） | C05（『死者の書』のパピルス） |
-| P06 | 札1の下に一行 | — |
-| P07 | C09（ヘロドトスの刊本の頁 2.65） | — |
-| P08 | C10（ディオドロスの刊本の頁 1.83） | C16（プトレマイオス朝の王の像・硬貨） |
-| P09 | 札2の下に一行 | — |
-| P10 | C09（ヘロドトス 2.66〜67 の頁）→ C11（家の猫の絵・椅子の下の猫の模写） | C12（タ・ミウの石棺の図版） |
-| P11 | C06（猫のミイラ・包帯の外形）→ C07（猫の棺・猫の形の容器） | — |
-| P12 | C08（ベニ・ハサンの1890年の記録の頁・新聞） | C13（19世紀のベニ・ハサンの版画） |
+| P03 | C02-A（Met 15.8.2、**セクメト**の像）＋札「Sakhmet」 | — |
+| P04 | C03-A（Met 45.4.5、シストルムを持つバステト） | 代替 C03-B |
+| P05 | C05-A（『アニのパピルス』第17章の英訳 p.390、該当行に朱の囲み）→ C04-A（センネジェム墓の猫と蛇の模写） | — |
+| P06 | 札1の下に一行（素材なし） | — |
+| P07 | C09-C（ヘロドトス2.65 英訳 p.146）→ C15-A（トキ）・C15-B（ハヤブサ） | 代替 C09-A（ギリシャ語 p.44） |
+| P08 | C10-A（ディオドロス1.83 英訳 p.84、該当行に朱の囲み）→ C16-W（プトレマイオス12世の銀貨） | 代替 C10-E（ギリシャ語 p.141） |
+| P09 | 札2の下に一行（素材なし） | — |
+| P10 | C09-B（ヘロドトス2.66〜67 ギリシャ語 p.45）→ C11-A（イプイの墓の模写）→ C14-A（猫の語と限定符 p.57） | 代替 C09-E |
+| P11 | C13-A（サッカラを望むナイル、1846）→ C06-A（猫のミイラ）→ C07-A（親猫と子猫を載せた容器） | — |
+| P12 | C13-B（ベニ・ハサンの岩窟墓の入口、1847）→ C08-B（コンウェイ p.253）→ C08-C・C08-D（1890年4月の記事 pp.88–89） | — |
 | P13 | 点検カード3枚の全体（素材なし） | — |
-| P14 | 終わりのカード | — |
+| P14 | C17-B（ナイルの夕景、1847）＋終わりのカード | — |
 
-## 台本（英語・メイン）v01
+- 画面の注記：P03のC02-Aに `Sakhmet, a lion-headed goddess`。P11のC06-Aは包帯の外形だけで、寄りは顔の布まで。C11-Aは館が「大幅な復元を伴う模写」としているので、出典の欄に書く。
+
+## 台本（英語・メイン）v02
 
 章は5つ（P01〜P14）。P02のあとにオープニング（4秒）を入れる。点検カードを置くときは音を入れず、0.9秒の間をとる。
 
@@ -97,75 +121,75 @@
 
 ### C02 Claim One: Cats Were Gods
 
-**P03** Egypt did have a cat goddess. Her name was Bastet, and her great temple stood at Bubastis, in the Nile Delta. But in her earliest images, Bastet was not a cat at all. She had the head of a lioness, much like Sekhmet, the fierce goddess of war and plague.
+**P03** Egypt did have a cat goddess. Her name was Bastet, and her great temple stood at Bubastis, in the Nile Delta. But in images from the Old Kingdom, Bastet often has the head of a lioness. Sekhmet, the fierce goddess of war and plague, appears with a lioness's head too.
 
-**P04** Over the centuries, Bastet grew gentler. By the first millennium before Christ, she was often shown with the head of a cat, holding a rattle, sometimes with kittens at her feet. Thousands of small bronze cats were made in her honor, and many of them were offered at her temples.
+**P04** In the first millennium before Christ, artists also showed Bastet as a cat, or as a woman with the head of a cat. Some figures carry a sistrum, a kind of rattle. Others show kittens. People offered small bronze figures of cats at her temples, and many such figures survive.
 
-**P05** Cats also belonged to the sun. In the Book of the Dead, the sun god Ra takes the form of a great cat. Under a sacred tree in the city of Heliopolis, the cat cuts off the head of Apep, the serpent of chaos. Tomb painters showed the scene: a spotted cat, holding a knife, and a snake in front of it.
+**P05** Cats also belonged to the sun. One version of the Book of the Dead speaks of a cat who fought beside a sacred tree at Heliopolis, and it says that this cat is the sun god Ra himself. In the tomb of a man named Sennedjem, a painter showed the scene: a spotted cat beside a tree, holding a knife to the neck of a serpent.
 
 **P06** So the Egyptians did worship gods who could appear as cats. But a cat in the street, or in the house, was not itself a god. It was an animal sacred to the goddess, a living sign of her presence. The difference sounds small. It mattered a great deal.
 
 ### C03 Claim Two: Killing a Cat Meant Death
 
-**P07** The second claim comes to us from Greek visitors. In the fifth century before Christ, Herodotus traveled in Egypt and wrote about its sacred animals. Whoever killed one of them on purpose, he says, was put to death. Whoever killed one by accident paid a fine, set by the priests. Only for the ibis and the hawk was there no excuse at all. Herodotus does not name the cat in this rule.
+**P07** The second claim comes to us from Greek visitors. In the fifth century before Christ, Herodotus traveled in Egypt and wrote about its sacred animals. Whoever killed one of them on purpose, he says, was put to death. Whoever killed one by accident paid a penalty, set by the priests. Only for the ibis and the hawk was there no excuse at all. Herodotus does not name the cat in this rule.
 
-**P08** Four hundred years later, another Greek writer, Diodorus of Sicily, saw something with his own eyes. A Roman visitor in Egypt accidentally killed a cat. A crowd gathered at his house. Officials sent by the king pleaded for him, and Rome was feared. It made no difference. The crowd killed him.
+**P08** About four centuries later, another Greek writer, Diodorus of Sicily, describes an incident he says he witnessed in Egypt. A Roman visitor accidentally killed a cat. A crowd rushed to the house where he was staying. The king sent officials to plead for him, and Rome was feared. Even so, they could not save the man from the crowd.
 
-**P09** So killing a cat could cost a life. But in the story told by an eyewitness, it was not a court that decided. It was a crowd.
+**P09** So killing a cat could cost a life. But in the story told by this eyewitness, it was the crowd that acted.
 
 ### C04 Claim Three: Mummified With Love
 
-**P10** The third claim is half true. Herodotus writes that when a house cat died of natural causes, everyone in the household shaved their eyebrows in mourning. The body was carried to Bubastis, embalmed, and buried in sacred chambers. Some cats were clearly loved. A prince named Thutmose gave his cat a stone coffin of her own. Her name was Ta-miu. In Egyptian, a cat was simply a miu.
+**P10** The third claim is half true. Herodotus writes that when a house cat died of natural causes, everyone in the household shaved their eyebrows in mourning. He says the cats were taken to Bubastis, embalmed, and buried in sacred buildings. Some cats were clearly part of the family. In the tomb of a man named Ipuy, a cat sits beneath his wife's chair, and a kitten rests on his lap. One Egyptian word for a male cat is usually written miu.
 
-**P11** But most cat mummies were not pets. At Bubastis, at Saqqara, and at Beni Hasan, cat cemeteries held hundreds of thousands of mummies, perhaps millions. Modern studies have found that many of these cats were young, raised near the temples, and killed so that they could be wrapped and sold to pilgrims. A pilgrim offered one to the goddess, as a prayer.
+**P11** But many cat mummies were offerings. Large cat cemeteries are known at Bubastis, at Saqqara, and near Beni Hasan. Many of the cats examined at Saqqara died young. Some animals were raised for offerings, and worshippers could buy a mummy to dedicate at a temple, as a prayer to the goddess.
 
-**P12** In eighteen ninety, a cemetery of cats was uncovered at Beni Hasan. Around nineteen tons of mummies were shipped to Liverpool, in England, and sold at auction. Most of them were ground up and spread on farm fields as fertilizer.
+**P12** In the summer of eighteen eighty-eight, according to a report written the next year, a huge find of cat mummies was made near Beni Hasan. In February eighteen ninety, a cargo estimated at nineteen and a half tons was auctioned in Liverpool, in England. Much of it was sold to be ground up for fertilizer.
 
 ### C05 So, Did Egyptians Worship Cats?
 
-**P13** So, did the ancient Egyptians worship cats? They worshipped gods who could take the shape of a cat. They protected cats fiercely, sometimes with violence. And they honored the goddess by giving her cats, in enormous numbers. Love and sacrifice lived side by side.
+**P13** So, did the ancient Egyptians worship cats? They worshipped gods who could take the shape of a cat. They protected cats fiercely, and at least once, a crowd killed for one. And they honored the goddess by offering her cats, in very large numbers. Love and sacrifice lived side by side.
 
 **P14** Every story has an origin. Sometimes, reverence and loss share the same tomb. This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching.
 
-## 台本（日本語）v01
+## 台本（日本語）v02
 
 **P01** 古代エジプトの人々は、本当に猫を崇拝していたのでしょうか。エジプトについて、多くの人が最初に知ることの一つです。猫は神だった。猫を殺せば死刑。猫が死ぬと、愛情をこめてミイラにした。どれにも、いくらかの真実があります。けれど、いちばん古い資料が語るのは、もっとふしぎな話です。
 
 **P02** この3つを一つずつ、残っている中でいちばん古い記録と照らし合わせてみましょう。一つめは、猫は神だった。二つめは、猫を殺すと死刑になった。三つめは、猫は愛されたからミイラになった、です。
 
-**P03** エジプトには、たしかに猫の女神がいました。名前はバステト。大きな神殿は、ナイル・デルタの町ブバスティスにありました。けれど、いちばん古い姿のバステトは、猫ではありません。雌ライオンの頭をしていました。戦と疫病の恐ろしい女神、セクメトとよく似た姿です。
+**P03** エジプトには、たしかに猫の女神がいました。名前はバステト。大きな神殿は、ナイル・デルタの町ブバスティスにありました。けれど、古王国時代の図像では、バステトはしばしば雌ライオンの頭をしています。戦と疫病の恐ろしい女神セクメトにも、同じ雌ライオンの頭の姿があります。
 
-**P04** 何世紀もかけて、バステトは穏やかになっていきます。紀元前1千年紀には、猫の頭で、楽器のガラガラを持ち、ときには足もとに子猫を連れた姿で表されるようになりました。女神のために、何千もの小さな青銅の猫が作られ、その多くが神殿に奉納されました。
+**P04** 紀元前1千年紀になると、バステトは猫の姿や、猫の頭をもつ女性の姿でも表されました。シストルムという振り鳴らす楽器を持つ像もあれば、子猫を伴う像もあります。神殿には青銅の小さな猫の像が奉納され、そうした像が今も数多く残っています。
 
-**P05** 猫は太陽ともつながっていました。『死者の書』では、太陽神ラーが大きな猫の姿をとります。ヘリオポリスの町の聖なる木の下で、その猫は、混沌の蛇アポピスの首を切り落とします。墓の画家たちはこの場面を描きました。ナイフを持つまだらの猫と、その前の蛇です。
+**P05** 猫は太陽ともつながっていました。『死者の書』のある伝本は、ヘリオポリスの聖なる木のそばで戦った猫のことを語り、その猫は太陽神ラー自身だ、と記しています。センネジェムという人の墓には、その場面が描かれました。木のそばのまだらの猫が、蛇の首にナイフを当てています。
 
 **P06** つまりエジプトの人々は、猫の姿で現れる神々をたしかに崇めていました。けれど、通りや家にいる一匹の猫は、それ自体が神だったわけではありません。女神の聖なる動物であり、女神がそこにいることを示す、生きたしるしでした。小さな違いに聞こえますが、これが大きな意味をもっていました。
 
-**P07** 二つめの話は、ギリシャからの旅行者が伝えたものです。紀元前5世紀、ヘロドトスはエジプトを旅し、聖なる動物について書きました。聖なる動物をわざと殺した者は死刑。誤って殺した者は、神官が決める罰金を払う。ただし、トキとハヤブサだけは、誤って殺しても許されない、と。この決まりの中で、ヘロドトスは猫を名指ししていません。
+**P07** 二つめの話は、ギリシャからの旅行者が伝えたものです。紀元前5世紀、ヘロドトスはエジプトを旅し、聖なる動物について書きました。聖なる動物をわざと殺した者は死刑。誤って殺した者は、神官が決める償いを払う。ただし、トキとハヤブサだけは、誤って殺しても許されない、と。この決まりの中で、ヘロドトスは猫を名指ししていません。
 
-**P08** 400年ほどのち、別のギリシャの書き手、シケリアのディオドロスが、ある出来事を自分の目で見ます。エジプトに来ていたローマ人が、誤って猫を殺してしまいました。群衆がその家に押し寄せます。王の役人たちが助命を願い、ローマは恐れられていました。それでも、何も変わりませんでした。群衆は、その男を殺したのです。
+**P08** 約4世紀のち、別のギリシャの書き手、シケリアのディオドロスは、エジプトで自分が目撃したという出来事を書き残しました。ローマから来た男が、誤って猫を殺してしまいます。群衆が、男の泊まる家へ押し寄せました。王は役人を送って助命を願わせ、ローマは恐れられていました。それでも、役人たちは男を群衆から救うことができませんでした。
 
-**P09** たしかに、猫を殺せば命を落とすことがありました。けれど、目撃者が語る話で決めたのは、裁判ではありません。群衆でした。
+**P09** たしかに、猫を殺せば命を落とすことがありました。けれど、この目撃者の記録で動いたのは、群衆でした。
 
-**P10** 三つめの話は、半分だけ本当です。ヘロドトスによると、家の猫が寿命で死ぬと、家の者はみな、喪のしるしに眉を剃りました。亡骸はブバスティスへ運ばれ、防腐の処置をされ、聖なる部屋に葬られたといいます。たしかに愛された猫もいました。トトメスという王子は、自分の猫のために石の棺を作らせています。猫の名前はタ・ミウ。エジプトの言葉で、猫はただ「ミウ」と呼ばれていました。
+**P10** 三つめの話は、半分だけ本当です。ヘロドトスによると、家の猫が寿命で死ぬと、家の者はみな、喪のしるしに眉を剃りました。猫はブバスティスへ運ばれ、防腐の処置を受けて、聖なる建物に葬られたといいます。家族の一員だった猫もいました。イプイという人の墓の絵では、妻の椅子の下に猫が座り、イプイの膝には子猫がいます。エジプトの言葉で雄猫を表す言葉の一つは、ふつう「ミウ」と表記されます。
 
-**P11** けれど、猫のミイラの多くは、飼い猫ではありませんでした。ブバスティス、サッカラ、ベニ・ハサンの猫の墓地には、何十万、ことによると何百万ものミイラが納められていました。現代の研究で、その猫たちの多くは若く、神殿の近くで育てられ、包んで巡礼者に売るために殺されていたことが分かっています。巡礼者はそれを、祈りとして女神に捧げたのです。
+**P11** けれど、猫のミイラの多くは、奉納のためのものでした。ブバスティス、サッカラ、そしてベニ・ハサンの近くには、大きな猫の墓地が残っています。サッカラで調べられた猫の多くは、成長しきる前に死んでいました。奉納のために育てられた動物もいて、人々はミイラを買い、女神への祈りとして神殿に捧げることができました。
 
-**P12** 1890年、ベニ・ハサンで猫の墓地が掘り出されました。およそ19トンのミイラが、イギリスのリバプールへ船で運ばれ、競売にかけられます。その大半は砕かれ、畑の肥料としてまかれました。
+**P12** 翌年に書かれた報告によると、1888年の夏、ベニ・ハサンの近くで、猫のミイラが大量に見つかりました。1890年2月、推定19トン半の積み荷が、イギリスのリバプールで競売にかけられます。その多くは、砕いて肥料にするために売られました。
 
-**P13** では、古代エジプトの人々は猫を崇拝していたのでしょうか。崇めたのは、猫の姿をとる神々でした。猫を激しく守り、ときには暴力にまで及びました。そして女神を敬うために、おびただしい数の猫を捧げました。愛情と犠牲が、すぐ隣り合っていたのです。
+**P13** では、古代エジプトの人々は猫を崇拝していたのでしょうか。崇めたのは、猫の姿をとる神々でした。猫を激しく守り、少なくとも一度は、群衆が猫のために人を殺しました。そして女神を敬うために、たいへんな数の猫を捧げました。愛情と犠牲が、すぐ隣り合っていたのです。
 
 **P14** すべての物語には、はじまりがあります。ときには、敬う心と失われた命が、同じ墓に眠っています。この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。
 
-## ショートの見出し案（原典照合のあとで決める）
+## ショートの見出し案（v02）
 
-- `CATS WERE NOT GODS`（札1・バステトの獅子の頭→猫の頭）
-- `KILLED FOR A CAT`（札2・ディオドロスの目撃）
-- `19 TONS OF CAT MUMMIES`（札3・1890年。数が確かめられた場合だけ）
+- `BASTET HAD A LION'S HEAD`（P03〜P04・C02-AとC03-Aは使い分け。ショートは別素材で）
+- `KILLED FOR A CAT`（P08・ディオドロスの目撃）
+- `19½ TONS OF CAT MUMMIES`（P12。「推定」の字を画面に添える）
 
-## 本人確認
+## 本人確認（v02）
 
-1. 題材「エジプトの猫」と点検型の流れでよいか（別の題材ならケルベロスなど）
-2. 題：案A *Did Ancient Egyptians Really Worship Cats?*（推奨）／案B
-3. 公開 12/8（火）18:00（遅れたら12/11）
-4. 了承後、[素材探し・原典照合の依頼](wom17_素材探し依頼_20261130.md)をClaudeがCodexへ直接渡す
+1. タ・ミウの石棺を削り、イプイの墓の猫と子猫に替える（画像がなく、石棺の真正性にも異論があるため）
+2. P13の「少なくとも一度は、群衆が猫のために人を殺した」を残す（ディオドロスの目撃1件にもとづく。言い方が強いと感じたら「猫を激しく守った」だけにする）
+3. サムネは A：青銅の猫 `GODS? NOT QUITE`／B：猫のミイラ `TONS OF CAT MUMMIES` を確認版で比べる
+4. 了承後、台本JSONと制作依頼をCodexへ（確認版v01は12/5中、予約は12/7、公開12/8 18:00）
