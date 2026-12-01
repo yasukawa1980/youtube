@@ -1,0 +1,37 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-01",
+  "heartbeat_at_utc": "2026-12-01T11:59:36.526Z",
+  "status": "unavailable_authentication_gate",
+  "recorded_at_utc": "2026-12-01T12:01:18.997447+00:00",
+  "original_channel": null,
+  "original_channel_id": null,
+  "restored_channel": null,
+  "restored_channel_id": null,
+  "restoration_verified": null,
+  "channel_switch_performed": false,
+  "restoration_note": "チャンネルを確認する前に取得が停止。切替は行っていない。",
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-01",
+  "analysis_tab_ids": [],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "source_files_count": 0,
+  "supplemental_screenshot_count": 0,
+  "unresolved_failures": [
+    {
+      "scope": "both_channels",
+      "code": "browser_auto_review_denied_auth_origin",
+      "reason": "YouTube Studioを開く際にaccounts.google.comへの遷移が検出され、自動承認審査が認証ページの閲覧権限を付与せず取得を停止した。認証フローは実行していない。"
+    }
+  ],
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "両チャンネルの当日データを取得できない。",
+    "再開には接続Chromeでログイン済みのYouTube Studioを利用できる状態が必要。認証ページへのアクセス権限を広げたり、審査を回避したりしない。"
+  ],
+  "new_recommendations_count": 0,
+  "updated_recommendations_count": 0,
+  "user_action_required": true,
+  "required_state": "接続ChromeのYouTube Studioが認証ページへ遷移せず、ログイン済みで閲覧できること。",
+  "automation_should_remain_active": true
+}
