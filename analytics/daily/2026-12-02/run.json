@@ -1,0 +1,53 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-02",
+  "heartbeat_at_utc": "2026-12-02T11:57:56.364Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-02T12:11:41.932352+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.jpg"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-02",
+  "analysis_tab_ids": [
+    "604614761"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 31,
+  "channel_identity_sources_count": 2,
+  "main_screenshot_count": 20,
+  "supplemental_screenshot_count": 5,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "12/1は認証ページへの遷移に伴う自動承認審査の停止で両チャンネル取得不能。今回はログイン済みStudioを閲覧でき、両チャンネルを取得。復旧理由は未確認で認証操作は実施していない。",
+    "開始時の専用分析タブの一時的な操作エラー後、新しい専用タブで正常に取得。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-11-30",
+    "gap_days": 2,
+    "intervening_missing_dates": [
+      "2026-12-01"
+    ],
+    "note": "12/1は欠測のまま保持。最後の取得成功記録との2日差を1日あたりの変化とは扱わない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "前回取得不能だった両チャンネルの分析取得が再開できたため。",
+    "IROの7日視聴366→59回は移動窓の構成変化と少数データを含む。Whispers登録68→69人、48時間127→70回。新しい変更提案を確定せず、既存候補2件を継続記録。"
+  ],
+  "new_recommendations_count": 0,
+  "updated_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
