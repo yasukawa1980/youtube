@@ -80,3 +80,16 @@ Pure instrumental. No lyrics. No vocals. No vocalise. No choir. No humming. No w
 ```
 
 各4テイク（Sunoは1回で2本出るので、各2回）。
+
+## 結果（2026-12-03）
+
+- 笙Aの2回目（A-3・A-4）は文面を次に変えたが、ギターに判定されて不合格。**笙Aは4本とも不採用**（Sunoのタグが Alternative Rock になった）。合竹の笙は次から作らない。笙を作るなら笙Bの「細い二〜三本の線」型だけにする。
+
+```
+Japanese gagaku ambient for solo sho, the traditional Japanese mouth organ of slender bamboo pipes, playing soft sustained aitake chords, high and luminous. Each chord swells slowly out of nothing, holds, and changes into the next by moving one pipe at a time, a long, patient crossfade between chords. Centered on F sharp. Calm, sacred and still.
+Completely dry, close recording, no reverb.
+No drums, no guitar, no strings, no flute, no piano, no other instruments.
+（以下、定型句は同じ）
+```
+
+- 笙B-2も人声の値（Humming 0.070）で不採用。使えるのはピアノ8本と笙B-1・B-3・B-4。
