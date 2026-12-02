@@ -1,0 +1,266 @@
+# Whispers of Japan / Vol.19 — 月夜の山寺（Moonlit Cliff Temple）／テーマ「宿る」
+#
+# ★2026年12月3日 本人決定で題材を「懸崖の山寺」にした（Vol.17から残していた候補。他に氷瀑・能舞台・梅林）。
+# ★題材：真冬の澄んだ満月の夜、断崖の窪みに懸造りで納まった小さな古いお堂。参拝の道を登り、
+#   柱組を仰ぎ、張り出した縁から谷を見て、明け方に下から見上げて終わる。月光が岩に宿り、堂が岩に宿る一夜。
+# ★差別化の軸は「宙に懸かる」。Vol.16城は人が積んだ石の垂直、Vol.6雲海は登って見下ろす。
+#   この巻は自然の岩に木の柱組で懸かる建物。暖色は無し（Vol.17金・Vol.18赤のあと、青と銀に戻す）。
+# ★描かない：水（滝・沢）／霧・雲海（Vol.6）／鳥居・塔・石灯籠（Vol.1・12・8）／朱塗り／鐘（音の期待）
+#   ／仏像・顔／扁額・絵馬・札（崩れ字）／松（Vol.14・崖に必ず出る）・紅葉・銀杏・桜・雪・霜・竹／人／鎖・手すり（現代物）。
+# ★音は「在庫＋新規」の折衷（Vol.16〜18と同じ）。在庫は Vol18_素材_茶室/楽曲 の未採用97本を
+#   このフォルダの 楽曲/ にシンボリックリンクで並べる（動かさない。リンク先は実体）。
+#   新しく作るのは在庫が6本を切った ③ピアノ（5）・⑦笙（2）の2種16テイク。
+#   プロンプトは Vol19_月夜の山寺_コピー用プロンプト.md。Suno は Claude が Chrome で生成・取得する。
+
+genre: whispers
+volume: 19
+slug: vol19
+dir: "/Volumes/ESD-02/BGM/1_Whispers of Japan/Vol19_素材_山寺"
+background: "/Volumes/ESD-02/BGM/1_Whispers of Japan/Vol19_素材_山寺/画像/vol19_05.png"
+
+title_lines: [月夜の, 山寺]
+# ★尺は完成後に audio 実測から四捨五入で書く。
+runtime: "60 MIN"
+
+# ★登録のお願いを焼き込む（新しい巻は必ず書く。メモリ subscribe-cta）。
+cta: true
+
+# ★環境音は敷かない。純器楽。
+
+image_style: >-
+  Photorealistic cinematic still, an ancient Japanese mountain temple built against
+  a cliff at night. The only light source is the moon: cool blue-silver, low key.
+  There are no lamps, lanterns or fires anywhere and every door and window is dark.
+  Exposed so that texture is clearly visible everywhere — bare rock, moss, fern,
+  weathered wood grain, bark shingles. Shadows are lifted and open, full of visible
+  detail, nothing crushed to pure black. High dynamic range, rich texture even in the
+  darkest areas. Calm and completely static, no people, no animals, no text, no signage,
+  no lettering of any kind. Muted blue, slate grey and silver palette, fine film grain,
+  16:9 composition with generous empty space on the left third for titles.
+
+kinds:
+  # ── 在庫（Vol18_素材_茶室/楽曲 の未採用97本）──
+  "v14_箏の独奏２": ①箏
+  "v11_尺八の独奏１": ②尺八
+  "v11_尺八の独奏２": ②尺八
+  "v11_尺八の独奏３": ②尺八
+  "v12_尺八の独奏１１": ②尺八
+  "v12_尺八の独奏２": ②尺八
+  "v12_尺八の独奏８": ②尺八
+  "v13_尺八の独奏": ②尺八
+  "v13_尺八の独奏２": ②尺八
+  "v13_尺八の独奏３": ②尺八
+  "v13_尺八の独奏４": ②尺八
+  "v13_尺八の独奏５": ②尺八
+  "v13_尺八の独奏６": ②尺八
+  "v13_尺八の独奏７": ②尺八
+  "v14_尺八の独奏": ②尺八
+  "v14_尺八の独奏１０": ②尺八
+  "v14_尺八の独奏１２": ②尺八
+  "v14_尺八の独奏１３": ②尺八
+  "v14_尺八の独奏１７": ②尺八
+  "v14_尺八の独奏１９": ②尺八
+  "v14_尺八の独奏２": ②尺八
+  "v14_尺八の独奏３": ②尺八
+  "v14_尺八の独奏４": ②尺八
+  "v14_尺八の独奏５": ②尺八
+  "v14_尺八の独奏７": ②尺八
+  "v16_尺八A-1": ②尺八
+  "v16_尺八A-2": ②尺八
+  "v16_尺八A-3": ②尺八
+  "v16_尺八A-4": ②尺八
+  "v16_尺八B-1": ②尺八
+  "v16_尺八B-2": ②尺八
+  "v16_尺八C-1": ②尺八
+  "v16_尺八C-2": ②尺八
+  "v16_尺八C-3": ②尺八
+  "v16_尺八C-4": ②尺八
+  "v11_金属の打楽器２": ④金属打
+  "v13_胡弓 ７": ⑥胡弓
+  "v11_笙のみ５": ⑦笙
+  "v12_笙のみ９": ⑦笙
+  "v12_龍笛の独奏２": ⑧龍笛
+  "v16_龍笛A-3": ⑧龍笛
+  "v16_龍笛B-2": ⑧龍笛
+  "v16_龍笛B-3": ⑧龍笛
+  "v16_龍笛C-2": ⑧龍笛
+  "v16_龍笛C-3": ⑧龍笛
+  "龍笛1−３": ⑧龍笛
+  "龍笛1−８": ⑧龍笛
+  "琵琶1−１": ⑨琵琶
+  "琵琶1−３": ⑨琵琶
+  "琵琶1−６": ⑨琵琶
+  "琵琶2−３": ⑨琵琶
+  "琵琶2−４": ⑨琵琶
+  "琵琶2−５": ⑨琵琶
+  "琵琶3−１０": ⑨琵琶
+  "琵琶3−３": ⑨琵琶
+  "琵琶3−４": ⑨琵琶
+  "琵琶3−７": ⑨琵琶
+  "琵琶3−９": ⑨琵琶
+  "琵琶4−１": ⑨琵琶
+  "琵琶4−３": ⑨琵琶
+  "琵琶4−４": ⑨琵琶
+  "v11_ Brand Standard — A minor・全編成（１": ⑩フル編成
+  "v11_ Brand Standard — A minor・全編成（２": ⑩フル編成
+  "v11_ Brand Standard — A minor・全編成（４": ⑩フル編成
+  "v12_E minor３・全編成": ⑩フル編成
+  "v13_Brand Standard ３": ⑩フル編成
+  "v13_Brand Standard ４": ⑩フル編成
+  "v14_Brand Standard３": ⑩フル編成
+  "v18_箏A-1": ①箏
+  "v18_箏A-2": ①箏
+  "v18_箏A-3": ①箏
+  "v18_箏A-4": ①箏
+  "v18_箏B-1": ①箏
+  "v18_箏B-2": ①箏
+  "v18_箏B-3": ①箏
+  "v18_箏B-4": ①箏
+  "v18_ピアノA-1": ③ピアノ
+  "v18_ピアノA-2": ③ピアノ
+  "v18_ピアノA-3": ③ピアノ
+  "v18_ピアノA-4": ③ピアノ
+  "v18_ピアノB-3": ③ピアノ
+  "v18_金属A-3": ④金属打
+  "v18_金属A-4": ④金属打
+  "v18_金属B-1": ④金属打
+  "v18_金属B-2": ④金属打
+  "v18_金属B-3": ④金属打
+  "v18_金属B-4": ④金属打
+  "v18_胡弓A-1": ⑥胡弓
+  "v18_胡弓A-2": ⑥胡弓
+  "v18_胡弓A-3": ⑥胡弓
+  "v18_胡弓A-4": ⑥胡弓
+  "v18_胡弓B-3": ⑥胡弓
+  "v18_胡弓B-4": ⑥胡弓
+  "v18_フル編成-1": ⑩フル編成
+  "v18_フル編成-2": ⑩フル編成
+  "v18_フル編成-3": ⑩フル編成
+  "v18_フル編成-4": ⑩フル編成
+  # ── 新規（Claude が Suno で生成。ファイル名は v19_ピアノA-1 の形）──
+  # ③ピアノ … 新規 8本（ピアノA D minor・高音の単音＝Vol.18で勝った型／ピアノB G major・中低音の開いた五度）
+  # ⑦笙 … 新規 8本（笙A F#・高い合竹／笙B B・細い二〜三本の線）
+  "v19_ピアノA-1": ③ピアノ
+  "v19_ピアノA-2": ③ピアノ
+  "v19_ピアノA-3": ③ピアノ
+  "v19_ピアノA-4": ③ピアノ
+  "v19_ピアノB-1": ③ピアノ
+  "v19_ピアノB-2": ③ピアノ
+  "v19_ピアノB-3": ③ピアノ
+  "v19_ピアノB-4": ③ピアノ
+  "v19_笙A-1": ⑦笙
+  "v19_笙A-2": ⑦笙
+  "v19_笙A-3": ⑦笙
+  "v19_笙A-4": ⑦笙
+  "v19_笙B-1": ⑦笙
+  "v19_笙B-2": ⑦笙
+  "v19_笙B-3": ⑦笙
+  "v19_笙B-4": ⑦笙
+
+# Vol.16で歪み・人声の疑いが出た笙（v16_笙A-1〜4・B-2）は vol18 で除外済みなので在庫に入れていない。
+exclude: []
+
+# ★22曲・60分（画像22枚＝1曲1枚）。尺八は本人方針「あまりいらない」＝1本だけ。
+#   息0.035以上の在庫は v12_尺八の独奏 をVol.18で使い切った。次点は v11_尺八の独奏３ 0.0348・v13_尺八の独奏７ 0.0344
+#   なので足切りを0.034へ下げる（Vol.16の基準0.035をわずかに下回る。選ばれたら本人試聴）。
+select:
+  count: 22
+  total_seconds: [3500, 3720]
+  require_all_kinds: true
+  max_per_kind: 5
+  restarts: 150
+  breath_floor:
+    ②尺八: 0.034
+  kind_limits:
+    ①箏: [2, 3]
+    ②尺八: [1, 1]
+    ③ピアノ: [2, 3]
+    ④金属打: [2, 3]
+    ⑥胡弓: [2, 3]
+    ⑦笙: [2, 2]
+    ⑧龍笛: [1, 2]
+    ⑨琵琶: [3, 4]
+    ⑩フル編成: [2, 3]
+
+order:
+  restarts: 400
+
+# 11場面 × A（引き）/ B（寄り）＝22。参拝の順路：石段 → 崖の道 → 懸造りを仰ぐ → 柱組 → 岩窟の堂
+#   → 張り出した縁 → 谷の眺め → 格子戸 → 岩肌 → 屋根を見下ろす → 薄明。
+#   月は 01〜04 東の低い位置（左）→ 05〜14 高く（左）→ 15〜20 西（右）→ 21・22 沈んで薄明。
+scenes:
+- 石段・引き
+- 石段・寄り
+- 崖の道・引き
+- 崖の道・寄り
+- 懸造り・引き
+- 懸造り・寄り
+- 柱組・引き
+- 柱組・寄り
+- 岩窟の堂・引き
+- 岩窟の堂・寄り
+- 張り出した縁・引き
+- 張り出した縁・寄り
+- 谷の眺め・引き
+- 谷の眺め・寄り
+- 格子戸・引き
+- 格子戸・寄り
+- 岩肌・引き
+- 岩肌・寄り
+- 屋根を見下ろす・引き
+- 屋根を見下ろす・寄り
+- 薄明・引き
+- 薄明・寄り
+
+# 画像はCodexの手生成。`/usr/bin/python3 画像プロンプト書き出し.py vol19` で合成後の全文を渡す。
+# 共通文で潰す事故：水（滝・沢）・霧／鳥居・塔・石灯籠・朱塗り・鐘・仏像／扁額・絵馬・札（崩れ字）
+#   ／松・紅葉・銀杏・桜・雪・霜・竹（Vol.14・8・17・3・9・13/18・2）／灯り／人／鎖・金属の手すり。
+image_prompts:
+- 'A wide view at night of an old mountain pilgrim path: worn, uneven moss-covered stone steps climbing steeply between dark rock outcrops and the trunks of old cedar trees, and far above, near the top right of the frame, the small temple hall clinging to the face of a sheer cliff, tiny against the rock. The full moon has just risen low on the left, large and pale. The steps and the cliff are in the right two thirds; the left third is open deep blue sky and the rising moon. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of three worn stone steps, their edges rounded by centuries of feet, cushions of green moss in the joints, a few dry fallen leaves on the treads. Low cold moonlight from the left raking across the stone. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'A narrow path at night cut along the side of the cliff: a ledge of bare dark rock with the sheer rock wall rising on the right and a steep drop on the left into darkness, gnarled tree roots gripping the rock across the path. The moon is low on the left, out of frame, its light grazing the rock wall. The path and the wall are in the right two thirds. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of a thick old tree root gripping a crack in dark bare rock, the bark of the root and the grain of the rock both sharp, small ferns tucked into the crack. Cold moonlight from the left. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'The small temple hall seen from below at night, perched high in a shallow hollow of a sheer cliff of dark rock, its front supported by a tall open lattice of slender wooden pillars and tie-beams standing on the rock ledges far below, so that the hall seems to hang in the air. The full moon stands high on the left. The strongest image of the night. The cliff and the hall fill the right two thirds; the left third is open deep blue sky. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night looking straight up at the underside of the temple''s veranda where it juts out from the cliff: the ends of the floor beams and the tops of the slender pillars dark against the deep blue sky, the full moon just beside them on the left. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'A view at night of the open timber framework beneath the temple: dozens of slender, weathered wooden pillars rising from uneven rock ledges, tied together by horizontal tie-beams into a tall regular lattice, the bare rock wall behind. The moon is high on the left, its light falling through the lattice in long parallel shadows across the rock. The framework is in the right two thirds. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of a single joint in the old timber framework: a vertical pillar pierced by a horizontal tie-beam and held by a wooden wedge, the silver-grey wood split and furrowed with age, pale lichen on the grain. Moonlight from above left. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'A tiny secondary hall at night tucked entirely inside a shallow cave in the cliff face, its small shingled roof sheltered under the overhanging rock, its front standing on a few thin wooden stilts above the drop. The moon is high on the left. The hall and the rock overhang are in the right two thirds. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of the corner of the tiny hall''s roof where it meets the cave: layered dark cypress-bark shingles, the edge of the overhanging rock just above them, a band of shadow between, moss on the rock. Moonlight from the left. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'The long veranda of the main hall at night, a deck of wide, worn wooden floorboards jutting out over the void, a low plain wooden railing along its edge, the closed dark latticed doors of the hall on the right, and beyond the railing only open night sky and distant ridges. The moon is high on the left. The veranda runs through the right two thirds. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of the worn wooden floorboards of the veranda, the grain raised and silvered by weather, the foot of a wooden railing post, moonlight falling across the boards from the left in a clean, sharp line. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'A wide view at night from the temple veranda out over a deep mountain valley: layer upon layer of dark forested ridges receding into the distance under the moon, the corner of the veranda''s wooden railing in the lower right. The full moon is high in the sky on the left. Clear air, every ridge distinct. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of the top rail of the old wooden railing, its surface worn smooth and silvery, and far below and beyond it the dark shapes of moonlit ridges. Moonlight from above. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'The front of the main hall at night seen along the veranda: a row of closed wooden lattice doors and hinged shutters of weathered unpainted wood under deep eaves, every door dark. The moon has moved to the right, its light falling across the doors from the right. The hall front is in the right two thirds; the left third is the open end of the veranda and the deep blue sky. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of a section of an old wooden lattice door, a fine square grid of thin wooden bars with dark empty shadow behind, each bar catching moonlight from the right. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'A tall face of bare dark rock at night beside the temple, streaked and fissured, with cushions of moss, small ferns and a single leafless tree growing from a ledge, the edge of the temple''s timber framework just visible at the right edge. The moon is on the right, out of frame, its light raking across the rock. The rock face is in the right two thirds; the left third is open deep blue sky. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of a patch of bare rock, layered and cracked, with a tuft of green moss and a small curled fern growing from a crack, every texture sharp. Moonlight from the right. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Looking down at night from higher up the cliff onto the temple: its low shingled roof and the top of the timber framework below it, lodged against the rock, and far below the dark valley. The moon is low on the right, sinking toward the ridges. The roof is in the right two thirds. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at night of the ridge and the eave of the temple''s roof seen from above: thick layered cypress-bark shingles with moss in their seams, the ridge capped with plain dark boards. Low moonlight from the right. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'The temple on its cliff at the very first light of dawn, seen from below as at the beginning: the moon has sunk behind the ridges on the right, the sky pale blue-grey and clearing, the hall and its tall lattice of pillars a soft dark silhouette against it. The cliff is in the right two thirds; the left third is pale open sky. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+- 'Close view at dawn of the top of the timber framework where it meets the floor of the hall, the old wood just catching the pale blue first light of the sky, the moon gone. The temple is a small, very old Buddhist hall of unpainted, silver-grey weathered timber with a low hipped roof of dark cypress-bark shingles, built in the kakezukuri style: it is lodged in a shallow hollow high on a sheer cliff of dark bare rock, its front resting on a tall open lattice of slender wooden pillars and tie-beams that stand on the rock ledges below. The mountain is steep and rugged: bare dark rock with patches of moss and ferns, a few old Japanese cedar trees and leafless deciduous trees clinging to it. Midwinter, clear and dry, a few faint stars. The air is completely still and clear, nothing blurred. The only light is the moon: no lamps, no lanterns, no candles, no fire, no lit windows — every door and window is dark. No water of any kind — no waterfall, no stream, no river, no pond, no reflections, no wet rock. No mist, no fog, no sea of clouds. No torii, no pagodas, no stone lanterns, no castle, no red-lacquered or vermilion-painted wood, no gold ornaments, no temple bells, no Buddha statues, no carved figures or faces. No hanging scrolls, no plaques, no votive tablets, no paper charms, no calligraphy, no signs, no lettering of any kind. No pine trees, no maple trees, no red autumn leaves, no ginkgo, no cherry blossoms, no snow, no frost, no bamboo, no tall conical mountain. No people, no animals, no footprints. No modern objects, no metal chains, no metal railings, no power lines, no roads.'
+
+images:
+- vol19_01.png
+- vol19_02.png
+- vol19_03.png
+- vol19_04.png
+- vol19_05.png
+- vol19_06.png
+- vol19_07.png
+- vol19_08.png
+- vol19_09.png
+- vol19_10.png
+- vol19_11.png
+- vol19_12.png
+- vol19_13.png
+- vol19_14.png
+- vol19_15.png
+- vol19_16.png
+- vol19_17.png
+- vol19_18.png
+- vol19_19.png
+- vol19_20.png
+- vol19_21.png
+- vol19_22.png
+
+tracks_subdir: "/Volumes/ESD-02/BGM/1_Whispers of Japan/Vol19_素材_山寺/楽曲"
