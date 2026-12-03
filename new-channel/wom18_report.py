@@ -1,7 +1,7 @@
 """Review tables built from final picture, audio, cue and subtitle measurements."""
 import hashlib,re,shutil
 from pathlib import Path
-from wom18_voice import ROOT,HERE,read
+from wom18_voice import ROOT,HERE,read,save,sha
 from wom18_art import FOCUS
 from wom18_graphics import CARDS,TL,TOP
 from wom18_metadata import stamp
@@ -13,6 +13,28 @@ def mm(t):
     return f'{int(t)//60}:{t%60:06.3f}'
 def table(head,rows):
     return '\n'.join(['|'+'|'.join(head)+'|','|'+'|'.join(['---']*len(head))+'|',*['|'+'|'.join(map(str,r))+'|' for r in rows]])
+def verify_srt(lang):
+    dest=next((ROOT/lang/'deliverables').glob('*.srt'))
+    cues=read(ROOT/lang/f'records/subtitle_cues_{lang}.json')['cues']
+    script=read(ROOT/'records'/('content_en.json' if lang=='en' else 'content.json'))
+    def millis(stamp):
+        h,m,s,ms=map(int,re.split('[:,]',stamp))
+        return ((h*60+m)*60+s)*1000+ms
+    rows=[];durations=[];last=0
+    for index,(block,cue) in enumerate(zip(dest.read_text().strip().split('\n\n'),cues,strict=True),1):
+        num,span,*lines=block.splitlines()
+        assert int(num)==index and '\n'.join(lines)==cue['text']
+        start,end=map(millis,span.split(' --> '))
+        assert last<=start and end-start>=1400 and len(lines)<=2
+        assert max(map(len,lines))<=(42 if lang=='en' else 23)
+        durations.append(end-start);rows.extend(lines);last=end
+    sep=' ' if lang=='en' else ''
+    assert sep.join(rows)==sep.join(s['text'] for s in script['segments'])
+    result=dict(file=dest.name,sha256=sha(dest),original_script_text_matches=True,
+                count=len(cues),min_milliseconds=min(durations),max_chars=max(map(len,rows)))
+    save(ROOT/lang/'records/srt_file_validation.json',result)
+    return result
+
 def make():
     out=ROOT/'deliverables';notes=[]
     def h(t):notes.append('## '+t)
@@ -30,8 +52,8 @@ def make():
     h('語り・字幕')
     rr=[]
     for l,s in [('en',1),('ja',1)]:
-        d=read(ROOT/l/'records/subtitle_validation.json');m=read(ROOT/l/'records/master_timeline.json')
-        secs=sum(sg['duration_seconds'] for sg in m['segments']);rr.append([l,len(m['segments']),sum(len(x['cues']) for x in m['segments']),f'{secs:.3f}',d['count'],f"{d['min_seconds']:.3f}",d['max_line'],read(ROOT/l/'records/subtitle_layout_validation.json')['minimum_top']])
+        d=verify_srt(l);m=read(ROOT/l/'records/master_timeline.json')
+        secs=sum(sg['duration_seconds'] for sg in m['segments']);rr.append([l,len(m['segments']),sum(len(x['cues']) for x in m['segments']),f'{secs:.3f}',d['count'],f"{d['min_milliseconds']/1000:.3f}",d['max_chars'],read(ROOT/l/'records/subtitle_layout_validation.json')['minimum_top']])
         if l=='en':delta=secs-335
     notes.append(table(['言語','区間','文','区間WAV合計秒','字幕数','最短秒','最大字数/行','字幕上端px'],rr))
     notes.append(f'区間WAVは文間と広告前のカード保持を含む。英語の語り目安335秒との差は{delta:+.3f}秒。P02の後に共通OP4秒、末尾に共通ED10秒。P12の末尾は1.5秒以上、P10は広告に切り替わる前にも0.9秒の間を確保。英日ともSRTは各2行以内。全字幕を再読込して本文一致と表示時間を照合した。')
@@ -64,6 +86,8 @@ def make():
     h('原文と寄りの確認')
     notes.append(table(['素材','原寸に対する［左, 上, 右, 下］％','確認箇所'],[(k,', '.join(f'{x*100:.2f}' for x in v),{'H11-A':'白い十字の3行。p.106の引用末尾に c. 216','H08-A':'画面右で座る人物、短い角','H08-C':'中央右のフリチョフ、兜の翼','H08-H':'And lowly bent the eagle-wings upon his helm','H09-X':'広告の作品名と40 Figurinen。広告全体 [39,8,67,68] 経由','H10-A':'ディオドロスの青銅兜・角・鳥獣の箇所','H02-A':'ゴットランドの絵石の刊本図'}[k]) for k,v in FOCUS.items()]))
     notes.append('原文4頁の囲みは1080pで2px。検品ZIPに原文・角・翼の復号切り出し、各ショットの頭・中央・末尾、冒頭0・1・2・3秒、字幕入り画面を収録。サムネは1280×720、原寸等倍の頭と肩。168pxでは横向きの頭部と兜の翼の明るい縁が小さく見える。')
+    thumb=read(ROOT/'records/thumbnail.json')
+    notes.append(f"サムネAは{thumb['thumbnail_bytes']:,}バイト。切り出しはH08-C原寸の{thumb['source_px']}px。 [1280px版](サムネ確認用/wom18/wom18_サムネA.jpg)・[168px版](サムネ確認用/wom18/wom18_サムネA_168px.jpg)。")
     h('カメラ移動の滑らかさ')
     notes.append('最終動画の各移動区間で、文字を避けた絵の領域の連続フレーム輝度差を測定。静止保持は除く。')
     rr=[]
