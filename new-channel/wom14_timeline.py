@@ -6,7 +6,7 @@ import soundfile as sf
 from wom14_produce import ROOT,SR,FPS,read,save,content,sha
 from wom01_subtitles import pages,to_srt
 
-def build(lang):
+def build(lang, holds=None):
     dst=ROOT/lang
     for folder in ['records','audio/'+lang,'_work/render','review','deliverables']:(dst/folder).mkdir(parents=True,exist_ok=True)
     for name in ['content.json','content_en.json']:shutil.copy2(ROOT/'records'/name,dst/'records'/name)
@@ -15,6 +15,8 @@ def build(lang):
     for s in native:
         pcm,sr=sf.read(ROOT/s['audio_file'],dtype='int16');assert sr==SR
         start=pos/FPS;speech_end=start+len(pcm)/SR;end=round((speech_end+.92)*FPS)
+        if holds and s['id'] in holds:
+            end=max(end,math.ceil((speech_end+holds[s['id']])*FPS))
         cues=[dict(c,start=c['start']+start,end=c['end']+start) for c in s['cues']]
         segments.append(dict(s,start=start,speech_end=speech_end,end=end/FPS,cues=cues,source_sha256=sha(ROOT/s['audio_file'])))
         clips.append((pos*800,pcm));gaps.append(dict(segment=s['id'],speech_end=speech_end,boundary=end/FPS,gap=end/FPS-speech_end))
@@ -33,7 +35,7 @@ def build(lang):
         if s['id']=='P02':opening=[pos/FPS,pos/FPS+4];pos+=120
     endcard=[pos/FPS,pos/FPS+10];duration=endcard[1]
     for i,c in enumerate(subs):
-        if c['end']-c['start']<1.4:
+        if c['end']-c['start']<1.4-1e-9:
             cap=subs[i+1]['start']-.01 if i+1<len(subs) else endcard[0]-.05
             assert c['start']+1.4<=cap,(lang,c);c['end']=c['start']+1.4
     clean=lambda t:re.sub(r'\s+','',t)
