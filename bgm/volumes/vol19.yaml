@@ -20,7 +20,7 @@ background: "/Volumes/ESD-02/BGM/1_Whispers of Japan/Vol19_素材_山寺/画像/
 
 title_lines: [月夜の, 山寺]
 # ★尺は完成後に audio 実測から四捨五入で書く。
-runtime: "72 MIN"
+runtime: "73 MIN"
 
 # ★登録のお願いを焼き込む（新しい巻は必ず書く。メモリ subscribe-cta）。
 cta: true
@@ -328,3 +328,26 @@ order_tracks:
 - "v18_胡弓B-3.wav"
 
 tracks_subdir: "/Volumes/ESD-02/BGM/1_Whispers of Japan/Vol19_素材_山寺/楽曲"
+
+shorts:
+- tag: A
+  image: 5            # 懸造り・引き。サムネと同じ絵（お堂の中心 x≈0.73）
+  anchor: 0.73
+  at: "0:34:00"       # 11曲目 新しいピアノ（ピアノA-3）の本体
+  title: 月夜の山寺
+  sub: [和風アンビエント, 73分版はチャンネルに]
+  move: in
+- tag: B
+  image: 11           # 張り出した縁・引き。縁と奥の格子戸（x≈0.72）
+  anchor: 0.72
+  at: "0:11:00"       # 4曲目 箏（v18_箏A-1）の本体
+  title: 月夜の山寺
+  sub: [和風アンビエント, 73分版はチャンネルに]
+  move: out
+- tag: C
+  image: 19           # 屋根を見下ろす・引き。屋根越しの谷と西の月（月 x≈0.40、屋根 0.45〜0.95）。21はAと同じ見た目になったので替えた
+  anchor: 0.52
+  at: "0:47:30"       # 15曲目 新しいピアノ（ピアノB-4）の本体
+  title: 月夜の山寺
+  sub: [和風アンビエント, 73分版はチャンネルに]
+  move: in
