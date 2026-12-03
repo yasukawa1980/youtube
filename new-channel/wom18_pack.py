@@ -65,5 +65,7 @@ def guide():
 [非公開Draft Release]({remote['release_url']})　ID `{remote['release_id']}`。{summary}
 
 """+table(['完成ファイル','バイト数','SHA-256','確認済みasset ID'],[(i['name'],i['bytes'],i['sha256'],cached.get(i['name'],{}).get('asset_id','SSDのみ')) for i in items])+f"\n\n[制作結果・検品表](../{REPORT.name})。\n"
+    if count!=8:
+        text+='\nGitの引き継ぎ用ファイルはSSDの `records/EP018_production_commits.bundle`。必要な基点は `797dda0a`、収録対象は第18話の今回の制作コミット。完成8件の一覧は `records/final_manifest.json`。接続回復後は既存DraftのID・非公開状態を確認し、同名の添付を二重登録せずREST再取得で照合する。\n'
     GUIDE.write_text(text);shutil.copy2(GUIDE,ROOT/'README.md')
 if __name__=='__main__':{'pack':pack,'share':share_final,'guide':guide}[sys.argv[1]]()
