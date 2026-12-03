@@ -1,0 +1,1174 @@
+{
+  "channel_name": "IRO Sounds",
+  "channel_id": "UCkmt7bOABac3-NZUS-WpgKQ",
+  "handle": "@irosounds",
+  "limitations": [
+    "丸め表示から正確な件数を推定しない。欠測はnull。",
+    "形式別平均時間から総再生時間や全体への寄与を逆算しない。",
+    "画面の期間末日と公開日表示には日界・反映時差がある可能性。表示を保持し、公開後・48時間・7日・28日の数値を相互補完しない。",
+    "上位表・公開後・48時間・全体ファネルの指標を混同しない。",
+    "動画の形式は形式別画面・過去確認済み分類を使用。分類できないものはnot_classified。平均時間・割合だけで形式を断定しない。"
+  ],
+  "date_jst": "2026-12-03",
+  "status": "completed_with_limitations",
+  "periods": {
+    "7d": {
+      "start": "2026-11-26",
+      "end": "2026-12-02"
+    },
+    "28d": {
+      "start": "2026-11-05",
+      "end": "2026-12-02"
+    }
+  },
+  "source": "ログイン済みChromeのYouTube Studio。主要指標は保存画像を目視し、詳細表はアクセシビリティ表示から取得。",
+  "overview": {
+    "7d": {
+      "views": 35,
+      "watch_time_hours": 1.1,
+      "net_subscribers": 0
+    },
+    "28d": {
+      "views": 1558,
+      "watch_time_hours": 6.2,
+      "net_subscribers": 1
+    },
+    "current_subscribers": 12,
+    "realtime_48h_views": 6,
+    "realtime_top_content": [
+      {
+        "title": "外は雪。部屋だけ、あたたかい。🎄 クリスマスジャズ #shorts",
+        "views_48h": 3,
+        "video_id": null
+      },
+      {
+        "title": "いってきます、の前に。｜朝BGM 1時間 明るいポップ 朝の支度・朝活",
+        "views_48h": 2,
+        "video_id": null
+      },
+      {
+        "title": "休憩おわり。もう25分。📚 #集中BGM",
+        "views_48h": 1,
+        "video_id": null
+      }
+    ],
+    "realtime_observations": [
+      {
+        "source": "overview-28d.txt",
+        "captured_at_utc": "2026-12-03T12:00:58.553Z",
+        "views_48h": 6
+      },
+      {
+        "source": "overview-7d.txt",
+        "captured_at_utc": "2026-12-03T12:01:01.100Z",
+        "views_48h": 6
+      }
+    ]
+  },
+  "format_metrics": {
+    "7d": {
+      "videos": {
+        "views": 18,
+        "impressions": 82,
+        "impressions_display": "82",
+        "ctr_percent": 8.5,
+        "average_view_duration": "4:50",
+        "traffic_percent": {
+          "関連動画": 55.6,
+          "YouTube 検索": 27.8,
+          "直接入力または不明": 11.1,
+          "ブラウジング機能": 5.6
+        },
+        "watch_time_hours": 1.1,
+        "average_view_percentage": 7.2,
+        "detailed_ctr_percent": 8.5,
+        "net_subscribers": 0
+      },
+      "live": {
+        "views": 2,
+        "impressions": 8,
+        "impressions_display": "8",
+        "ctr_percent": 0.0,
+        "average_view_duration": "0:00",
+        "traffic_percent": {},
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "shorts": {
+        "views": 15,
+        "engaged_views": 2,
+        "likes_net": 0,
+        "net_subscribers": 0,
+        "continued_viewing_percent": 50.0,
+        "swiped_away_percent": null,
+        "traffic_percent": {
+          "YouTube 検索": 100
+        },
+        "watch_time_hours": 0.0,
+        "average_view_percentage": 52.4,
+        "average_view_duration": "0:08",
+        "thumbnail_impressions": 464,
+        "thumbnail_ctr_percent": 0.4,
+        "thumbnail_metrics_scope": "詳細モードのショート集計。ショートフィード欄のインプレッションとCTRは未表示。"
+      },
+      "views_by_format_card": {
+        "videos": 18,
+        "shorts": 15,
+        "live": 2
+      },
+      "all_traffic_percent": {},
+      "net_subscribers_by_format_card": {}
+    },
+    "28d": {
+      "videos": {
+        "views": 61,
+        "impressions": 468,
+        "impressions_display": "468",
+        "ctr_percent": 6.4,
+        "average_view_duration": "5:04",
+        "traffic_percent": {
+          "関連動画": 60.7,
+          "YouTube 検索": 22.9,
+          "ブラウジング機能": 8.2,
+          "直接入力または不明": 4.9,
+          "外部": 1.6
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "live": {
+        "views": 3,
+        "impressions": 21,
+        "impressions_display": "21",
+        "ctr_percent": 4.8,
+        "average_view_duration": "0:09",
+        "traffic_percent": {
+          "YouTube 検索": 100.0
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "shorts": {
+        "views": 1494,
+        "engaged_views": 202,
+        "likes_net": 9,
+        "net_subscribers": 2,
+        "continued_viewing_percent": 12.3,
+        "swiped_away_percent": 87.7,
+        "traffic_percent": {
+          "ショート フィード": 93.0,
+          "YouTube 検索": 6.4,
+          "その他の YouTube 機能": 0.5,
+          "チャンネル ページ": 0.1,
+          "再生リスト": 0.1
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null
+      },
+      "views_by_format_card": {
+        "videos": 61,
+        "shorts": 1494,
+        "live": 3
+      },
+      "all_traffic_percent": {
+        "ショート フィード": 89.2,
+        "YouTube 検索": 7.2,
+        "関連動画": 2.4,
+        "その他の YouTube 機能": 0.5,
+        "その他": 0.8
+      },
+      "net_subscribers_by_format_card": {
+        "YouTube ショート": 2,
+        "動画": 0,
+        "ライブ配信": 0
+      }
+    }
+  },
+  "detailed_traffic_7d": {
+    "shorts": {
+      "source": "followup-shorts-traffic-7d.txt",
+      "total": {
+        "views": 15,
+        "watch_time_hours": 0.0,
+        "average_view_duration": "0:08",
+        "impressions": 464,
+        "ctr_percent": 0.4
+      },
+      "rows": [
+        {
+          "source": "YouTube 検索",
+          "views": 15,
+          "views_percent": 100,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 100,
+          "average_view_duration": "0:08",
+          "impressions": 464,
+          "ctr_percent": 0.4
+        }
+      ]
+    },
+    "videos": {
+      "source": "followup-videos-traffic-7d.txt",
+      "total": {
+        "views": 18,
+        "watch_time_hours": 1.1,
+        "average_view_duration": "4:50",
+        "impressions": 82,
+        "ctr_percent": 8.5
+      },
+      "rows": [
+        {
+          "source": "関連動画",
+          "views": 10,
+          "views_percent": 55.6,
+          "watch_time_hours": 1.1,
+          "watch_time_percent": 100.0,
+          "average_view_duration": "6:22",
+          "impressions": 61,
+          "ctr_percent": 11.5
+        },
+        {
+          "source": "YouTube 検索",
+          "views": 5,
+          "views_percent": 27.8,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 2.5,
+          "average_view_duration": "0:44",
+          "impressions": 17,
+          "ctr_percent": 0
+        },
+        {
+          "source": "直接入力または不明",
+          "views": 2,
+          "views_percent": 11.1,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 1.2,
+          "average_view_duration": "0:21",
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "ブラウジング機能",
+          "views": 1,
+          "views_percent": 5.6,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": null,
+          "impressions": 4,
+          "ctr_percent": 0
+        }
+      ]
+    }
+  },
+  "detailed_format_retention": {
+    "7d": {
+      "shorts": {
+        "source": "followup-shorts-retention-7d.txt",
+        "total": {
+          "average_view_duration": "0:08",
+          "average_view_percentage": 52.4,
+          "views": 15,
+          "continued_viewing_percent": 50.0
+        },
+        "rows": [
+          {
+            "duration_display": "0:16",
+            "title": "外は雪。部屋だけ、あたたかい。🎄 クリスマスジャズ #shorts",
+            "average_view_duration": "0:08",
+            "average_view_percentage": 52.4,
+            "views": 5,
+            "views_percent": 33.3,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:16",
+            "title": "ぽかぽかの窓辺、しっぽがゆれる。🐕 ジャズホップ #休憩BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 3,
+            "views_percent": 20.0,
+            "continued_viewing_percent": 0,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:16",
+            "title": "25分たったら、ひと伸び。🌙 ポモドーロ #勉強用BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 3,
+            "views_percent": 20.0,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "休憩おわり。もう25分。📚 #集中BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 6.7,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "あと3時間、集中する。⏱ ポモドーロ25分 #勉強用BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 6.7,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "夕焼けを追い越して。🚗 ドライブBGM #チルBGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 6.7,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "月がきれいな、夜だから。🌙 夜のジャズBGM #夜景BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 6.7,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:16",
+            "title": "休憩の合図は、この手のひら。📚 勉強用BGM #shorts",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 0,
+            "views_percent": 0.0,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          }
+        ],
+        "sort_basis": "画面に表示された順序を保持。全動画の取得は未保証。"
+      },
+      "videos": {
+        "source": "followup-videos-retention-7d.txt",
+        "total": {
+          "average_view_percentage": 7.2,
+          "views": 18,
+          "watch_time_hours": 1.1,
+          "net_subscribers": 0,
+          "average_view_duration": "4:50",
+          "impressions": 82,
+          "ctr_percent": 8.5
+        },
+        "rows": [
+          {
+            "duration_display": "1:02:56",
+            "title": "いってきます、の前に。｜朝BGM 1時間 明るいポップ 朝の支度・朝活",
+            "average_view_percentage": 9.8,
+            "views": 13,
+            "views_percent": 72.2,
+            "watch_time_hours": 1.0,
+            "watch_time_percent": 96.4,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "6:08",
+            "impressions": 65,
+            "ctr_percent": 10.8,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:31",
+            "title": "あと一ページ、のはずだった。｜犬と暮らす90秒の物語",
+            "average_view_percentage": 49.1,
+            "views": 2,
+            "views_percent": 11.1,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 2.3,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:44",
+            "impressions": 1,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "2:00:18",
+            "title": "炎をながめて、夜がふける。｜焚き火BGM 2時間 アコースティック・フォーク 秋の夜のリラックス・作業用",
+            "average_view_percentage": 0.3,
+            "views": 1,
+            "views_percent": 5.6,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.6,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:22",
+            "impressions": 0,
+            "ctr_percent": null,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "2:00:56",
+            "title": "急がない午後に。｜カフェBGM 2時間 アコースティック 作業用・読書用 テラス席",
+            "average_view_percentage": 0.3,
+            "views": 1,
+            "views_percent": 5.6,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.6,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:21",
+            "impressions": 0,
+            "ctr_percent": null,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "2:00:18",
+            "title": "小さな緑と、暮らす朝。｜朝BGM 2時間 オーガニック・ダウンテンポ 朝の支度・植物のある暮らし",
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 5.6,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.1,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": null,
+            "impressions": 1,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:30:10",
+            "title": "夕焼けを追い越して。｜ドライブBGM 90分 チル・夕方・夜ドライブ",
+            "average_view_percentage": null,
+            "views": 0,
+            "views_percent": 0.0,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": null,
+            "impressions": 1,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "3:00:22",
+            "title": "雪が積もるまで、集中する。｜ポモドーロタイマー 3時間 25分×6 勉強用BGM 冬 Lo-fi",
+            "average_view_percentage": null,
+            "views": null,
+            "views_percent": null,
+            "watch_time_hours": null,
+            "watch_time_percent": null,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": null,
+            "impressions": 1,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "2:00:22",
+            "title": "日が暮れるまで、集中する。｜ポモドーロタイマー 2時間 25分×4 勉強用BGM 夕方 Lo-fi",
+            "average_view_percentage": null,
+            "views": null,
+            "views_percent": null,
+            "watch_time_hours": null,
+            "watch_time_percent": null,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": null,
+            "impressions": 1,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "3:00:22",
+            "title": "今年も、ツリーを出した。｜クリスマスジャズ 3時間 雪の夜 作業用・勉強用・読書用BGM",
+            "average_view_percentage": null,
+            "views": null,
+            "views_percent": null,
+            "watch_time_hours": null,
+            "watch_time_percent": null,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": null,
+            "impressions": 8,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "2:00:18",
+            "title": "遠回りして、帰ろうか。｜夜のドライブBGM 2時間 ナイトドライブ・チル 作業用・リラックス",
+            "average_view_percentage": null,
+            "views": null,
+            "views_percent": null,
+            "watch_time_hours": null,
+            "watch_time_percent": null,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": null,
+            "impressions": 4,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          }
+        ],
+        "sort_basis": "画面に表示された順序を保持。全動画の取得は未保証。"
+      }
+    }
+  },
+  "overview_minus_format_card_views": {
+    "7d": 0,
+    "28d": 0
+  },
+  "latest_content": {
+    "7d": {
+      "title": "雪が積もるまで、集中する。｜ポモドーロタイマー 3時間 25分×6 勉強用BGM 冬 Lo-fi",
+      "video_id": null,
+      "elapsed_time_display": "最初の 11 時間",
+      "views": 0,
+      "average_view_percentage": null,
+      "average_view_duration": "0:00",
+      "ctr_percent": 0,
+      "likes": null,
+      "format": "video",
+      "related_7d_detail": null,
+      "decision": "最新は雪が積もるまで、集中する。の長尺カードに変わり、公開後11時間で0回・CTR0%・平均0:00。個別インプレッションと公開日時は未取得で、露出不足や内容の成否は判定しない。7日・28日表の期間と公開後カードは分離する。"
+    },
+    "28d": {
+      "title": "雪が積もるまで、集中する。｜ポモドーロタイマー 3時間 25分×6 勉強用BGM 冬 Lo-fi",
+      "video_id": null,
+      "elapsed_time_display": "最初の 11 時間",
+      "views": 0,
+      "average_view_percentage": null,
+      "average_view_duration": "0:00",
+      "ctr_percent": 0,
+      "likes": null,
+      "format": "video",
+      "related_7d_detail": null,
+      "decision": "最新は雪が積もるまで、集中する。の長尺カードに変わり、公開後11時間で0回・CTR0%・平均0:00。個別インプレッションと公開日時は未取得で、露出不足や内容の成否は判定しない。7日・28日表の期間と公開後カードは分離する。"
+    }
+  },
+  "raw_sources": [
+    {
+      "file": "content-all-28d.txt",
+      "captured_at_utc": "2026-12-03T12:01:23.219Z",
+      "captured_at_jst": "2026-12-03T21:01:23.219000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/05～2026/12/02",
+      "screenshot": "content-all-28d.jpg",
+      "sha256": "2d7269425464b1af07a359f6362af4e1abe93ae51e86bd262784b0fd81feb0b6",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-all-7d.txt",
+      "captured_at_utc": "2026-12-03T12:01:25.721Z",
+      "captured_at_jst": "2026-12-03T21:01:25.721000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": "content-all-7d.jpg",
+      "sha256": "dd6f92b92daaeee60190e388d2c450dbafac0cd15a58ad60a87dc1c200bb5627",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-live-28d.txt",
+      "captured_at_utc": "2026-12-03T12:01:49.779Z",
+      "captured_at_jst": "2026-12-03T21:01:49.779000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/05～2026/12/02",
+      "screenshot": "content-live-28d.jpg",
+      "sha256": "dda05d4da618fcefa73835d4f829c58c958be5178483d3e72cb24c3371239319",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-live-7d.txt",
+      "captured_at_utc": "2026-12-03T12:01:52.434Z",
+      "captured_at_jst": "2026-12-03T21:01:52.434000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": "content-live-7d.jpg",
+      "sha256": "777c606ed3ff1b6132c679c1a3ec1d5caf86b5ac820b24c504c1daf3fa497a96",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-shorts-28d.txt",
+      "captured_at_utc": "2026-12-03T12:02:03.803Z",
+      "captured_at_jst": "2026-12-03T21:02:03.803000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/05～2026/12/02",
+      "screenshot": "content-shorts-28d.jpg",
+      "sha256": "0d28b712a4491c2d3bd2a8d87c282177baa77c0f56e927c4cf18c6b97d12522a",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-shorts-7d.txt",
+      "captured_at_utc": "2026-12-03T12:02:06.547Z",
+      "captured_at_jst": "2026-12-03T21:02:06.547000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": "content-shorts-7d.jpg",
+      "sha256": "761ac1d14f89d5617dc38481ff3262667fd752f1e3d5fab03c4498163c490c6d",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-videos-28d.txt",
+      "captured_at_utc": "2026-12-03T12:01:36.727Z",
+      "captured_at_jst": "2026-12-03T21:01:36.727000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/05～2026/12/02",
+      "screenshot": "content-videos-28d.jpg",
+      "sha256": "eca5fdba566c2584e00554e059907dc21241c12d6deb3aadeb1b78fd3d03ee64",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-videos-7d.txt",
+      "captured_at_utc": "2026-12-03T12:01:39.221Z",
+      "captured_at_jst": "2026-12-03T21:01:39.221000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": "content-videos-7d.jpg",
+      "sha256": "2d04ad647a1296db21c83333c874442a6cfb51916b2ef8f50c2ffaa25e0ca2b9",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "followup-shorts-retention-7d.txt",
+      "captured_at_utc": "2026-12-03T12:02:32.466Z",
+      "captured_at_jst": "2026-12-03T21:02:32.466000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": null,
+      "sha256": "4c78c2c01efc15d6e049bd4d07c39732f272fdb4a17627956381fa4bb88b718f",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCkmt7bOABac3-NZUS-WpgKQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=SHORTS_FEED_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-shorts-traffic-7d.txt",
+      "captured_at_utc": "2026-12-03T12:02:37.061Z",
+      "captured_at_jst": "2026-12-03T21:02:37.061000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": null,
+      "sha256": "c2e525cec9223efb3be0a879da7f54b9699289e23490657a202f05d41dc7d047",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCkmt7bOABac3-NZUS-WpgKQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=AVERAGE_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-videos-retention-7d.txt",
+      "captured_at_utc": "2026-12-03T12:02:57.562Z",
+      "captured_at_jst": "2026-12-03T21:02:57.562000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": null,
+      "sha256": "71c98671407a93374f537a3f570f4ad5055202b168c17845a9c567a1603f7fc9",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCkmt7bOABac3-NZUS-WpgKQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27VIDEO_ON_DEMAND%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-videos-traffic-7d.txt",
+      "captured_at_utc": "2026-12-03T12:02:45.310Z",
+      "captured_at_jst": "2026-12-03T21:02:45.310000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": null,
+      "sha256": "179d7fe6b0c8740e57944ecfaa71bab35a17602b6c9c73947aae61560b7ee65a",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCkmt7bOABac3-NZUS-WpgKQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27VIDEO_ON_DEMAND%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=AVERAGE_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "overview-28d.txt",
+      "captured_at_utc": "2026-12-03T12:00:58.553Z",
+      "captured_at_jst": "2026-12-03T21:00:58.553000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/05～2026/12/02",
+      "screenshot": "overview-28d.jpg",
+      "sha256": "4e677bc439fb3ea21518bb67b58c9e55de09e17b57b7cc940ef6981cd9273959",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_overview"
+    },
+    {
+      "file": "overview-7d.txt",
+      "captured_at_utc": "2026-12-03T12:01:01.100Z",
+      "captured_at_jst": "2026-12-03T21:01:01.100000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/26～2026/12/02",
+      "screenshot": "overview-7d.jpg",
+      "sha256": "16a89809c797445d121103206cda01d858f99cb8c3f487fadd6562eb4052e690",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_overview"
+    }
+  ],
+  "overview_supplemental_screenshots": [
+    "overview-7d-lower.jpg",
+    "overview-28d-lower.jpg"
+  ],
+  "capture_window_utc": {
+    "start": "2026-12-03T12:00:58.553Z",
+    "end": "2026-12-03T12:02:57.562Z"
+  },
+  "acquired_at_jst": {
+    "start": "2026-12-03T21:00:58.553000+09:00",
+    "end": "2026-12-03T21:02:57.562000+09:00"
+  },
+  "comparison_to_previous_record": {
+    "previous_date_jst": "2026-12-02",
+    "note": "前日12/2の記録と、重複する移動窓を比較。窓から11/25が外れ12/2が入る。集計値の差を当日の日別実績とは扱わない。28日値の減少を当日の減少と解釈しない。丸め表示は差の計算から除外。",
+    "overview": {
+      "7d": {
+        "views": -24,
+        "watch_time_hours": 0.0,
+        "net_subscribers": 0
+      },
+      "28d": {
+        "views": -133,
+        "watch_time_hours": -0.1,
+        "net_subscribers": 0
+      }
+    },
+    "current_subscribers_delta": 0,
+    "realtime_48h_views_delta": -8,
+    "format_7d": {
+      "shorts": {
+        "views": -23,
+        "engaged_views": -4,
+        "likes_net": 0,
+        "net_subscribers": 0,
+        "continued_viewing_percent": 35.3,
+        "watch_time_hours": 0.0,
+        "average_view_percentage": -1.9,
+        "thumbnail_impressions": -4,
+        "thumbnail_ctr_percent": -0.9
+      },
+      "videos": {
+        "views": -1,
+        "impressions": -7,
+        "ctr_percent": -0.5,
+        "watch_time_hours": 0.0,
+        "average_view_percentage": 0.5,
+        "detailed_ctr_percent": -0.5,
+        "net_subscribers": 0
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "ctr_percent": 0.0
+      }
+    },
+    "format_28d": {
+      "shorts": {
+        "views": -132,
+        "engaged_views": -15,
+        "likes_net": -1,
+        "net_subscribers": 0,
+        "continued_viewing_percent": 0.1,
+        "swiped_away_percent": -0.1
+      },
+      "videos": {
+        "views": -1,
+        "impressions": -22,
+        "ctr_percent": 0.1
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "ctr_percent": 0.0
+      }
+    },
+    "comparison_gap_days": 1,
+    "intervening_missing_dates": []
+  },
+  "sharing": {
+    "repository": "yasukawa1980/youtube",
+    "branch": "bgm/production",
+    "shared_scope": "数値と検証結果のreport.json。原文と画面証拠はMacの一時フォルダに保持。",
+    "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-03/iro-sounds"
+  },
+  "studio_measurement_notice": {
+    "notice": "視聴回数と総再生時間に、テレビでコンテンツを一緒に視聴しているユーザーの共視聴が含まれるようになりました。このため、直近の数値が高くなっている場合があります。",
+    "source": "overview-28d.txt",
+    "comparison_limit": "今回の増減のうち共視聴の寄与は未確認。"
+  },
+  "data_quality": {
+    "channel_identity_verified_on_all_sources": true,
+    "core_sources_validated": 10,
+    "additional_detail_sources": 4,
+    "flags": [
+      "7日スワイプ率は詳細表に未表示。",
+      "下部の流入元・エンゲージメントカードは主要指標の選択期間と独立して28日表示。",
+      "公開後のカードと7日詳細表は期間が異なる。同題の動画はID一致を確認するまで紐付けない。",
+      "共視聴の集計や反映時点の影響は個別に確認できていない。異なる集計範囲の値を相互補完しない。",
+      "28日登録純増は概要+1、形式別合計+2。",
+      "形式別28日再生時間・平均割合、および7日ライブ再生時間は表示範囲で未取得のためnull。総平均から逆算しない。",
+      "動画別公開日時と個別フィード分母は未取得。公開後経過を揃えた動画間評価は未実施。",
+      "7日ショートの総再生時間0.0時間は小数1桁表示。完全に0だったとの意味には使わない。",
+      "7日ショート継続50.0%はエンゲージビュー2回の小標本。流入表に表示された視聴はYouTube検索15回のみで、個別フィード分母は未取得。改善と断定しない。",
+      "7日長尺の関連経由再生時間割合100.0%に対し他の流入にも正の割合が表示され、割合合計は100%を超える。丸め・集計時点の影響は未確定で表示値を保持。",
+      "最新長尺は公開後11時間。個別公開日時と露出は未取得で、末日12/2の7日集計に含まれるかは未確認。"
+    ]
+  },
+  "publication_constraints_respected": "Studioの動画・設定・公開状態・予約・コメントは変更なし。",
+  "facts": [
+    "7日（11/26～12/02）は35回・1.1時間・登録純増+0。前回差は{'views': -24, 'watch_time_hours': 0.0, 'net_subscribers': 0}。28日（11/05～12/02）は1558回・6.2時間・登録純増+1。現在登録12人（前回差+0）。",
+    "48時間6回（前回差-8）。上位は「外は雪。部屋だけ、あたたかい。🎄 クリスマスジャズ #shorts」3回、「いってきます、の前に。｜朝BGM 1時間 明るいポップ 朝の支度・朝活」2回、「休憩おわり。もう25分。📚 #集中BGM」1回。",
+    "7日長尺は18回・1.1時間・平均4:50・平均割合7.2%。インプレッション82、CTR主要カード8.5%・詳細表8.5%。",
+    "7日ショートは15回・エンゲージビュー2回・0.0時間。平均0:08・平均割合52.4%・継続50.0%。28日継続12.3%・スワイプ87.7%。7日スワイプ率は未表示。",
+    "形式別28日と7日ライブの表示値、7日流入別件数・再生時間、動画別平均時間・平均割合は各構造化欄へ保存。取得できない項目はnull。下部28日カードを7日値として扱わない。",
+    "前日12/2との比較で7日視聴59→35回、再生1.1時間で同じ。ショート38→15回、エンゲージビュー6→2回。比較窓は11/25～12/01から11/26～12/02へ移り、11/25が外れた。",
+    "ショート流入の表示は検索15回・100%。前日のショートフィード18回の行は今回の表には未表示。未表示を0回とは扱わない。外は雪の同題7日行は24→5回・平均0:07→0:08・45.4→52.4%・継続6.7→100%。少数の集計範囲が変わった比較として保存。",
+    "48時間14→6回、登録12人で同じ。28日純増は概要+1、形式別ショート+2・長尺0・ライブ0に差がある。7日純増は概要・ショート・長尺とも0。",
+    "朝BGMの7日行は14→13回・再生1.0時間で同じ・平均5:35→6:08・平均割合8.9→9.8%。最新カードは公開後11時間の長尺・雪が積もるまで、集中する。に変わり、0回・CTR0%・平均0:00。"
+  ],
+  "video_sample_comparison": {
+    "period": "7d",
+    "note": "同題で一意に一致した前回行と今回行を表示比較。個別ID未照合の行は動画同一性を確定しない。公開後の同条件比較ではない。",
+    "rows": [
+      {
+        "format": "shorts",
+        "title": "外は雪。部屋だけ、あたたかい。🎄 クリスマスジャズ #shorts",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:16",
+          "title": "外は雪。部屋だけ、あたたかい。🎄 クリスマスジャズ #shorts",
+          "average_view_duration": "0:07",
+          "average_view_percentage": 45.4,
+          "views": 24,
+          "views_percent": 63.2,
+          "continued_viewing_percent": 6.7,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "0:16",
+          "title": "外は雪。部屋だけ、あたたかい。🎄 クリスマスジャズ #shorts",
+          "average_view_duration": "0:08",
+          "average_view_percentage": 52.4,
+          "views": 5,
+          "views_percent": 33.3,
+          "continued_viewing_percent": 100,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 7.0,
+          "views": -19,
+          "views_percent": -29.9,
+          "continued_viewing_percent": 93.3
+        }
+      },
+      {
+        "format": "shorts",
+        "title": "ぽかぽかの窓辺、しっぽがゆれる。🐕 ジャズホップ #休憩BGM",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:16",
+          "title": "ぽかぽかの窓辺、しっぽがゆれる。🐕 ジャズホップ #休憩BGM",
+          "average_view_duration": null,
+          "average_view_percentage": null,
+          "views": 3,
+          "views_percent": 7.9,
+          "continued_viewing_percent": 0,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "0:16",
+          "title": "ぽかぽかの窓辺、しっぽがゆれる。🐕 ジャズホップ #休憩BGM",
+          "average_view_duration": null,
+          "average_view_percentage": null,
+          "views": 3,
+          "views_percent": 20.0,
+          "continued_viewing_percent": 0,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "views": 0,
+          "views_percent": 12.1,
+          "continued_viewing_percent": 0
+        }
+      },
+      {
+        "format": "shorts",
+        "title": "25分たったら、ひと伸び。🌙 ポモドーロ #勉強用BGM",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:16",
+          "title": "25分たったら、ひと伸び。🌙 ポモドーロ #勉強用BGM",
+          "average_view_duration": null,
+          "average_view_percentage": null,
+          "views": 3,
+          "views_percent": 7.9,
+          "continued_viewing_percent": null,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "0:16",
+          "title": "25分たったら、ひと伸び。🌙 ポモドーロ #勉強用BGM",
+          "average_view_duration": null,
+          "average_view_percentage": null,
+          "views": 3,
+          "views_percent": 20.0,
+          "continued_viewing_percent": null,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "views": 0,
+          "views_percent": 12.1
+        }
+      },
+      {
+        "format": "videos",
+        "title": "いってきます、の前に。｜朝BGM 1時間 明るいポップ 朝の支度・朝活",
+        "video_id": null,
+        "previous": {
+          "duration_display": "1:02:56",
+          "title": "いってきます、の前に。｜朝BGM 1時間 明るいポップ 朝の支度・朝活",
+          "average_view_percentage": 8.9,
+          "views": 14,
+          "views_percent": 73.7,
+          "watch_time_hours": 1.0,
+          "watch_time_percent": 96.4,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "5:35",
+          "impressions": 71,
+          "ctr_percent": 11.3,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "1:02:56",
+          "title": "いってきます、の前に。｜朝BGM 1時間 明るいポップ 朝の支度・朝活",
+          "average_view_percentage": 9.8,
+          "views": 13,
+          "views_percent": 72.2,
+          "watch_time_hours": 1.0,
+          "watch_time_percent": 96.4,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "6:08",
+          "impressions": 65,
+          "ctr_percent": 10.8,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.9,
+          "views": -1,
+          "views_percent": -1.5,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": -6,
+          "ctr_percent": -0.5
+        }
+      },
+      {
+        "format": "videos",
+        "title": "あと一ページ、のはずだった。｜犬と暮らす90秒の物語",
+        "video_id": null,
+        "previous": {
+          "duration_display": "1:31",
+          "title": "あと一ページ、のはずだった。｜犬と暮らす90秒の物語",
+          "average_view_percentage": 49.1,
+          "views": 2,
+          "views_percent": 10.5,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 2.3,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "0:44",
+          "impressions": 1,
+          "ctr_percent": 0,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "1:31",
+          "title": "あと一ページ、のはずだった。｜犬と暮らす90秒の物語",
+          "average_view_percentage": 49.1,
+          "views": 2,
+          "views_percent": 11.1,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 2.3,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "0:44",
+          "impressions": 1,
+          "ctr_percent": 0,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 0.6,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": 0,
+          "ctr_percent": 0
+        }
+      },
+      {
+        "format": "videos",
+        "title": "炎をながめて、夜がふける。｜焚き火BGM 2時間 アコースティック・フォーク 秋の夜のリラックス・作業用",
+        "video_id": null,
+        "previous": {
+          "duration_display": "2:00:18",
+          "title": "炎をながめて、夜がふける。｜焚き火BGM 2時間 アコースティック・フォーク 秋の夜のリラックス・作業用",
+          "average_view_percentage": 0.3,
+          "views": 1,
+          "views_percent": 5.3,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.6,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "0:22",
+          "impressions": 0,
+          "ctr_percent": null,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "2:00:18",
+          "title": "炎をながめて、夜がふける。｜焚き火BGM 2時間 アコースティック・フォーク 秋の夜のリラックス・作業用",
+          "average_view_percentage": 0.3,
+          "views": 1,
+          "views_percent": 5.6,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.6,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "0:22",
+          "impressions": 0,
+          "ctr_percent": null,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 0.3,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": 0
+        }
+      },
+      {
+        "format": "videos",
+        "title": "急がない午後に。｜カフェBGM 2時間 アコースティック 作業用・読書用 テラス席",
+        "video_id": null,
+        "previous": {
+          "duration_display": "2:00:56",
+          "title": "急がない午後に。｜カフェBGM 2時間 アコースティック 作業用・読書用 テラス席",
+          "average_view_percentage": 0.3,
+          "views": 1,
+          "views_percent": 5.3,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.6,
+          "net_subscribers": null,
+          "net_subscribers_percent": null,
+          "average_view_duration": "0:21",
+          "impressions": 0,
+          "ctr_percent": null,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "2:00:56",
+          "title": "急がない午後に。｜カフェBGM 2時間 アコースティック 作業用・読書用 テラス席",
+          "average_view_percentage": 0.3,
+          "views": 1,
+          "views_percent": 5.6,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.6,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "0:21",
+          "impressions": 0,
+          "ctr_percent": null,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 0.3,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "impressions": 0
+        }
+      }
+    ]
+  },
+  "hypotheses": [
+    "7日視聴24回減のうち23回はショート。11/25が窓から外れたことと、外は雪などの視聴構成の入替が関係する可能性がある。日別全数値や同一固定期間の再取得はなく、当日実績や露出停止とは断定しない。",
+    "ショート継続50.0%への上昇はエンゲージビュー2回と検索中心の小標本。外は雪の100%もフィード分母を確認できず、冒頭改善の効果とは評価しない。新しい長尺の公開後11時間0回も標本不足で判断保留。"
+  ],
+  "recommendations": [
+    {
+      "id": "iro-short-same-age-review",
+      "status": "既存候補を保留・同条件の標本不足",
+      "proposal": "「外は雪」の冒頭の画と音を同じ16秒のクリスマス3本と比較し、公開後24時間のフィード露出と継続率を揃えて次作候補を検討する。",
+      "evidence": "今回の7日全ショート15回・エンゲージビュー2回、外は雪5回・継続100%。前日の24回・6.7%は別の移動窓。個別フィード分母が未取得で、現在の少数値で採否を変更しない。",
+      "execution": "提案記録のみ。変更・制作・投稿は行わない。"
+    }
+  ]
+}

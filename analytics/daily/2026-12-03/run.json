@@ -1,0 +1,52 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-03",
+  "heartbeat_at_utc": "2026-12-03T11:55:51.908Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-03T12:05:59.225436+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.jpg"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-03",
+  "analysis_tab_ids": [
+    "604614810"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 31,
+  "channel_identity_sources_count": 2,
+  "main_screenshot_count": 20,
+  "supplemental_screenshot_count": 5,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "Whispersライブ28日インプレッションの描画を再確認し12を保存。",
+    "IRO詳細表の記録後にブラウザ操作が時間切れとなり、状態を再取得。保存済み4詳細表と開いていたアカウントメニューを確認し、元のWhispersへ復元。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-02",
+    "gap_days": 1,
+    "intervening_missing_dates": [],
+    "note": "重複する移動窓の比較。11/25が外れ12/2が入る。12/1の欠測記録は変更しない。"
+  },
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": [
+    "両チャンネルとも取得・元のチャンネルへの復元は成功。登録者はIRO12人・Whispers69人で変わらず。",
+    "IRO7日59→35回はショート38→15回と少数標本を含み、再生時間は1.1時間で同じ。Whispers7日再生21.4→16.2時間は既存朗読の移動窓の変化を含み、48時間は70→81回。新たに実行すべき変更を確定できる証拠はない。",
+    "小春日和の突出値は前日と同じ。既存候補2件を保留・継続し、新しい改善提案やユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "updated_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
