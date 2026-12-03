@@ -51,14 +51,25 @@ def design(k,s,sh,ev,folder):
         file=folder/f'{f:06}.jpg';p.im.save(file,quality=96,subsampling=0)
         stages.append(dict(frame=f,file=str(file),geometry=geo,text=p.metrics))
     return stages
-def render(lang,s):
+def render(lang,s,only=None):
     base=ROOT/lang;suffix='_4k' if s==2 else ''
     folder=base/('_work/render'+suffix);folder.mkdir(parents=True,exist_ok=True)
     plan=read(base/'records/shot_plan.json');events=read(base/'records/phrase_events.json')
     ev={e['key']:e['frame'] for e in events}
     version=hashlib.sha256(''.join(sha(HERE/p) for p in ('wom18_render.py','wom18_graphics.py','wom18_art.py','wom18_制作依頼_20261204.md')).encode()).hexdigest()
+    prior={}
+    if only:
+        recorded=read(base/f'records/render_shots{suffix}.json')
+        hashes=read(folder/'assembly.json')['shots']
+        prior={sh['key']:(sh,digest) for sh,digest in zip(recorded,hashes,strict=True)}
+        assert set(only)<=set(prior)
     for sh in plan:
         k=sh['key'];n=sh['frames']
+        if only and k not in only:
+            old,digest=prior[k]
+            assert all(sh[field]==old[field] for field in ('start','end','frames','segment'))
+            assert sha(Path(old['file']))==digest
+            sh.update(old);continue
         if k in ('opening','endcard'):
             sh['file']=str(OP if k=='opening' else END);continue
         clip=folder/(k+'.mp4');stamp=folder/(k+'.json')
@@ -117,4 +128,4 @@ if __name__=='__main__':
     for cid in ('P09-03','P10-06'):
         phones=read(ROOT/f'audio/en/sentences/{cid}.json')['phonemes']
         assert ' ˈɛs ' not in phones, 'Correct detached possessive s before encoding'
- render(sys.argv[1],int(sys.argv[2]))
+ render(sys.argv[1],int(sys.argv[2]),sys.argv[3:] or None)

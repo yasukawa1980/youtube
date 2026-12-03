@@ -20,12 +20,19 @@ TOP={'D_card_gjermundbu':['farm','date43','iron','nohorns'],
      'D_card_bayreuth':['bayreuth','ring','costumes','hunding']}
 CHRONO=['bronzeage','tors','viking','tegner','hunding']
 EDGES=[(35,424),(437,690),(704,1144),(1157,1493),(1507,1885)]
+TIMELINE_LINES={
+ 'bronzeage':(['C. 900 BC · VEKSØ:', 'HORNED BRONZE', 'HELMETS'], ['紀元前900年ごろ・','ヴェクスー：','角のある青銅の兜']),
+ 'tors':(['C. AD 600 ·','TORSLUNDA'], ['西暦600年ごろ・','トルスルンダ']),
+ 'viking':(['793–1066 ·','VIKING AGE ·','NO HORNED','HELMET FOUND'], ['793〜1066年・','バイキングの時代・','角の兜は出土なし']),
+ 'tegner':(['1825 · TEGNÉR:', 'EAGLE WINGS'], ['1825年・テグネール：','鷲の翼']),
+ 'hunding':(['1876 · BAYREUTH:', "HUNDING'S HORNS"], ['1876年・バイロイト：','フンディングの角']),
+}
 def intensity(f,e):
     return max(0.,min(1.,(f-e)/7.5))
 def mix(col,amount):
     a,b=ImageColor.getrgb(PAPER),ImageColor.getrgb(col)
     return '#%02x%02x%02x'%tuple(round(x+(y-x)*amount) for x,y in zip(a,b))
-def paired(p,val,b,sz,jp,ink,edge,stack=False):
+def paired(p,val,b,sz,jp,ink,edge,manual=None):
     x,y,r,z=b;en,ja=val.split('｜')
     if edge:p.box(b,PAPER,edge,2)
     before=len(p.metrics)
@@ -37,6 +44,9 @@ def paired(p,val,b,sz,jp,ink,edge,stack=False):
         options=[(en[:i+1].strip(),en[i+3:].strip()) for i in range(len(en)-2) if en[i:i+3]==' · ']
         options=[(a+' ·',b) for a,b in options if all(p.d.textlength(v,font=font(sz*p.s,'main')) <= (r-x-28)*p.s for v in (a+' ·',b))]
         if options:rows=list(min(options,key=lambda pair:abs(len(pair[0])-len(pair[1]))))
+    if manual:
+        rows,jrows=manual
+        assert ' '.join(rows)==en and ''.join(jrows)==ja
     h=len(rows)*eh+len(jrows)*jh+gap
     assert h <= z-y-6,(val,h,z-y,rows,jrows)
     t=y+(z-y-h)/2
@@ -56,7 +66,7 @@ def board(k,s,f,ev):
         if f<t:continue
         y=562-23*(1-intensity(f,t));bounds=(x,y,r,y+275)
         p.line([((x+r)/2,y+275),((x+r)/2,848)],RULE,2)
-        paired(p,TL[key],bounds,42,24,INK,RULE)
+        paired(p,TL[key],bounds,42,24,INK,RULE,TIMELINE_LINES[key])
     if k=='D_tl_all' and f>=ev['added']:
         p.text('ADDED IN THE 19TH CENTURY｜19世紀に付け足された',(1080,854,1770,904),24,'ja')
     if k in TOP:

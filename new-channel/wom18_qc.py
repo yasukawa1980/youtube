@@ -129,17 +129,22 @@ def check(lang,s):
     with Image.open(path) as plate:ref=np.asarray(plate.resize((1280,720),Image.Resampling.LANCZOS),dtype=np.int16)
     err=float(np.abs(ref-np.asarray(img(f),dtype=np.int16)).mean());assert err<6,(k,err)
     errors.append(dict(key=k,frame=f,mean_abs_difference=err))
- decoded=[]
+ decoded=[];line_checks=[];timeline_bottom=0
  for sh in [x for x in shots if x['key'].startswith('D_')]:
     st=sh['stages'][-1];actual=decoded_frame(src,sh['end']-1,s)
     bg=np.median(actual[907*s:920*s,65*s:140*s],axis=(0,1)).astype(int)
+    def lum(x):return luminance('#%02x%02x%02x'%tuple(x))
+    rule=np.median(actual[850*s:852*s,90*s:215*s],axis=(0,1)).astype(int)
+    line_ratio=(lum(bg)+.05)/(lum(rule)+.05)
+    assert line_ratio>=4.5,(sh['key'],line_ratio)
+    line_checks.append(dict(key=sh['key'],contrast=round(line_ratio,3)))
+    timeline_bottom=max(timeline_bottom,852*s,max(t['ink_box'][3] for t in st['text']))
     with Image.open(st['file']) as ref:
         for row in st['text']:
             l,t,r,b=row['ink_box'];tile=np.asarray(ref.crop((l,t,r,b)),dtype=np.int16)
             mask=np.max(abs(tile-ImageColor.getrgb(row['color'])),axis=2)<12
             if not mask.any():continue
             fg=np.median(actual[t:b,l:r][mask],axis=0).astype(int)
-            lum=lambda x:luminance('#%02x%02x%02x'%tuple(x))
             ratio=(lum(bg)+.05)/(lum(fg)+.05)
             assert ratio>=4.5,(sh['key'],row['text'],ratio)
             decoded.append(dict(key=sh['key'],text=row['text'],contrast=round(ratio,3)))
@@ -148,7 +153,7 @@ def check(lang,s):
  q=json.loads(re.findall(r'\{\s*"input_i".*?\}',aud.stderr,re.S)[-1]);assert abs(float(q['input_i'])+16)<.5 and float(q['input_tp'])<=-1
  sil=subprocess.run([*FF,'-v','info','-hide_banner','-i',str(src),'-vn','-af','silencedetect=noise=-60dB:d=1','-f','null','-'],capture_output=True,text=True,check=True).stderr
  assert 'silence_start' not in sil
- save(dst/f'records/technical_qc{sf}.json',dict(file=src.name,sha256=sha(src),decoded_frames=n,profile=v['profile'],pixel_format=v['pix_fmt'],fps=v['avg_frame_rate'],decode_warnings=0,endcard_seconds=10,loudness=q,silences_over_one_second=0,motion=motion,layout=layouts,scales=scales,decoded_contrast=decoded,decoded_plates=errors,timeline_subtitle_clearance=top-904*s))
+ save(dst/f'records/technical_qc{sf}.json',dict(file=src.name,sha256=sha(src),decoded_frames=n,profile=v['profile'],pixel_format=v['pix_fmt'],fps=v['avg_frame_rate'],decode_warnings=0,endcard_seconds=10,loudness=q,silences_over_one_second=0,motion=motion,layout=layouts,scales=scales,decoded_contrast=decoded,decoded_plates=errors,line_checks=line_checks,timeline_subtitle_clearance=top-timeline_bottom))
  print('QC',lang,s,[(m['key'],round(m['ratio'],3) if m['ratio'] else None) for m in motion],flush=True)
 if __name__=='__main__':
  if sys.argv[1]=='subtitles':subs(sys.argv[2])

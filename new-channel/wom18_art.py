@@ -56,6 +56,10 @@ def panel(k,s,u=0,marked=False):
     def origin(c,span,dim):
         return max(0,min(c-span/2,dim-span)) if span<dim else (dim-span)/2
     left=origin(cx,w/scale,iw);top=origin(cy,h/scale,ih)
+    if k=='H09-X' and s==2:
+        # At native magnification both details fit inside the viewport. Keep the
+        # cited lines centred as the camera travels up the narrow advertisement.
+        top=cy-h/(2*scale)
     tile=im.transform((w,h),Image.Transform.AFFINE,(1/scale,0,left,0,1/scale,top),Image.Resampling.BICUBIC,fillcolor=PAPER)
     p.im.paste(tile,(690*s,0))
     if marked and target:
@@ -87,6 +91,6 @@ def opening_layer(s,folder):
     title.pair('DID VIKINGS REALLY WEAR HORNED HELMETS?｜バイキングは本当に角のある兜をかぶっていたのか',(0,0,1520,170),64,36,None,PAPER)
     title.im.crop((0,0,1520*s,170*s)).save(folder/'title.png')
     tag=Plate(s);tag.box((0,0,790,107),INK)
-    block(tag,'PAINTING｜絵画   Anna Boberg · Beach. Study from North Norway',15,12,762,23,'ja',PAPER)
-    block(tag,'Undated, before 1935 · Nationalmuseum, NM 4323 (Public Domain)',15,66,762,22,'small',PAPER)
+    block(tag,'PAINTING｜絵画   Anna Boberg · Beach. Study from North Norway',15,16,762,20,'ja',PAPER)
+    block(tag,'Undated, before 1935 · Nationalmuseum, NM 4323 (Public Domain)',15,60,762,22,'small',PAPER)
     tag.im.crop((0,0,790*s,107*s)).save(folder/'tag.png')
