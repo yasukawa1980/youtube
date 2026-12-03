@@ -112,4 +112,9 @@ def assemble(lang,s,plan,r):
  except BaseException:enc.kill();enc.wait();raise
  tmp.replace(out);save(state,sig)
 
-if __name__=='__main__':render(sys.argv[1],int(sys.argv[2]))
+if __name__=='__main__':
+ if sys.argv[1]=='en':
+    for cid in ('P09-03','P10-06'):
+        phones=read(ROOT/f'audio/en/sentences/{cid}.json')['phonemes']
+        assert ' ˈɛs ' not in phones, 'Correct detached possessive s before encoding'
+ render(sys.argv[1],int(sys.argv[2]))

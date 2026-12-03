@@ -39,6 +39,16 @@ def panel(k,s,u=0,marked=False):
     w,h=1230*s,1080*s
     initial=min(w/iw,h/ih,1);scale=initial;cx=iw*.5;cy=ih*.5
     target=FOCUS.get(k);rect=None
+    if k=='H09-X' and u>0:
+        # Locate the whole advertisement before tightening on the title and plate count.
+        ad=(.39,.08,.67,.68)
+        if u<=.45:
+            target=ad;u=u/.45
+        else:
+            l,t,r,b=ad
+            initial=min(1,w/((r-l)*iw*1.065),h/((b-t)*ih*1.13))
+            scale=initial;cx=iw*(l+r)/2;cy=ih*(t+b)/2
+            u=(u-.45)/.55
     if target:
         l,t,r,b=target
         dest=min(1,w/((r-l)*iw*1.065),h/((b-t)*ih*1.13))

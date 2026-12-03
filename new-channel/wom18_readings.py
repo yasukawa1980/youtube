@@ -3,6 +3,9 @@ from wom18_voice import ROOT, save
 
 # Only words whose initial model reading differs from the producer's reading.
 ENGLISH = {
+    "Esaias Tegnér's": ("eh-SYE-us teng-NAIR'z",'ɛsˈaɪəs tɛŋnˈɛɹz'),
+    "Frithiof's": ("FRIT-yof's",'fɹˈɪtjɔfs'),
+    "Doepler's": ("DUP-ler'z",'dˈʊplɚz'),
     'Gjermundbu': ('YER-moond-boo','jˈɜːɹmuːndbuː'),
     "Njál's": ("NYOWL'S",'njˈaʊlz'),
     'Gunnar': ('GOON-ar','ɡˈuːnɑːɹ'),
