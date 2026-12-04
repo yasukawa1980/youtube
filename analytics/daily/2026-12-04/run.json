@@ -1,0 +1,51 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-04",
+  "heartbeat_at_utc": "2026-12-04T12:02:42.491Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-04T12:13:15.798356+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.jpg"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-04",
+  "analysis_tab_ids": [
+    "604614841"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 31,
+  "channel_identity_sources_count": 3,
+  "main_screenshot_count": 20,
+  "supplemental_screenshot_count": 5,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "Whispersライブ28日インプレッションの描画を再確認し12を保存。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-03",
+    "gap_days": 1,
+    "intervening_missing_dates": [],
+    "note": "7日窓は11/26が外れ12/3が入る。28日窓は11/5が外れる。12/1の欠測記録は変更しない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Whispersの7日総再生時間が12/2の21.4時間から16.2、11.6時間へ減少（2日差-45.8%）。関連動画経由の長尺再生時間も17.6→13.6→9.1時間。集計窓の入替を含み原因未確定だが、複数回の取得での重要な変化として通知。",
+    "IROは48時間6→88回、うち雪が降ってきた82回。新作中心の増加だが7日同題行63回・継続29.0%は別期間・個別ID未照合で、同じ公開後経過の比較ができるまで改善判断を保留。",
+    "両チャンネル取得と元のWhispersへの復元は成功。既存候補2件を継続し、新しい改善候補やユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "updated_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
