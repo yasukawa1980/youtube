@@ -1,6 +1,6 @@
-# Quiet Origins 第19話「除夜の鐘はなぜ108回つくのか」：テーマ設計と台本 v01（2026-12-05 Claude）
+# Quiet Origins 第19話「除夜の鐘はなぜ108回つくのか」：テーマ設計と台本 v02（2026-12-05 Claude）
 
-管理ID：`wom19`（神話シリーズ第19話。エピソードのフォルダは制作依頼のときに `episodes/EP019_JoyaNoKane/` を作る）。状態：**v01 本人了承（2026-12-05「推奨どおりでOK」：題は案A、章立てそのまま、公開12/15（火）18:00・予備12/18）。[素材探し依頼](wom19_素材探し依頼_20261205.md)をCodexへ渡した。** 史実はClaudeの下調べで、Codexの原典照合の前。「要照合」の点は照合のあとv02で言い方を決める。音声・映像は未制作。
+管理ID：`wom19`（神話シリーズ第19話。エピソードのフォルダは制作依頼のときに `episodes/EP019_JoyaNoKane/` を作る）。状態：**v01 本人了承（2026-12-05「推奨どおりでOK」：題は案A、章立てそのまま、公開12/15（火）18:00・予備12/18）。[素材探し依頼](wom19_素材探し依頼_20261205.md)をCodexへ渡した。** 12/5、Codexの[原典照合](research/wom19_原典訳文_20261205.md)と[素材候補](wom19_素材候補_20261205.md)（PD・CC0 26作品・原寸30点、ESD-02の原寸SHA-256はClaudeが全件再計算して一致）を反映して**v02**にした。**v02は本人確認待ち。** 下の「結論の見込み」「素材の割り当て（v01）」「台本v01」はv01の記録として残す。**正は「台本 v02」以降。** 音声・映像は未制作。
 
 - 本人（12/5）「次作をお願いします」→ QO第19話を選択 → 題材3案（除夜の鐘・ヤドリギのキス・ケルベロス、[題材候補](wom19_題材候補_20261205.md)）から **除夜の鐘・12/15** を選択。
 - 公開は **12/15（火）18:00**（QOの本編は火・金18時）。間に合わなければ **12/18（金）18:00**。
@@ -62,6 +62,143 @@
 - **AIで人物・場面を作らない。** AI映像は使わない。
 - 第1〜18話・絵画01・02で使った作品は使わない（第5話天狗・第14話鬼の浮世絵と重ならないようにする）。
 - **読み**：joya no kane、Kan'ei-ji、Ueno、JOAK、Chixiu Baizhang Qinggui（英語では *the Rules of Purity of Baizhang*、Imperial edition）、Lang Ying、*Qixiu Leigao*、bonnō、shiku hakku、the twenty-four solar terms、the seventy-two seasons。日本語は、除夜の鐘、寛永寺、上野、『勅修百丈清規』（ちょくしゅうひゃくじょうしんぎ）、郎瑛（ろうえい）、『七修類稿』（しちしゅうるいこう）、煩悩、四苦八苦、二十四節気、七十二候。
+
+## 台本 v02 で変えたこと（2026-12-05 Claude・Codexの原典照合を反映）
+
+| 段落 | v01 | v02 | 根拠（[原典照合](research/wom19_原典訳文_20261205.md)） |
+|---|---|---|---|
+| P03 | 「明け方と日暮れに大鐘を108回」 | **三十六回ずつ三度、合わせて百八回**（朝も夕も） | 『勅修百丈清規』巻八 法器章「大鐘」：凡三通各三十六下、總一百八下。室町刊本（NDL）66コマで頁画像も確認（照合1） |
+| P04 | 「禅とともに寺の規則と鐘も日本へ来た」 | **日本には奈良時代より前から寺の鐘があった**（698年の銘の鐘）。鎌倉時代に宋で修行した僧が**禅寺の暮らしの作法**を伝えた。百八打は禅寺の朝夕の日課 | 妙心寺鐘（698年）・道元・建長寺鐘（1255年）（照合7）。日本で初めて百八打をした寺と年は未確認なので言わない |
+| P05 | 「一つの数え方で108」 | 古い仏教の論書（『大智度論』）が**十と九十八を合わせて百八**と数える例を足した。数え方が一通りでないことは維持 | 『大智度論』巻七「十纏、九十八結，為百八煩惱」（照合2） |
+| P06 | 「108の鐘は一年を表すと書いた」 | 郎瑛は**朝夕の鐘の**百八を一年の暦に重ねた、と対象を明確に | 『七修類稿』巻四十一「鐘聲數珠」（照合3）。頁画像は権利表示がなく素材には使わない→文字カード |
+| P07 | 「のちに生まれた遊び心のある説明」 | 「苦」と「九」が同じ「く」と読める日本語の掛けことば。**いつから言われたかは分からない** | 初出未確認。2002年の文章が確認できる最古（照合4） |
+| P08 | 「どれが本当の理由かを教える古い記録はない」 | 清規は**打ち方**、郎瑛は**暦の説明**を残すが、**最初に百八を選んだ理由はどちらにもない** | 照合1・3 |
+| P09 | 「市が立ち、掃除をし、夜ふかしをする夜」 | 江戸では年の瀬に市が立ち、大晦日には年越しの祓があった。**寺の鐘はそれぞれの寺の儀式**で、遠くの町の人が同じ鐘を家で聞くのはラジオから | 『東都歳事記』巻四、『日次紀事』（照合8）。江戸にも元旦に百八声をついた例がある（二次資料）ので、「なかった」とは言わない |
+| P10 | 「1927年、東京のラジオ局が寛永寺の鐘を放送」 | **1927年から28年への年越し、東京のラジオが放送室で鐘を鳴らした。2年後の大晦日（1929年）に浅草寺の境内から全国へ中継** | NHK担当者への取材・平山昇・石井研士（照合5）。寛永寺・「全国初」は使わない |
+| P11 | 「持ち去られ溶かされた」「毎年ラジオとテレビが」 | **多くの寺が金属回収で鐘を供出**（1941年の金属類回収令）。戦後に新しい鐘を鋳た寺もある。やがてテレビも加わった | 照合6。全数熔解・毎年欠けず、は未確認なので言わない |
+| P12 | 「誰もが聞けるように鐘をつく習わしはラジオとともに育った」 | **離れた家々で同じ夜に同じ鐘を聞く年越し**がラジオとともに広まった | 照合5・8 |
+
+## サムネ（v02）
+
+- **A（推奨）**：**J01-A2 国芳《弁慶が勇力戯に三井寺の梵鐘を叡山へ引揚る図》中図**（東京富士美術館・原作品PD・画像CC0）の、画面いっぱいの梵鐘の胴に寄せる。文字 `WHY 108?`。弁慶の伝説の絵なので、サムネだけで使い、本編では除夜の鐘の実景として説明しない。
+- **B**：**J08-A 広重《名所江戸百景 王子装束ゑの木大晦日の狐火》**（Met・CC0）。紺の夜空と狐火。文字 `108 BELLS`。
+- 確認版で168pxで比べる。Aは鐘の形が168pxでも読める見込み。
+
+## 素材の割り当て（v02）
+
+1本の中で同じ作品（同じwork_group）は1回だけ使う。J01-A/A2、J01-B/D、J03-A/B、J08-B/C、J09-A/B/C はそれぞれ一方だけ。
+
+| 段落 | 主 | 補助・代替 |
+|---|---|---|
+| P01 | **J01-B** 広重《近江八景之内 三井晩鐘》（Met・カラー）＋題の問いの文字 | J01-D／J02-A |
+| P02 | 三つの札の予告（素材なし） | — |
+| P03 | **J03-A**『勅修百丈清規』室町刊本 下冊66コマ（「凡三通各三十六下…一百／八下」に朱の囲み） | J03-B |
+| P04 | **J04-D**『新編鎌倉志』巻三「圓覺寺圖」（禅寺の境内図・白黒） | J04-A |
+| P05 | 札①煩悩＋**J05-A** 大般若経 断簡（写経の一般例。字幕で「Buddhist sutra (example)」） | J05-B |
+| P06 | 札②一年＋**J07-B** 伊勢度会暦（享保20年用・カラー撮影）、文字カード「Lang Ying, *Qixiu Leigao*, 16th c.: 12 + 24 + 72 = 108」 | J07-A |
+| P07 | 札③四苦八苦（文字カード「苦 ku = 九 ku」） | — |
+| P08 | 三つの札を並べる（素材なし） | — |
+| P09 | **J08-B** 広重《東都名所 浅草金龍山年の市》（カラー） | J09-A |
+| P10 | **文字カード**「1927–28 · Tokyo radio studio」→「31 December 1929 · Sensō-ji, Asakusa · nationwide broadcast」 | — |
+| P11 | **文字カード**「1941 · Metal Collection Order」→「after the war · new bells」 | — |
+| P12 | 三つの札＋年代の帯（1330s／16th c.／1927–29） | — |
+| P13 | **J11-B** 広重《東都名所 洲崎雪之初日》（カラー） | J11-A／J11-C |
+| P14 | 終わりのカード（credits） | — |
+
+## 台本（英語・メイン）v02
+
+章は5つ（P01〜P13）。P02のあとにオープニング（4秒）を入れる。
+
+### C01 One Hundred and Eight
+
+**P01** Why do Japanese temples ring the bell one hundred and eight times? On the last night of the year, temples across Japan strike their great bells, slowly, one stroke at a time, until the count reaches one hundred and eight. Ask why, and you will hear an answer. Ask again, and you may hear a different one.
+
+**P02** Let's look for the oldest records of the hundred and eight strokes, and then at the three answers people give.
+
+（ここでオープニング）
+
+### C02 A Rule from a Chinese Monastery
+
+**P03** The number is older than the New Year custom. In China, Zen monasteries lived by written rules. One collection, the imperial edition of the Rules of Purity of Baizhang, compiled in the thirteen-thirties, describes the great bell at dawn and at dusk. It is struck in three rounds of thirty-six strokes, one hundred and eight in all.
+
+**P04** Japan already had temple bells long before this. One bell still in Kyoto carries an inscription dated to the year six hundred and ninety-eight. In the Kamakura period, monks who had trained in Song China brought home the rules of life in a Zen monastery. In those rules, the hundred and eight strokes were not a New Year's custom. They were part of an ordinary day.
+
+### C03 Three Answers
+
+**P05** Why one hundred and eight? The best-known answer is Buddhist. Buddhism speaks of the worldly desires and delusions that trouble the mind. An early Buddhist treatise counts ten of one kind and ninety-eight of another, making one hundred and eight. Each stroke of the bell, people say, drives one of them away. But the count is made in more than one way, depending on the text.
+
+**P06** A second answer comes from the calendar. In the sixteenth century, the Chinese scholar Lang Ying saw a whole year in the hundred and eight strokes of the morning and evening bell: twelve months, twenty-four solar terms, and seventy-two shorter seasons. Twelve, plus twenty-four, plus seventy-two, makes one hundred and eight.
+
+**P07** A third answer is a play on sounds. In Japanese, a phrase for every kind of suffering is shiku hakku, four sufferings and eight sufferings. The word for suffering, ku, sounds the same as the number nine. Four times nine, plus eight times nine, is also one hundred and eight. No one knows when this explanation began.
+
+**P08** Three answers, all adding up to the same number. The monastery rule tells us how to ring the bell. Lang Ying gives us a calendar. But neither tells us why the number was chosen in the first place. Perhaps the number came first, and the reasons gathered around it.
+
+### C04 How the Bells Reached Every Home
+
+**P09** In old Edo, markets filled the streets in the closing days of the year, and shrines held purification rites on its last night. Temple bells rang as part of each temple's own rites. But people in distant towns could not yet hear the same bell, at home, on the same night.
+
+**P10** That changed with radio. As nineteen twenty-seven turned into nineteen twenty-eight, a Tokyo radio station sounded a temple bell in its studio. Two years later, on New Year's Eve, listeners across Japan heard a live broadcast from the grounds of Sensō-ji, in Asakusa.
+
+**P11** During the war, many temples gave up their bells to be collected for metal. After the war, some cast new ones. In time, television joined radio in carrying the sound of the bells into people's homes.
+
+### C05 So, Why One Hundred and Eight?
+
+**P12** So, why one hundred and eight? The number goes back at least to the rules of Chinese Zen monasteries, where it was part of every day. People have explained it as the hundred and eight delusions, as the shape of one year, and as a play on words. None of these can be shown to be the first reason. And spending the last night of the year listening to the same bells, in homes far apart, is younger than we might think. It grew with radio, less than a hundred years ago.
+
+**P13** Every story has an origin. Sometimes, a custom keeps its number long after it has lost its reason.
+
+**P14** This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching.
+
+## 台本（日本語）v02
+
+**P01** 除夜の鐘は、なぜ108回つくのでしょうか。一年の最後の夜、日本じゅうのお寺で、大きな鐘が、ゆっくりと一つずつつかれ、108を数えます。理由をたずねると、答えが返ってきます。もう一度たずねると、別の答えが返ってくるかもしれません。
+
+**P02** 108の鐘のいちばん古い記録を探し、それから、人々が語る三つの答えを見ていきましょう。
+
+**P03** 108という数は、大晦日の習わしよりも古いものです。中国の禅寺は、書かれた規則にしたがって暮らしていました。その一つ、1330年代にまとめられた『勅修百丈清規』には、明け方と日暮れの大鐘のつき方が記されています。三十六回ずつを三度、合わせて百八回です。
+
+**P04** 日本には、それよりずっと前から、お寺の鐘がありました。京都に残る鐘の一つには、698年にあたるとされる銘があります。鎌倉時代、宋で修行した僧たちは、禅寺の暮らしの作法を日本に持ち帰りました。その作法の中で、百八の鐘は新年の行事ではありませんでした。毎日の暮らしの一部だったのです。
+
+**P05** では、なぜ108なのでしょう。いちばんよく知られた答えは、仏教のものです。仏教では、心を乱す迷いや欲を「煩悩」と呼びます。古い仏教の論書には、ある種類を十、別の種類を九十八と数え、合わせて百八とするものがあります。鐘を一つつくごとに、煩悩が一つ払われる、と言われます。ただし、その数え方は一通りではなく、書物によって違います。
+
+**P06** 二つ目の答えは、暦から来ています。16世紀、中国の学者・郎瑛は、朝夕の鐘の百八という数に、一年を見ました。12か月と、二十四節気と、七十二候。12と24と72を足すと、108になります。
+
+**P07** 三つ目の答えは、音の遊びです。あらゆる苦しみを表す「四苦八苦」。日本語では、「苦」と、数の「九」が、同じ「く」と読めます。4かける9と、8かける9を足すと、これも108。この説明がいつから言われるようになったのかは、分かっていません。
+
+**P08** 三つの答えが、どれも同じ数になります。禅寺の規則は、鐘のつき方を教えてくれます。郎瑛は、暦の説明を残しました。けれど、どちらも、最初に108という数が選ばれた理由までは教えてくれません。数が先にあって、理由はあとから集まってきたのかもしれません。
+
+**P09** 江戸では、年の瀬になると市が立ち、大晦日の夜には、神社で年越しの祓がありました。お寺の鐘は、それぞれのお寺の儀式としてつかれていました。けれど、遠く離れた町の人々が、同じ夜に、同じ鐘の音を家で聞くことは、まだできませんでした。
+
+**P10** それを変えたのが、ラジオです。1927年から28年へ年が変わるとき、東京のラジオ局が、放送室で鐘を鳴らしました。その2年後の大晦日には、浅草寺の境内から、全国へ中継が届けられました。
+
+**P11** 戦争中には、多くのお寺が、金属の回収のために鐘を差し出しました。戦後、新しい鐘を鋳たお寺もあります。やがて、ラジオに加えてテレビも、鐘の音を家々に届けるようになりました。
+
+**P12** では、なぜ108回なのでしょうか。その数は、少なくとも中国の禅寺の規則にまでさかのぼり、そこでは毎日の作法でした。人々はそれを、108の煩悩として、一年の形として、そして言葉遊びとして説明してきました。どれが最初の理由なのかは、確かめられません。そして、離れた家々で、同じ夜に、同じ鐘の音を聞きながら年を越す習わしは、思ったより新しいものです。それは、100年足らず前、ラジオとともに育ちました。
+
+**P13** すべての物語には、はじまりがあります。ときには、習わしは、理由をなくしたあとも、その数だけを守り続けます。
+
+**P14** この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。
+
+## 尺（v02）
+
+- 英語 **710語**、日本語 **1,580字**（空白を除く・P01〜P14）。12/5にスクリプトで数えた値（v01は646語・1,437字）。
+- 第17話の実測（768語で337.6秒）の速さなら英語版は **約5分12秒**の見込み。オープニング4秒と間は別。本編は6分に合わせない（本人指定）。
+
+## ショートの見出し案（v02・確認版のあとに決める）
+
+- `WHY 108?`（P05〜P08・三つの札）
+- `12 + 24 + 72 = 108`（P06・伊勢暦＋文字カード）
+- `FIRST HEARD ON THE RADIO`（P10・文字カード。画面が弱いので3本目の予備。1927–28は放送室の鐘なので「寺から中継」とは言わない）
+
+## 本人確認（v02）
+
+1. 文の変更（上の「変えたこと」の表）でよいか。特に P04（日本には698年の鐘がある）、P10（1927–28は放送室の鐘、1929年に浅草寺から全国中継）。
+2. サムネ：A 国芳の梵鐘＋`WHY 108?`（推奨）／B 広重の大晦日の狐火＋`108 BELLS`。確認版で168pxを見て決めてもよい。
+3. 了承後、Claudeが台本JSONと制作依頼を作り、Codexへ渡す（確認版の目安12/10、予約は12/14中）。
+
+---
+
+# v01の記録（以下は参考。正は上のv02）
 
 ## サムネ（v01・素材が決まってから確認版で比べる）
 
