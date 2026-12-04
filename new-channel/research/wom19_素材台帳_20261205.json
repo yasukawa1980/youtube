@@ -4,9 +4,9 @@
   "request_commit": "7ef99a8c",
   "original_root": "/Volumes/ESD-02/新チャンネル/EP019_JoyaNoKane/素材",
   "preview_root": "new-channel/サムネ確認用/wom19",
-  "unique_catalog_works": 25,
-  "files": 29,
-  "source_bytes": 85534136,
+  "unique_catalog_works": 26,
+  "files": 30,
+  "source_bytes": 87147498,
   "deduplication": "第1〜18話・絵画01/02を含む制作ブランチ7ef99a8cの候補、台帳、制作記録等3,470ファイルを、所蔵番号・作品番号・目録題・画像識別子・利用可能な原寸ハッシュ等で照合。第14話と一致したMet 54994（JP2139、節分豆）は除外。採録作品で過去の使用を示す一致は見つからなかった。",
   "usage": "同じwork_groupは全図・分割図・別頁を合わせて一度だけ使う。J01-B/D、J08-B/Cは同題で、いずれも一方を選ぶ。",
   "assets": [
@@ -290,7 +290,7 @@
       "color": "カラー撮影・墨刷、朱書入",
       "location": {
         "frame": 65,
-        "position": "左葉右端の章題、左端寄りの「鐘」「大鐘」。x≈0.13–0.20、y≈0.17–0.76。"
+        "position": "左葉右端の章題（x≈0.44–0.46）、左端寄りの「鐘」「大鐘」（x≈0.13–0.18）。後者はx≈0.13–0.18、y≈0.17–0.76。"
       },
       "note": "左葉に章名と大鐘の冒頭。打数は次コマ。同じ作品を一度だけ使う場合はJ03-Aを選ぶ。",
       "date_acquired": "2026-12-05",
@@ -418,6 +418,45 @@
       "preview_sha256": "0850bba511dc87f9cb83c3ebf50a95e99da77303499b3118f73e714a260577ed"
     },
     {
+      "id": "J04-D",
+      "slot": "J04",
+      "title": "新編鎌倉志　巻三「圓覺寺圖」",
+      "catalog_title": "新編鎌倉志.鎌倉攬勝考",
+      "creator": "河井恒久ほか著（『新編鎌倉志』）／大日本地誌大系刊行会刊",
+      "date": "大正4（1915）",
+      "date_basis": "現物はNDL書誌の大正4年版。原図は貞享2年（1685）刊『新編鎌倉志』。鎌倉市史料調査を引く国会図書館レファレンス事例",
+      "institution": "国立国会図書館",
+      "object_number": "353-12ほ／PID 952770",
+      "source_page": "https://dl.ndl.go.jp/pid/952770/1/49",
+      "rights": "インターネット公開（保護期間満了）／IIIF Access Restrictions=PDM",
+      "rights_url": "https://www.ndl.go.jp/use/reproduction",
+      "record_url": "https://dl.ndl.go.jp/api/iiif/952770/manifest.json",
+      "download_url": "https://dl.ndl.go.jp/api/iiif/952770/R0000049/full/full/0/default.jpg",
+      "work_group": "NDL-952770",
+      "placement": "P04",
+      "color": "白黒",
+      "location": {
+        "frame": 49,
+        "position": "49コマ左葉上段の図 x≈0.16–0.49、y≈0.19–0.52。縦の図題「圓覺寺圖」は図の右縁。"
+      },
+      "note": "P04に使う禅寺の図。江戸期の境内の鳥瞰図を大正4年版に収録。対応する鐘楼の本文は51コマ左葉下段「鐘樓」。この図を鎌倉時代の現場の写生と説明しない。 対照：[円覚寺図の年代](https://crd.ndl.go.jp/reference/entry/index.php?id=1000319465&page=ref_view) ／ [鐘楼条](https://dl.ndl.go.jp/pid/952770/1/51)。",
+      "date_acquired": "2026-12-05",
+      "source_size_px": [
+        4023,
+        2859
+      ],
+      "source_bytes": 1613362,
+      "sha256": "144b941107195e04f0042dc6ef0eb1cbbdacac67320a4efc9ddbb0b848a2adbf",
+      "original": "/Volumes/ESD-02/新チャンネル/EP019_JoyaNoKane/素材/J04-D.jpg",
+      "preview": "サムネ確認用/wom19/J04-D.jpg",
+      "preview_bytes": 180745,
+      "preview_size_px": [
+        1280,
+        910
+      ],
+      "preview_sha256": "a2e6d428480a1fb954f0fa89a28177bed68205226536c7577ea8dfdf0665dbc5"
+    },
+    {
       "id": "J05-A",
       "slot": "J05",
       "title": "大般若波羅蜜多経巻第一百五十七　断簡",
@@ -435,7 +474,9 @@
       "work_group": "Met-78642",
       "placement": "P05",
       "color": "カラー",
-      "location": null,
+      "location": {
+        "position": "原寸の左端に縦一行の巻題（x≈0.01–0.05、y≈0.20–0.75）。中央から右は仏と聴衆を描く口絵。"
+      },
       "note": "日本の写経一般の例。巻番号157。百八煩悩を列挙する本文ではない。",
       "date_acquired": "2026-12-05",
       "source_size_px": [
@@ -471,7 +512,9 @@
       "work_group": "Met-44614",
       "placement": "P05",
       "color": "カラー",
-      "location": null,
+      "location": {
+        "position": "縦書きの本文5行が金箔の上下に挟まれる（x≈0.10–0.88、y≈0.16–0.86）。煩悩の計数とは別の箇所。"
+      },
       "note": "写経一般の別候補。作者は伝承。『大智度論』の本文としては使わない。",
       "date_acquired": "2026-12-05",
       "source_size_px": [
@@ -548,7 +591,7 @@
       "color": "カラー撮影・墨刷",
       "location": {
         "frame": 3,
-        "position": "原紙中央の縦列。月名の区切り「二月小」「三月大」付近はx≈0.35–0.72、y≈0.36–0.54。"
+        "position": "中央より左の「二月小」はx≈0.36–0.40、y≈0.21–0.32。右端「正月」の列、中央より右に「立春」。"
       },
       "note": "享保十九年（1734）刊、翌年用。一月・二月・三月の日と暦注の配列を示す資料。",
       "date_acquired": "2026-12-05",
@@ -792,7 +835,7 @@
     {
       "id": "J09-C",
       "slot": "J09",
-      "title": "東都歳事記　巻四「大晦日」",
+      "title": "東都歳事記　巻四・十二月「晦日」",
       "catalog_title": "江戸歳事記 4巻 付録1巻.[5]",
       "creator": "齋藤月岑幸成 編||長谷川雪旦 画||松斎雪堤 補画／刊行 須原屋茂兵衛||須原屋伊八",
       "date": "天保9 [1838]",
@@ -809,7 +852,7 @@
       "color": "白黒",
       "location": {
         "frame": 27,
-        "position": "左葉右寄り「大晦日」x≈0.43–0.47、y≈0.30–0.40。"
+        "position": "左葉右寄りの見出し「晦日」、直後に「今日を年越といふ」x≈0.43–0.47、y≈0.30–0.40。"
       },
       "note": "左葉の年越しの習俗。挿絵のみで伝えるならJ09-AかB。",
       "date_acquired": "2026-12-05",
