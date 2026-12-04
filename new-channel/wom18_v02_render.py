@@ -49,7 +49,7 @@ def render(lang,s,review=False):
         enc=encoder(s)
         j=enc.index('-x264-params')+1
         enc[j]+=':sps-id=1'
-        run([*args,'-an','-frames:v',b-a,*enc,'-color_range','tv','-colorspace','bt709',
+        run([*args,'-r','30','-enc_time_base','1:30','-an','-frames:v',b-a,*enc,'-color_range','tv','-colorspace','bt709',
              '-color_primaries','bt709','-color_trc','bt709',temp])
         count=int(subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',temp]))
         assert count==b-a

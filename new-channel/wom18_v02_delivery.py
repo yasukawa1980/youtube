@@ -28,6 +28,6 @@ def main():
     delivery.draft=draft
     paths=[OUT/name for name in sys.argv[1:]]
     assert all(p.parent==OUT and p.is_file() and p.name.startswith('EP018_') for p in paths)
-    delivery.share(paths)
+    delivery.share(paths,final=len(paths)==8)
 
 if __name__=='__main__':main()

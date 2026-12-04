@@ -132,7 +132,10 @@ def splice(lang,s,review=False):
         track=replace(trak,{b'mdia':replace(mdia,{b'minf':replace(minf,{b'stbl':tables})})})
         f.write(atom(b'moov',atom(b'mvhd',child(movie,b'mvhd'))+atom(b'trak',track)))
     part=out.with_suffix('.part.mp4')
-    run([*FF,'-i',temp,'-i',src,'-map','0:v','-map','1:a','-c','copy','-video_track_timescale','15360','-movie_timescale','48000','-movflags','+faststart',part])
+    # Some bundled libass builds signal the filter time base as the codec rate.
+    # Match the source level and 30 Hz timing in every review parameter set.
+    headers=['-bsf:v','h264_metadata=level=4:tick_rate=60/1'] if review else []
+    run([*FF,'-i',temp,'-i',src,'-map','0:v','-map','1:a','-c','copy',*headers,'-video_track_timescale','15360','-movie_timescale','48000','-movflags','+faststart',part])
     part.replace(out)
     save(RECORD/(out.stem+'_splice.json'),dict(regions=regions,horn_box=box,horn_frame=CUE[lang]))
     print(out.name,out.stat().st_size,flush=True)

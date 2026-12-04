@@ -15,8 +15,8 @@ from wom18_v02_render import CUE
 def checksums(file,media):
     ext='framehash' if media=='v' else 'packets'
     target=WORK/(file.stem+'.'+ext)
-    if not target.exists():
-        tmp=target.with_suffix('.partial')
+    if not target.exists() or target.stat().st_mtime_ns<file.stat().st_mtime_ns:
+        tmp=target.with_name(target.name+'.partial')
         args=['ffmpeg','-nostdin','-v','warning','-xerror','-threads','2','-i',file,'-map',f'0:{media}']
         args+=['-c','copy'] if media=='a' else ['-fps_mode','passthrough','-threads:v','1','-pix_fmt','+yuv420p']
         res=subprocess.run([*args,'-f','framehash','-hash','sha256','-'],stdout=tmp.open('wb'),stderr=subprocess.PIPE,check=True)

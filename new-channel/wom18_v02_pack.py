@@ -4,7 +4,7 @@ import shutil
 import sys
 import zipfile
 from wom18_voice import read,save,sha
-from wom18_v02_layout import OUT,ROOT,V1,RECORD,HERE
+from wom18_v02_layout import OUT,ROOT,V1,RECORD,HERE,WORK
 
 def archive(name,entries):
     target=OUT/f'EP018_{name}_v02.zip'
@@ -33,12 +33,15 @@ def evidence():
     files_and_names=[]
     files=[*ROOT.glob('review/**/*.*'),*RECORD.glob('*_qc.json'),*RECORD.glob('*_splice.json'),
            *RECORD.glob('*_D_*.json'),*RECORD.glob('*_subtitle_band.json'),
-           RECORD/'v01_source_manifest_verified.json',RECORD/'thumbnail.json',RECORD/'identical_companions.json',
+           RECORD/'v01_source_manifest_verified.json',RECORD/'avc_profiles.json',RECORD/'thumbnail.json',RECORD/'identical_companions.json',
            RECORD/'technical_review.md']
     for lang in ('en','ja'):
         for name in ('shot_plan.json','phrase_events.json','subtitle_layout_validation.json'):
             f=V1/lang/'records'/name
             files_and_names.append((f,str(Path('v01_timing')/lang/name)))
+    for suffix in ('*.framehash','*.packets'):
+        for file in WORK.glob(suffix):
+            files_and_names.append((file,Path('checksums')/file.name))
     for file in (HERE/'サムネ確認用/wom18').glob('wom18_サムネA_v02*.jpg'):
         files_and_names.append((file,Path('records')/file.relative_to(HERE)))
     archive('QA_records',[(f,f.relative_to(ROOT)) for f in files]+files_and_names)
