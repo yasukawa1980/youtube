@@ -2,7 +2,7 @@
 import re,shutil,sys,zipfile
 from pathlib import Path
 from wom19_voice import ROOT,HERE,EPISODE,read,save,sha
-from wom19_graphics import WORDS
+from wom19_graphics import WORDS,ROWS
 from wom19_art import MARK,MARKS
 from wom19_metadata import USED
 OUT=ROOT/'deliverables'
@@ -16,6 +16,25 @@ def tc(seconds):
     m=int(seconds//60);return f'{m}:{seconds-60*m:06.3f}'
 def report():
     q={key:read(ROOT/key[0]/f'records/technical_qc_{key[1]}.json') for key in SETS}
+    for (lang,scale),result in q.items():
+        shots=read(ROOT/lang/f'records/render_shots_{scale}.json')
+        keys=[sh['key'] for sh in shots]
+        assert len(keys)==len(set(keys))==17 and {k for k in keys if k.startswith('J')}==set(USED[:-1])
+        for sh in shots:
+            key=sh['key']
+            if not key.startswith('D_'):continue
+            elements=list(ROWS.get(key,[]))
+            if key=='D_card_langying':elements+=['answer2']
+            if key=='D_card_shikuhakku':elements+=['answer3']
+            if key=='D_three_intro':elements=['question']
+            if key=='D_three_all':elements=['one','two','three','why']
+            if key=='D_three_tl':elements=['one','two','three','zen','year','radio','broadcast','unknown']
+            final=' '.join(item['text'] for item in sh['stages'][-1]['text'])
+            for element in elements:
+                assert all(part in final for part in WORDS[element].split('｜')),(lang,key,element)
+        events={r['key']:r['frame'] for r in read(ROOT/lang/'records/phrase_events.json')}
+        assert events['breakdown']-events['D_card_langying']==24
+        assert events['unknown']<events['radio']<events['broadcast']
     lines=['# Quiet Origins 第19話「除夜の鐘は、なぜ108回つくのか」確認版v01',
     '承認依頼は `8b377458`。初回試作を共有した `8a7a82be` から継続。英日台本は各14区間、SSDの原寸30点は台帳のSHA-256と一致。英語・日本語の時間割は個別の収録音声から作成した。',
     '## 完成動画',
@@ -63,7 +82,6 @@ def report():
             rr=[r for r in v['layout'] if r['key']==k]
             pads=[r['padding'] for r in rr if r.get('padding') is not None]
             if k.startswith('D_card'):
-                from wom19_graphics import ROWS
                 primary=set(WORDS[key].split('｜')[0] for key in ROWS[k])
             else:primary=set(WORDS[key].split('｜')[0] for key in ['one','two','three','question','why','unknown'])
             card_heights=[r['height'] for r in rr if r['text'] in primary]
@@ -112,5 +130,6 @@ def guide():
         sh=read(r);network=f"非公開Draft Release {sh['release_id']}。照合状況 {sh['status']}。{sh['release_url']}"
     REPORT.write_text((ROOT/'records/technical_review.md').read_text()+'\n## 取得先\n\n'+network+'\n')
     GUIDE.write_text(f'# Quiet Origins 第19話 確認版v01 取得案内\n\n完成ファイルは `{OUT}`。\n\n本人試聴用は英日それぞれの `subtitled_review_1080p30.mp4`。通常版は字幕なし。音声ZIPには英日SRT・M4A・WAV・各語の試聴位置、メタデータZIPにはサムネA・英日投稿情報・出典、QA ZIPには各版の検品表・連続画像・切り出し画像を収録。\n\n'+network+'\n\n'+table(['完成ファイル','バイト','SHA-256'],[(i['name'],i['bytes'],i['sha256']) for i in manifest])+f'\n\n[制作結果と検品記録](../{REPORT.name})\n')
-    shutil.copyfile(REPORT,ROOT/REPORT.name);shutil.copyfile(GUIDE,ROOT/'README.md')
+    shutil.copyfile(REPORT,ROOT/REPORT.name)
+    (ROOT/'README.md').write_text(GUIDE.read_text().replace(f'../{REPORT.name}',REPORT.name))
 if __name__=='__main__':{'pack':pack,'guide':guide}[sys.argv[1]]()
