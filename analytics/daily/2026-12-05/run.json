@@ -1,0 +1,53 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-05",
+  "heartbeat_at_utc": "2026-12-05T12:04:59.807Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-05T12:17:23.038646+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.jpg"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-05",
+  "analysis_tab_ids": [
+    "604615040"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 31,
+  "channel_identity_sources_count": 3,
+  "additional_verification_sources_count": 1,
+  "main_screenshot_count": 20,
+  "supplemental_screenshot_count": 5,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "Whispersライブ28日インプレッションの描画を再確認し11を保存。",
+    "既知の小春日和の突出行が7日表で未表示となったため、過去に確認済みの動画IDの分析URLで7日と28日を直接確認。7日の未表示と28日の外部突出値の残存を区別して記録。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-04",
+    "gap_days": 1,
+    "intervening_missing_dates": [],
+    "note": "7日窓は11/27が外れ12/4が入る。28日窓は11/6が外れる。12/1の欠測記録は変更しない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Whispers7日再生11.6→6.3時間。長尺4.1時間減とショート1.2時間減に分かれる。既知の小春日和の7日突出値が未表示となり、28日には外部5回・平均1:14:14が残るという測定範囲の変化を確認した。平均低下を通常の継続悪化や修正済みとは断定しない。",
+    "IRO48時間は前回88回から観測中224→226回。ショート7日78→217回で、継続29.7→19.8%。視聴増加を継続率改善と同一視しない。",
+    "両チャンネル取得と元のWhispersへの復元は成功。既存候補2件を継続し、新しい改善候補やユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "updated_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
