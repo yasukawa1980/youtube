@@ -17,12 +17,13 @@ def build_audio():
   ff(['-i',src,'-af','highpass=f=100:p=2,equalizer=f=2828:t=o:w=1:g=-3.5','-ar',SR,'-ac',2,'-c:a','pcm_f32le',out]);a,sr=sf.read(out,dtype='float32');a*=10**((-23-rms(a))/20);tracks[key]=a
  a=tracks['QO_THEME_A02'];music=np.zeros((n,2),np.float32);weights=np.zeros(n,np.float32);fade=3.0;length=min(len(a)/SR-2,160);start=0
  while start<duration:
-  count=min(round(length*SR),n-round(start*SR));source=round(10*SR);part=a[source:source+count]
+  lo=round(start*SR)
+  count=min(round(length*SR),n-lo);source=round(10*SR);part=a[source:source+count]
   if len(part)<count:raise ValueError('Source span outside selected track')
   env=np.ones(count,np.float32);f=min(round(fade*SR),count)
   if start>0:env[:f]=np.linspace(0,1,f)
-  if start+count/SR<duration:env[-f:]=np.linspace(1,0,f)
-  lo=round(start*SR);music[lo:lo+count]+=part*env[:,None];weights[lo:lo+count]+=env
+  if lo+count<n:env[-f:]=np.linspace(1,0,f)
+  music[lo:lo+count]+=part*env[:,None];weights[lo:lo+count]+=env
   spans.append({'track':'QO_THEME_A02','source_start':10,'source_end':10+count/SR,'timeline_start':start,'timeline_end':start+count/SR,'crossfade_seconds':fade});start+=length-fade
  assert np.all(weights>.99)
  music/=weights[:,None]
