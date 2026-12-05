@@ -1,5 +1,5 @@
 """Finite shot checkpoints followed by a single raw-frame master assembly."""
-import math,sys,subprocess
+import json,math,sys,subprocess
 from pathlib import Path
 from PIL import Image
 from wom19_voice import ROOT,HERE,EPISODE,OP,END,read,save,sha
@@ -121,7 +121,8 @@ def render(lang,s):
             st=stages(sh,ev,s,sub);args=stage_args(st,sh['end'],sub);detail.update(stages=st)
             if k in PAGE:detail['cameras']=cameras(k,s)
         tmp=dst.with_suffix('.part.mp4');run([*FF,*args,'-an','-frames:v',n,*enc(),tmp])
-        count=int(subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',tmp]))
+        stream=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=nb_frames','-of','json',tmp]))['streams'][0]
+        count=int(stream['nb_frames'])
         assert count==n,(k,count,n)
         tmp.replace(dst);save(info,dict(signature=sig,render=detail));sh.update(detail)
         print(lang,s,k,n,flush=True)
