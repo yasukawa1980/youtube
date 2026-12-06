@@ -1,0 +1,53 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-06",
+  "heartbeat_at_utc": "2026-12-06T11:57:23.457Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-06T12:09:07.913292+00:00",
+  "original_channel": "Quiet Origins",
+  "original_channel_id": "UCfLJOojEY9VB3rvrjICk90Q",
+  "restored_channel": "Quiet Origins",
+  "restored_channel_id": "UCfLJOojEY9VB3rvrjICk90Q",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-quiet-origins.jpg"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-06",
+  "analysis_tab_ids": [
+    "604615064"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 31,
+  "channel_identity_sources_count": 4,
+  "additional_verification_sources_count": 0,
+  "main_screenshot_count": 20,
+  "supplemental_screenshot_count": 5,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "開始時の選択はQuiet Originsだったため、その名前とIDを記録。対象2チャンネルだけを分析し、終了時はWhispersではなく開始時のQuiet Originsへ復元。",
+    "Whispersライブ28日インプレッションの描画を再確認し11を保存。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-05",
+    "gap_days": 1,
+    "intervening_missing_dates": [],
+    "note": "7日窓は11/28が外れ12/5が入る。28日窓は11/7が外れる。12/1の欠測記録は変更しない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Whispers7日再生6.3→1.6時間。長尺6.1→1.4時間、関連経由の回数は18→19回に対し再生5.0→0.7時間。朗読の長い視聴を含む日の移動窓除外などの影響が考えられるが原因未確定。48時間は57→110回に増え、当日だけの急落と誤解しないよう通知。",
+    "IRO48時間226→262回、ショート7日217→371回。継続19.8→15.2%で、視聴増加を継続改善とは判定しない。",
+    "両チャンネル取得と開始時Quiet Originsへの復元は成功。既存候補2件を保留し、新しい改善候補やユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "updated_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
