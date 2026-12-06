@@ -1,0 +1,226 @@
+{
+  "episode_id": "EP020",
+  "series": "Quiet Origins",
+  "language": "ja",
+  "title": "東方の三博士は、本当に三人の王だったのか",
+  "subtitle": "『マタイによる福音書』に書かれていること、そして人数と冠と名前が与えられるまで",
+  "script_version": "v02 (2026-12-06, approved by the owner 2026-12-07)",
+  "opening_after": "P02",
+  "format": "check (点検型: number, crowns, names)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "三人の王？"
+    },
+    {
+      "id": "C02",
+      "title": "マタイが書いたこと"
+    },
+    {
+      "id": "C03",
+      "title": "人数・冠・名前"
+    },
+    {
+      "id": "C04",
+      "title": "確かめる"
+    },
+    {
+      "id": "C05",
+      "title": "三人の王はいたのか"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-M01",
+      "title": "Gospel of Matthew 2:1-12 (Greek text, Erasmus, Novum Instrumentum omne, Basel: Froben 1516, UB Basel UBH BibG B 3, pp.3-4; King James Version 1611); Luke 2:8-20",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 1: magi from the east, a star, a house, three gifts, another way; no number, no title of king, no names; only Matthew tells of the magi)"
+    },
+    {
+      "id": "X-M02",
+      "title": "Herodotus, Histories 1.101, 1.107-108, 1.132",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 2: magi who interpret dreams; no star-reading in Herodotus, so the script does not say it)"
+    },
+    {
+      "id": "X-M03",
+      "title": "Origen, Homilies on Genesis 14.3 (Rufinus Latin); Garrucci, Storia della arte cristiana II/1 (1873) pl. LVIII,2 and XXXVI,1; Solomon of Basra, Book of the Bee ch.39",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 3: Origen compares the magi to three visitors in Genesis 26 (not a count); catacomb paintings show two (Peter and Marcellinus) and four (Domitilla); twelve in a 13th-century Syriac book)"
+    },
+    {
+      "id": "X-M04",
+      "title": "Psalm 72:10-11; Isaiah 60:3, 6; Tertullian, Against Marcion III.13; Benedictional of St Aethelwold (BL Add MS 49598, 963-984)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 4: Isaiah 60:3 kings, 60:6 people from Sheba with gold and incense; Tertullian links the magi with gift-bearing kings (\"fere\" not stated as \"almost\"); crowned magi by the late 10th century)"
+    },
+    {
+      "id": "X-M05",
+      "title": "Excerpta Latina Barbari, BnF lat. 4884 f.51v (late 8th c. copy): Bithisarea, Melichior, Gathaspa; Sant'Apollinare Nuovo, Ravenna, procession mosaic 561-568 (restored, 19th c.); Agnellus, Liber pontificalis ecclesiae Ravennatis 88 (9th c.)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 5: names appear centuries after the Gospel; present inscriptions on a restored mosaic; \"about 500 years\" not used)"
+    },
+    {
+      "id": "X-M06",
+      "title": "Cologne Cathedral: translation from Milan 1164 (Rainald of Dassel), Shrine of the Three Kings c.1190-1220 (Nicholas of Verdun workshop and others); Excerptiones attributed to Bede (PL 94, 541); J. Paul Getty Museum, Balthazar exhibition texts",
+      "kind": "museum_record",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 6: remains revered as theirs; different ages; late medieval kings from three parts of the world)"
+    },
+    {
+      "id": "X-M07",
+      "title": "Sarcophagus lid of Adelphia, Syracuse (4th c.), Garrucci pl. CCCLXV",
+      "kind": "museum_record",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 7: magi and shepherds in one scene already in late antiquity)"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "M01-B"
+      ],
+      "text": "東方の三博士は、本当に三人の王だったのでしょうか。毎年クリスマスになると、絵や歌や飾りの中に、彼らがやって来ます。冠をかぶり、黄金と乳香と没薬を携えた、三人の王。名前まであります。けれど、彼らが出てくる物語はとても短く、私たちが覚えているよりも、ずっと少ないことしか書いていません。"
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "D_check_intro"
+      ],
+      "text": "いちばん古い記録に何が書かれているのかを読み、それから三つのこと、人数と、冠と、名前を確かめていきましょう。"
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-M01"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M03-A",
+        "M03-B"
+      ],
+      "text": "この訪問者たちが出てくるのは、四つの福音書のうち一つだけ、『マタイによる福音書』の第2章です。東の方から、博士たちがエルサレムにやって来ます。彼らは星を見たのです。ヘロデ王は彼らをベツレヘムへ送ります。博士たちは、家の中に、母とともにいる幼子を見つけ、黄金と乳香と没薬、三つの贈り物をささげます。そして、別の道を通って国へ帰っていきます。"
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-M01",
+        "X-M02"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M04-A"
+      ],
+      "text": "書かれているのは、それだけです。マタイは彼らを「マギ」と呼びます。それより何百年も前、ギリシャの歴史家ヘロドトスは、夢を解くマギのことを書いていました。この旅人たちについて、マタイが語るのは、星を見たということだけです。何人だったかは書いていません。王とも呼んでいません。名前も、一度も出てきません。"
+    },
+    {
+      "id": "P05",
+      "chapter": "C03",
+      "sources": [
+        "X-M03"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M05-A",
+        "M05-B",
+        "D_card_count"
+      ],
+      "text": "では、「三人」はどこから来たのでしょう。贈り物が三つあったことから、贈る人も三人と考えられたのかもしれません。3世紀、オリゲネスという書き手は、マギを『創世記』に出てくる三人の訪問者に重ねました。けれど、いちばん古い絵は、人数がそろっていません。ローマの地下墓地の壁では、博士は二人のことも、三人のことも、四人のこともあります。13世紀のシリア語の書物は、十二人と数えています。"
+    },
+    {
+      "id": "P06",
+      "chapter": "C03",
+      "sources": [
+        "X-M04"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_verses",
+        "M06-A",
+        "M07-A"
+      ],
+      "text": "では、冠は？　キリスト教の書き手たちは、この訪問を、もっと古い詩と重ねて読みました。詩編では、王たちが贈り物を携えて来ます。イザヤ書では、王たちが光に向かい、シェバの人々が黄金と乳香を携えて来ます。3世紀の初め、テルトゥリアヌスは、マギを、贈り物をする王たちと結び付けました。いちばん古い絵のマギは、柔らかなとんがり帽子をかぶっています。10世紀には、冠をかぶったマギの絵が現れます。"
+    },
+    {
+      "id": "P07",
+      "chapter": "C03",
+      "sources": [
+        "X-M05"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_names"
+      ],
+      "text": "名前は、いちばん最後に来ました。福音書から何世紀ものち、ラテン語の年代記が三つの名前を挙げています。綴りは、今とは違います。イタリアのラヴェンナのモザイクには、いま、バルタザール、メルキオール、カスパールの名前が書かれていますが、このモザイクは何度も修復されてきました。9世紀の書き手も、このモザイクを説明しながら、三人の名前を挙げています。"
+    },
+    {
+      "id": "P08",
+      "chapter": "C03",
+      "sources": [
+        "X-M06"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M09-A",
+        "M10-A"
+      ],
+      "text": "12世紀には、三人の王はヨーロッパじゅうで知られていました。1164年、三人のものとして崇められた遺骨が、ミラノからケルンへ運ばれ、黄金の聖遺物箱が作られました。画家たちは三人の年齢を描き分けるようになり、中世の終わりには、ヨーロッパ、アジア、アフリカから来た王として描く画家も現れました。"
+    },
+    {
+      "id": "P09",
+      "chapter": "C04",
+      "sources": [
+        "X-M01",
+        "X-M05",
+        "X-M07"
+      ],
+      "classification": "editorial_conclusion",
+      "visuals": [
+        "D_check_all"
+      ],
+      "text": "確かめてみましょう。三人？　福音書には書かれていません。王？　福音書には書かれていません。名前？　何世紀ものちの伝承から来ています。馬小屋さえ、この物語にはありません。マタイは、彼らが来た場所を「家」としています。時がたつにつれ、マタイの訪問者たちは、ルカの羊飼いたちと同じ場面に描かれるようになったのです。"
+    },
+    {
+      "id": "P10",
+      "chapter": "C05",
+      "sources": [
+        "X-M01",
+        "X-M03",
+        "X-M04",
+        "X-M05"
+      ],
+      "classification": "editorial_conclusion",
+      "visuals": [
+        "M11-A"
+      ],
+      "text": "では、降誕の場に、本当に三人の王はいたのでしょうか。いちばん古い記録にいるのは、東から来た旅人たちだけです。贈り物は三つ、名前はありません。人数も、冠も、名前も、読む人と、描く人と、語る人によって、何百年もかけて、少しずつ与えられたのです。"
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "closing",
+      "visuals": [
+        "M12-B"
+      ],
+      "text": "すべての物語には、はじまりがあります。ときには、物語の中の人々は、物語が語ったよりも多くのものを与えられます。"
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。"
+    }
+  ]
+}

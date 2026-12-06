@@ -1,0 +1,226 @@
+{
+  "episode_id": "EP020",
+  "series": "Quiet Origins",
+  "language": "en",
+  "title": "Were There Really Three Kings at the Nativity?",
+  "subtitle": "What the Gospel of Matthew says, and how the visitors were given a number, crowns, and names",
+  "script_version": "v02 (2026-12-06, approved by the owner 2026-12-07)",
+  "opening_after": "P02",
+  "format": "check (点検型: number, crowns, names)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "Three Kings?"
+    },
+    {
+      "id": "C02",
+      "title": "What Matthew Wrote"
+    },
+    {
+      "id": "C03",
+      "title": "Three, Kings, Names"
+    },
+    {
+      "id": "C04",
+      "title": "The Checklist"
+    },
+    {
+      "id": "C05",
+      "title": "So, Were There Three Kings?"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-M01",
+      "title": "Gospel of Matthew 2:1-12 (Greek text, Erasmus, Novum Instrumentum omne, Basel: Froben 1516, UB Basel UBH BibG B 3, pp.3-4; King James Version 1611); Luke 2:8-20",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 1: magi from the east, a star, a house, three gifts, another way; no number, no title of king, no names; only Matthew tells of the magi)"
+    },
+    {
+      "id": "X-M02",
+      "title": "Herodotus, Histories 1.101, 1.107-108, 1.132",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 2: magi who interpret dreams; no star-reading in Herodotus, so the script does not say it)"
+    },
+    {
+      "id": "X-M03",
+      "title": "Origen, Homilies on Genesis 14.3 (Rufinus Latin); Garrucci, Storia della arte cristiana II/1 (1873) pl. LVIII,2 and XXXVI,1; Solomon of Basra, Book of the Bee ch.39",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 3: Origen compares the magi to three visitors in Genesis 26 (not a count); catacomb paintings show two (Peter and Marcellinus) and four (Domitilla); twelve in a 13th-century Syriac book)"
+    },
+    {
+      "id": "X-M04",
+      "title": "Psalm 72:10-11; Isaiah 60:3, 6; Tertullian, Against Marcion III.13; Benedictional of St Aethelwold (BL Add MS 49598, 963-984)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 4: Isaiah 60:3 kings, 60:6 people from Sheba with gold and incense; Tertullian links the magi with gift-bearing kings (\"fere\" not stated as \"almost\"); crowned magi by the late 10th century)"
+    },
+    {
+      "id": "X-M05",
+      "title": "Excerpta Latina Barbari, BnF lat. 4884 f.51v (late 8th c. copy): Bithisarea, Melichior, Gathaspa; Sant'Apollinare Nuovo, Ravenna, procession mosaic 561-568 (restored, 19th c.); Agnellus, Liber pontificalis ecclesiae Ravennatis 88 (9th c.)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 5: names appear centuries after the Gospel; present inscriptions on a restored mosaic; \"about 500 years\" not used)"
+    },
+    {
+      "id": "X-M06",
+      "title": "Cologne Cathedral: translation from Milan 1164 (Rainald of Dassel), Shrine of the Three Kings c.1190-1220 (Nicholas of Verdun workshop and others); Excerptiones attributed to Bede (PL 94, 541); J. Paul Getty Museum, Balthazar exhibition texts",
+      "kind": "museum_record",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 6: remains revered as theirs; different ages; late medieval kings from three parts of the world)"
+    },
+    {
+      "id": "X-M07",
+      "title": "Sarcophagus lid of Adelphia, Syracuse (4th c.), Garrucci pl. CCCLXV",
+      "kind": "museum_record",
+      "status": "Codex 2026-12-06 (research/wom20_原典訳文_20261206.md, check 7: magi and shepherds in one scene already in late antiquity)"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "M01-B"
+      ],
+      "text": "Were there really three kings at the Nativity? Every Christmas, they arrive in paintings, carols, and nativity scenes: three kings with crowns, carrying gold, frankincense, and myrrh. They even have names. But the story they come from is short, and it says much less than we remember."
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "D_check_intro"
+      ],
+      "text": "Let's read what the oldest account actually says, and then check three things: the number, the crowns, and the names."
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-M01"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M03-A",
+        "M03-B"
+      ],
+      "text": "The visitors appear in only one of the four Gospels, the Gospel of Matthew, in its second chapter. Wise men, or magi, come from the east to Jerusalem. They have seen a star. King Herod sends them on to Bethlehem. They find the child with his mother, in a house, and offer three gifts: gold, frankincense, and myrrh. Then they go home by another way."
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-M01",
+        "X-M02"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M04-A"
+      ],
+      "text": "That is all. Matthew calls them magi. Centuries earlier, the Greek historian Herodotus wrote of magi who interpreted dreams. Of these visitors, Matthew tells us only that they saw a star. He does not say how many there were. He does not call them kings. And he never gives their names."
+    },
+    {
+      "id": "P05",
+      "chapter": "C03",
+      "sources": [
+        "X-M03"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M05-A",
+        "M05-B",
+        "D_card_count"
+      ],
+      "text": "So where did three come from? The three gifts may have suggested three givers. In the third century, the writer Origen compared the magi to three visitors in the Book of Genesis. But the oldest paintings do not agree. On the walls of the Roman catacombs, the magi appear as two, as three, and even as four. A Syriac book of the thirteenth century counts twelve."
+    },
+    {
+      "id": "P06",
+      "chapter": "C03",
+      "sources": [
+        "X-M04"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_verses",
+        "M06-A",
+        "M07-A"
+      ],
+      "text": "And the crowns? Christian writers read the visit alongside older verses. In the Psalms, kings bring gifts. In Isaiah, kings come to the light, and people from Sheba bring gold and incense. In the early third century, Tertullian linked the magi with those gift-bearing kings. In the oldest pictures, the magi wear soft, pointed caps. By the tenth century, some pictures give them crowns."
+    },
+    {
+      "id": "P07",
+      "chapter": "C03",
+      "sources": [
+        "X-M05"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_names"
+      ],
+      "text": "The names came last. Centuries after the Gospel, a Latin chronicle gives three names, spelled differently from today's. A mosaic in Ravenna, in Italy, now shows the names Balthassar, Melchior, and Gaspar above them, but the mosaic has been restored many times. A ninth-century writer also named the three as he described it."
+    },
+    {
+      "id": "P08",
+      "chapter": "C03",
+      "sources": [
+        "X-M06"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "M09-A",
+        "M10-A"
+      ],
+      "text": "By the twelfth century, the three kings were famous across Europe. In eleven sixty-four, remains revered as theirs were carried from Milan to Cologne, where a golden shrine was made for them. Artists gave the three different ages, and by the end of the Middle Ages, some showed them as kings from Europe, Asia, and Africa."
+    },
+    {
+      "id": "P09",
+      "chapter": "C04",
+      "sources": [
+        "X-M01",
+        "X-M05",
+        "X-M07"
+      ],
+      "classification": "editorial_conclusion",
+      "visuals": [
+        "D_check_all"
+      ],
+      "text": "Let's check. Three? The Gospel does not say. Kings? The Gospel does not say. Names? They come from traditions centuries later. Even the stable is not in this story. Matthew places them in a house. Over time, his visitors were painted into the same scene as Luke's shepherds."
+    },
+    {
+      "id": "P10",
+      "chapter": "C05",
+      "sources": [
+        "X-M01",
+        "X-M03",
+        "X-M04",
+        "X-M05"
+      ],
+      "classification": "editorial_conclusion",
+      "visuals": [
+        "M11-A"
+      ],
+      "text": "So, were there really three kings at the Nativity? In the oldest account, there are only travellers from the east, with three gifts and no names. The number, the crowns, and the names were given to them slowly, by readers, painters, and storytellers, over hundreds of years."
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "closing",
+      "visuals": [
+        "M12-B"
+      ],
+      "text": "Every story has an origin. Sometimes, the people in a story are given more than the story ever told."
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching."
+    }
+  ]
+}
