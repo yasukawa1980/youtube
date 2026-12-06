@@ -1,4 +1,4 @@
-"""EP020 local synthesis using the EP018 voices and pacing."""
+"""EP020 local synthesis using the EP019 voices and pacing."""
 from pathlib import Path
 import shutil
 import sys
@@ -13,8 +13,11 @@ LEDGER = read(HERE/'research/wom20_素材台帳_20261206.json')
 ASSETS = {a['id']: a for a in LEDGER['assets']}
 def prepare():
     assert ROOT.parents[2].is_mount()
+    verified=[]
     for a in ASSETS.values():
-        assert sha(Path(a['original'])) == a['sha256'], a['id']
+        actual=sha(Path(a['original']))
+        assert actual==a['sha256'],a['id']
+        verified.append({'id':a['id'],'sha256':actual,'bytes':Path(a['original']).stat().st_size})
     for folder in ('records', 'deliverables', '_work', 'review', 'audio/en/sentences', 'audio/ja/sentences'):
         (ROOT/folder).mkdir(parents=True, exist_ok=True)
     for name in ('content.json','content_en.json'):
@@ -22,11 +25,13 @@ def prepare():
         dst = ROOT/'records'/name
         if dst.exists(): assert sha(src) == sha(dst)
         else: shutil.copyfile(src, dst)
+    save(ROOT/'records/source_hash_check.json',verified)
     save(ROOT/'records/common_media.json', {p.name:sha(p) for p in (OP,END,OP.parent/'QO_THEME_A02.wav')})
     save(ROOT/'records/source_assets.json', [ASSETS[k] for k in ('M01-B','M03-A','M03-B','M04-A','M05-A','M05-B','M06-A','M07-A','M09-A','M10-A','M11-A','M12-B','M01-C')])
 
 def first():
     prepare()
+    if (ROOT/'records/first_pass_preserved.json').exists():return
     for lang in ('en','ja'):
         voice.narrate(lang)
     dest=ROOT/'audio/first_pass_unmodified'

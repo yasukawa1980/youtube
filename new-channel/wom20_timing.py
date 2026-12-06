@@ -72,6 +72,10 @@ def build(lang):
     timeline.ROOT=ROOT;timeline.content=voice.content;prior.ROOT=ROOT
     timeline.build(lang,holds=dict.fromkeys(('P02','P07','P09'),.9))
     dst=ROOT/lang
+    gap_file=dst/'records/voice_gaps.json'
+    gaps=read(gap_file)
+    gaps['policy']='0.92 s segment gaps at 30 fps; P02, P07 and P09 hold at least 0.9 s after speech. Opening follows P02. Independent native narration timings.'
+    save(gap_file,gaps)
     (dst/f'deliverables/EP014_Oni_{lang}_v01_1080p30.srt').replace(dst/f'deliverables/{EPISODE}_{lang}_v01_1080p30.srt')
     master=read(dst/'records/master_timeline.json')
     tts=model() if lang=='en' else None
