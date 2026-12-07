@@ -1,0 +1,47 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-07",
+  "heartbeat_at_utc": "2026-12-07T11:55:40.572Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-07T12:08:05.471565+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-07",
+  "analysis_tab_ids": [
+    "604615094"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "最初のブラウザー手順確認が自動承認レビューで前回完了後の不要操作として拒否された。本日12/7の新しい実行で記録未作成、前回完了が12/6であることを確認後、同じ操作の再実行が承認され通常取得を完了。",
+    "形式切替は主指標期間が28日へ戻るため、7日選択と描画完了を確認して保存し直した。描画途中の値は採用しない。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-06",
+    "gap_days": 1,
+    "note": "7日窓は11/29が外れ12/6が入り、28日窓は11/8が外れ12/6が入る。差は当日実績ではない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "IRO48時間262→126回。7日ショート371→377回・継続15.2→15.4%はほぼ横ばい。移動窓の影響を含み原因断定や動画変更は保留。",
+    "Whispers登録69→70人・48時間110→178回。7日再生1.6→1.9時間。最新ショートは公開後約9時間で評価保留。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
