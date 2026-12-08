@@ -28,3 +28,4 @@
 IRO26（rdGd5EPb_ko・12/12 10時公開予約）に申し立て4件。
 - Sleepy Drone Tones 3（10Z／WMG・East West Records UK の代理）55:23–57:50＝**一部の地域でブロック**
 - Cedarlight Study Haven・Driftlight Study Rain（Sonor_ix）、Calming Waves（Gulsen Kaya）＝影響なし
+- ★12/8 本人判断：IRO26 はこのまま公開（申し立ては対応しない）
