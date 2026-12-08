@@ -1,0 +1,29 @@
+# 朗読 / 06 —— 宮沢賢治 冬の童話（雪渡り・水仙月の四日・やまなし）
+#
+# ★★音も映像も bgmkit の外で作っている。 bgmkit で使うのはサムネ（thumb）だけ。
+#   実装は bgm/RDG06_宮沢賢治冬の童話/作業/（prep_text.py → narrate_satomi.py → render.py）。
+# ★画題は8場面＋サムネ（新版画）。プロンプトの全文は bgm/RDG06_宮沢賢治冬の童話/画像プロンプト/ と bgm/RDG06_コピー用プロンプト.md
+
+genre: echoesofoldjapan     # RDG01〜05と同じく EOJ の新版画・題字の型を借りる
+volume: 6
+slug: rdg06
+dir: "/Users/ryo/youtube/bgm/RDG06_宮沢賢治冬の童話"
+
+brand: WHISPERS OF JAPAN   # ★EOJ の型を借りるが、この巻はEOJではない
+runtime: "1 HOUR"   # 見込み約55分。合成後に実測で確かめる
+title_lines: [眠る前の朗読, 雪渡り]
+thumb_sub: 宮沢賢治
+thumb_layout:
+  sub: 680
+thumb:
+  title_family: jp
+  sub_family: jp
+  sizes: {sub: 64}
+  font_index: {sub: 0}
+  tracking: {sub: 10}
+  title_fit: 760
+  tracking:
+    brand: 4
+
+background: "/Users/ryo/youtube/bgm/RDG06_宮沢賢治冬の童話/画像/rdg06_09.png"
+thumb_out: "/Users/ryo/youtube/bgm/RDG06_宮沢賢治冬の童話/rdg06_サムネ_16x9.png"
