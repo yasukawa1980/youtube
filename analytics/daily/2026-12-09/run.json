@@ -1,0 +1,46 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-09",
+  "heartbeat_at_utc": "2026-12-09T12:00:02.553Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-09T12:11:43.186342+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-09",
+  "analysis_tab_ids": [
+    "604615233"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "形式切替後は28日へ戻るため、7日を選択し描画完了を確認して保存。判読しづらかったWhispersライブ7日の保存画面を再確認しインプレッション1を採用。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-08",
+    "gap_days": 1,
+    "note": "7日窓は12/1が外れ12/8が入り、28日窓は11/10が外れ12/8が入る。差は当日実績ではない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Whispers登録70→71人、7日再生6.0→7.1時間・長尺4.7→5.6時間。湯けむりの山里の同題行0.9→1.9時間に増加。一方48時間172→129回、ショート平均は前回同様の突出値を含み、全体改善と混同しないよう通知。",
+    "IRO48時間7→6回で低い状態が継続。少数標本のため変更判断は保留。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
