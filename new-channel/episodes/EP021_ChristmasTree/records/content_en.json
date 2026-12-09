@@ -1,0 +1,238 @@
+{
+  "episode_id": "EP021",
+  "series": "Quiet Origins",
+  "language": "en",
+  "title": "Where Did the Christmas Tree Really Come From?",
+  "subtitle": "Two famous stories, the first trees in the records, and a royal picture that was quietly changed",
+  "script_version": "v02 (2026-12-09, approved by the owner 2026-12-10)",
+  "opening_after": "P02",
+  "format": "evolution (変遷型: two famous stories → first records → royal picture)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "Where Did It Come From?"
+    },
+    {
+      "id": "C02",
+      "title": "Two Famous Stories"
+    },
+    {
+      "id": "C03",
+      "title": "The First Trees in the Records"
+    },
+    {
+      "id": "C04",
+      "title": "A Royal Picture"
+    },
+    {
+      "id": "C05",
+      "title": "So, Where Did It Come From?"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-T01",
+      "title": "Karl Reinthaler (ed.), Adam und Christus oder der Christbaum in M. Luthers Kinderstube (Erfurt, 1843), frontispiece by Carl August Schwerdgeburth (Staatsbibliothek zu Berlin)",
+      "kind": "primary_image",
+      "status": "Codex 2026-12-09 (research/wom21_原典訳文_20261209.md, check 1: no account from Luther himself found (Table Talk not searched exhaustively); 1843 is an early example, not claimed as the first)"
+    },
+    {
+      "id": "X-T02",
+      "title": "Tertullian, De idololatria 14-15 (\"affigant postibus lauros\")",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-09 (check 2: laurel at doorways at the Roman New Year; no record traced to an indoor Christmas fir)"
+    },
+    {
+      "id": "X-T03",
+      "title": "Ordo representacionis Ade (Tours, Bibliothèque municipale MS 927), opening stage direction \"diverse arbores et fructus in eis dependentes\"",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-09 (check 3: trees with fruit on stage; link to the Christmas tree is a scholars' hypothesis; 24 December Adam-and-Eve day not confirmed, removed)"
+    },
+    {
+      "id": "X-T04",
+      "title": "Archives municipales de Sélestat, CC53 (town accounts 1517-1522), 1521: \"IIII Schilling dem Förster, die meyen an sanct thomas tag zu hieten\"; ed. Gény, Schlettstadter Stadtrechte (1902) p.568",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-09 (check 4: four shillings to a forester to guard the trees on St Thomas's Day (21 Dec); not claimed as the oldest)"
+    },
+    {
+      "id": "X-T05",
+      "title": "Memorabilia quaedam Argentorati observata, f.2v (dated by the editor to early 1605), printed in Die Gartenlaube 1889, Heft 51, p.868",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-09 (check 5: Dannenbäum in rooms; paper roses, apples, Oblaten (wafers), Zischgolt (gold-coloured foil), sugar; no candles)"
+    },
+    {
+      "id": "X-T06",
+      "title": "Johann Conrad Dannhauer, Catechismus-Milch, part 5 (Strasbourg: Spoor, 1654), p.649 (HAB Wolfenbüttel); Goethe, Die Leiden des jungen Werthers (1774), letter of 20 December",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-09 (check 6: \"Weyhnacht-Baum oder Tannen-Baum\" ... \"ein Kinderspiel\"; Werther: tree with wax candles, sweets, apples)"
+    },
+    {
+      "id": "X-T07",
+      "title": "John Watkins, Memoirs of Her Most Excellent Majesty Sophia-Charlotte (London, 1819), pp.462-463; Queen Victoria's journal, 24 December 1832 (Esher ed. 1912, I, pp.61-62)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-09 (check 7: a yew tree in an immense tub, sweets and small candles, children's party at Windsor; Victoria: trees with sugar ornaments)"
+    },
+    {
+      "id": "X-T08",
+      "title": "Illustrated London News vol.13, Christmas Supplement No.350 (23 Dec 1848) p.409 \"Christmas Tree at Windsor Castle\" (after J. L. Williams); Godey's Lady's Book vol.41 no.6 (Dec 1850) \"The Christmas Tree\"",
+      "kind": "primary_image",
+      "status": "Codex 2026-12-09 (check 7: Windsor gone from the title; the queen's hair ornament, the prince's moustache and breast star not visible in the 1850 version; sash not claimed)"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "T01-A"
+      ],
+      "text": "Where did the Christmas tree really come from? Every December, millions of homes bring an evergreen indoors and hang it with lights and ornaments. Some say Martin Luther started it. Others say it began with ancient pagans. But the written records tell a quieter story. One early trail leads to the towns of Alsace."
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "D_band_intro"
+      ],
+      "text": "Let's follow the tree through the records, from the first trees we can find to the picture that carried it around the world."
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-T01"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "T02-A"
+      ],
+      "text": "The first story is about Martin Luther. Walking home on a winter night, he saw stars shining through the branches of a fir, and he set candles on a tree to show his family. It is a lovely scene. But we have no account of it from Luther himself. In 1843, nearly three hundred years after his death, a German book showed his family gathered beside a lighted tree, and the story spread."
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-T02"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "T03-B",
+        "D_card_laurel"
+      ],
+      "text": "The second story says the tree is pagan. At the Roman New Year, some people hung laurel at their doors, and in many lands, green in winter stood for life. That is very old. But no record has been found that leads, step by step, from those doorways to a fir tree standing inside a home at Christmas."
+    },
+    {
+      "id": "P05",
+      "chapter": "C03",
+      "sources": [
+        "X-T03"
+      ],
+      "classification": "scholarly_hypothesis",
+      "visuals": [
+        "D_band_1",
+        "T04-B"
+      ],
+      "text": "One possible root is the stage. A medieval play about Adam and Eve calls for trees with fruit hanging from their branches, to stand for the Garden of Eden. Some scholars have wondered whether plays like this helped inspire the Christmas tree. It is an idea, not a proven line."
+    },
+    {
+      "id": "P06",
+      "chapter": "C03",
+      "sources": [
+        "X-T04",
+        "X-T05"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_band_2",
+        "D_card_selestat",
+        "D_band_3",
+        "T06-B",
+        "D_card_1605"
+      ],
+      "text": "The clearer records come from Alsace, on the upper Rhine. In 1521, the town of Sélestat recorded four shillings paid to a forester to guard the trees on Saint Thomas's Day, just before Christmas. A note dated to early 1605 describes fir trees set up in rooms in Strasbourg, hung with roses cut from coloured paper, apples, wafers, gold-coloured foil, and sugar."
+    },
+    {
+      "id": "P07",
+      "chapter": "C03",
+      "sources": [
+        "X-T05",
+        "X-T06"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_band_4",
+        "T07-A",
+        "D_band_5",
+        "T08-A"
+      ],
+      "text": "Not everyone approved. In a sermon printed in 1654, the Strasbourg preacher Johann Conrad Dannhauer called the Christmas tree child's play. He wished people would give more of the season to scripture and prayer. The note from 1605 lists no candles. But in a novel published in 1774, Goethe described a tree with wax candles, sweets, and apples."
+    },
+    {
+      "id": "P08",
+      "chapter": "C04",
+      "sources": [
+        "X-T07"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_band_6",
+        "T09-A"
+      ],
+      "text": "Prince Albert is often given the credit for bringing the tree to Britain. But the royal family knew the custom long before him. At Windsor in 1800, Queen Charlotte, the German-born wife of King George the Third, held a Christmas party for children. In the middle stood a yew tree in a great tub, hung with sweets and lit with small candles. Years later, a young Princess Victoria wrote in her diary about trees hung with sugar ornaments."
+    },
+    {
+      "id": "P09",
+      "chapter": "C04",
+      "sources": [
+        "X-T08"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_band_7",
+        "T10-L",
+        "D_band_8",
+        "D_card_godeys"
+      ],
+      "text": "Then, in December 1848, the Illustrated London News printed an engraving called Christmas Tree at Windsor Castle: the queen, the prince, and their children around a tall, decorated tree. Two years later, an American magazine, Godey's Lady's Book, printed the same scene. But the title no longer named Windsor. The ornament in the queen's hair, the prince's moustache, and the star on his chest were gone. The royal family had become an ordinary family, around an ordinary tree."
+    },
+    {
+      "id": "P10",
+      "chapter": "C05",
+      "sources": [
+        "X-T04",
+        "X-T05",
+        "X-T08"
+      ],
+      "classification": "summary",
+      "visuals": [
+        "D_band_all",
+        "T12-A"
+      ],
+      "text": "So, where did the Christmas tree really come from? Not from one inventor. Not clearly from ancient pagans. The records show German-speaking towns in the sixteenth and seventeenth centuries, paper roses and apples, and a royal picture that was quietly changed to fit any home."
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "T13-D"
+      ],
+      "text": "Every story has an origin. Sometimes, a custom travels farthest when it becomes a picture."
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching."
+    }
+  ]
+}
