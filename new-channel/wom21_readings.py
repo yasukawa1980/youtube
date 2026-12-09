@@ -7,7 +7,7 @@ def apply():
         '1774':'seventeen seventy-four','1800':'eighteen hundred','1843':'eighteen forty-three',
         '1848':'eighteen forty-eight','Alsace':'al-SASS','Sélestat':'say-lay-STAH',
         'Goethe':'GUR-tuh','Dannhauer':'DAHN-how-er'}
-    ja={'聖トマスの日':'せいトマスの日','アルバート公':'アルバートこう','と公と':'とこうと',
+    ja={'エデンの園':'エデンのその','聖トマスの日':'せいトマスの日','アルバート公':'アルバートこう','と公と':'とこうと',
         '公の口ひげ':'こうの口ひげ','3世の妃':'3世のきさき'}
     save(ROOT/'records/approved_reading_corrections.json',{'en':en,'ja':ja})
     save(ROOT/'records/english_phoneme_corrections.json',{

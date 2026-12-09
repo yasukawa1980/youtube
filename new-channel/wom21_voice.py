@@ -2,12 +2,18 @@
 from pathlib import Path
 import shutil
 import sys
-import wom17_voice as voice
+import importlib.util
+import wom17_voice
 from wom14_produce import OP, END, read, save, sha
 
 HERE = Path(__file__).resolve().parent
 EPISODE = 'EP021_ChristmasTree'
 ROOT = Path('/Volumes/ESD-02/新チャンネル') / EPISODE / '確認版_v01_20261210'
+# Older episode entry points configure wom17_voice.ROOT at import time.
+# Keep a separate engine instance so those imports cannot redirect EP021 writes.
+spec = importlib.util.spec_from_file_location('wom21_voice_engine', wom17_voice.__file__)
+voice = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(voice)
 voice.ROOT = ROOT
 LEDGER = read(HERE/'research/wom21_素材台帳_20261209.json')
 ASSETS = {a['id']: a for a in LEDGER['assets']}
@@ -48,4 +54,6 @@ if __name__ == '__main__':
         voice.CORRECT_READINGS=True
         voice.REPLACEMENTS=read(ROOT/'records/approved_reading_corrections.json')
         voice.PHONEMES=read(ROOT/'records/english_phoneme_corrections.json')
-        for lang in ('en','ja'): voice.narrate(lang)
+        for lang in (sys.argv[2:] or ('en','ja')):
+            assert lang in ('en','ja') and voice.ROOT==ROOT
+            voice.narrate(lang)
