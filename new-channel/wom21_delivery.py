@@ -37,10 +37,10 @@ def share(paths):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--version', choices=['v01','v02'], default='v01')
+    parser.add_argument('--version', choices=['v01','v02','v03'], default='v01')
     VERSION = parser.parse_args().version
-    if VERSION == 'v02':
-        ROOT = ROOT.with_name('確認版_v02_20261210')
+    if VERSION != 'v01':
+        ROOT = ROOT.with_name(f'確認版_{VERSION}_20261210')
         TAG = f'quiet-origins-ep021-{VERSION}-20261210'
         RECORD = ROOT/'records/sharing.json'
     manifest=read(ROOT/'records/final_manifest.json')

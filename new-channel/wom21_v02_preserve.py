@@ -10,11 +10,14 @@ from wom21_render import run, FF
 
 def config(src, revised, scale, bridge):
     head, sets, tail = avcc(src)
-    assert (head, sets, tail) == avcc(revised), 'v01 and assembled encoder headers differ'
+    new_head, new_sets, new_tail = avcc(revised)
+    assert (head, tail) == (new_head, new_tail)
+    assert all(group[:1] == new for group, new in zip(sets, new_sets))
     if bridge:
         for group, unit in zip(sets, parameters(1920*scale,1080*scale,head[3])):
-            assert len(group)==1
-            group.append(unit)
+            if unit not in group:
+                assert len(group)==1
+                group.append(unit)
     sps, pps = sets
     def pack(units):
         return b''.join(len(unit).to_bytes(2,'big')+unit for unit in units)
@@ -26,11 +29,15 @@ def preserve(lang, scale, sub):
     if sub:
         src, out = subtitle_path(src), subtitle_path(out)
     raw = assembled(out)
+    shot = next(s for s in read(V01/lang/'records/shot_plan.json') if s['key']==KEY)
+    splice_shot(src, out, raw, shot, scale, ROOT, ('v01', 'v02'))
+
+
+def splice_shot(src, out, raw, shot, scale, root, versions):
     folder = raw.parent
     old, new = packets(src), packets(raw)
     n = len(old)
     assert n == len(new)
-    shot = next(s for s in read(V01/lang/'records/shot_plan.json') if s['key']==KEY)
     a,b = shot['start'],shot['end']
     def keys(index):
         return sorted(f for f,k,*_ in index if k)+[n]
@@ -59,8 +66,8 @@ def preserve(lang, scale, sub):
     run([*FF,'-i',temp,'-i',src,'-map','0:v:0','-map','1:a:0','-c','copy',
          '-video_track_timescale',15360,'-movie_timescale',48000,'-movflags','+faststart',part])
     part.replace(out)
-    save(ROOT/'records'/(out.stem+'_regions.json'),[
-        dict(source='v01' if f==src else 'v02',mode=mode,start=p,end=q) for f,mode,p,q in regions])
+    save(root/'records'/(out.stem+'_regions.json'),[
+        dict(source=versions[0] if f==src else versions[1],mode=mode,start=p,end=q) for f,mode,p,q in regions])
     print(out.name,[(m,p,q) for _,m,p,q in regions],flush=True)
 
 

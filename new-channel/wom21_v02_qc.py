@@ -17,8 +17,8 @@ from wom21_voice import read, save, sha
 RECORD = ROOT/'records'
 
 
-def frame_hashes(src):
-    dst = ROOT/'_work/framehash'/(src.stem+'.txt')
+def frame_hashes(src, root=ROOT):
+    dst = root/'_work/framehash'/(src.stem+'.txt')
     dst.parent.mkdir(parents=True, exist_ok=True)
     if not dst.exists() or dst.stat().st_mtime_ns < src.stat().st_mtime_ns:
         temp = dst.with_suffix(f'.{os.getpid()}.part')
@@ -68,9 +68,9 @@ def audio_fingerprint(src):
     return hashlib.sha256(subprocess.check_output(cmd)).hexdigest()
 
 
-def evidence(src, lang, scale, target):
+def evidence(src, lang, scale, target, root=ROOT):
     events = {r['key']:r['frame'] for r in read(V01/lang/'records/phrase_events.json')}
-    folder = ROOT/'review'/f'{lang}_{1080*scale}p'
+    folder = root/'review'/f'{lang}_{1080*scale}p'
     folder.mkdir(parents=True, exist_ok=True)
     a,b = target['start'],target['end']
     for name,f in [('first',a),('middle',(a+b-1)//2),('last',b-1),
@@ -91,8 +91,12 @@ def verify(lang,scale,sub=False):
     prev,cur = master(lang,scale,V01),master(lang,scale)
     if sub:
         prev,cur = subtitle_path(prev),subtitle_path(cur)
-    shots = read(ROOT/lang/f'records/render_shots_{scale}.json')
-    old,new = frame_hashes(prev),frame_hashes(cur)
+    compare(prev, cur, lang, scale, sub, ROOT, CROP)
+
+
+def compare(prev, cur, lang, scale, sub, root, crop):
+    shots = read(root/lang/f'records/render_shots_{scale}.json')
+    old,new = frame_hashes(prev,root),frame_hashes(cur,root)
     assert len(old) == len(new) == shots[-1]['end']
     differences = {s['key']: sum(x!=y for x,y in zip(old[s['start']:s['end']],new[s['start']:s['end']])) for s in shots}
     print(cur.name, differences,flush=True)
@@ -111,12 +115,12 @@ def verify(lang,scale,sub=False):
     assert [levels[k] for k in ('input_i','input_tp')] == [base[k] for k in ('input_i','input_tp')]
     assert shots[-1]['key']=='endcard' and shots[-1]['frames']==300
     if not sub:
-        evidence(cur,lang,scale,target)
+        evidence(cur,lang,scale,target,root)
     rows = [dict(shot=s['key'],start=s['start'],end=s['end'],frames=s['frames'],
                  equal=s['frames']-differences[s['key']]) for s in shots]
-    save(RECORD/(cur.stem+'.json'),dict(file=cur.name,sha256=sha(cur),stream_info=info,frames=len(new),
+    save(root/'records'/(cur.stem+'.json'),dict(file=cur.name,sha256=sha(cur),stream_info=info,frames=len(new),
          decode_warnings=0,shots=rows,endcard_frame=shots[-1]['start'],audio_packet_sha256=fingerprint,
-         LUFS=levels['input_i'],dBTP=levels['input_tp'],crop=CROP,marks=MARKS))
+         LUFS=levels['input_i'],dBTP=levels['input_tp'],crop=crop,marks=MARKS))
 
 
 if __name__ == '__main__':

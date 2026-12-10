@@ -35,9 +35,9 @@ def states(sh,s,events):
             prev=t
         yield f,Image.blend(old.im,new.im,min(1,(f-t)/7.5)),new.metrics
 
-def picture(sh,s,ev,events,tmp):
+def picture(sh,s,ev,events,tmp,camera_nodes=None):
     a,b,k=sh['start'],sh['end'],sh['key']
-    nodes=geometry(k,s,sh,ev)
+    nodes=geometry(k,s,sh,ev) if camera_nodes is None else camera_nodes
     assert all(i<=j for (i,_),(j,_) in zip(nodes,nodes[1:])),nodes
     x,y,X,Y=[v*s for v in viewport(k)];w,h=X-x,Y-y
     l,t,r,bt=CROPS[k]

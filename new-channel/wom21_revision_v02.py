@@ -76,8 +76,10 @@ def build(lang, scale):
 
 def subtitles(lang):
     title = master(lang, 1)
-    src = assembled(title)
-    dst = assembled(subtitle_path(title))
+    burn_subtitles(title, assembled(title), assembled(subtitle_path(title)))
+
+
+def burn_subtitles(title, src, dst):
     tmp = dst.with_suffix('.part.mp4')
     vf = f"subtitles='{title.with_suffix('.srt')}':original_size=1920x1080:force_style='{STYLE}'"
     run([imageio_ffmpeg.get_ffmpeg_exe(), *FF[1:], '-i', src, '-vf', vf,
