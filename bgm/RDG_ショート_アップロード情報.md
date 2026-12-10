@@ -339,19 +339,19 @@
 | 日付 18:00 | 本 | 動画ID | 関連動画（本編） |
 |---|---|---|---|
 | 12/14 | RDG04_S1 メロスは激怒した | mAA-7QXiGkg | RDG04 設定済み |
-| 12/16 | RDG05_S2 ごん狐 | adNRaiVxGfQ | **未（RDG05本編12/10公開後に付ける）** |
+| 12/16 | RDG05_S2 ごん狐 | adNRaiVxGfQ | RDG05 設定済み（12/10） |
 | 12/18 | RDG03_S3 ほんとうのさいわい | 7WV6blc8M1Y | RDG03 設定済み |
 | 12/19 | RDG01_S1 第一夜 | 8XslDSxwg_8 | RDG01 設定済み |
 | 12/20 | RDG02_S1 蜘蛛の糸 | 1CPWmW4JJdE | RDG02 設定済み |
-| 12/21 | RDG05_S1 手袋を買いに | 6X75weicF8M | **未（12/10以降）** |
+| 12/21 | RDG05_S1 手袋を買いに | 6X75weicF8M | RDG05 設定済み（12/10） |
 | 12/22 | RDG03_S2 銀河ステーション | SjeaXbIhNY4 | RDG03 設定済み |
 | 12/23 | RDG04_S2 信じられているから走るのだ | bqvLPnLZYnE | RDG04 設定済み |
 | 12/24 | RDG02_S3 杜子春 | hZHlwn0Q7fI | RDG02 設定済み |
 | 12/25 | RDG01_S2 第三夜 | caYfwd32RG4 | RDG01 設定済み |
-| 12/26 | RDG05_S3 おじいさんのランプ | Dgbuavf9MRU | **未（12/10以降）** |
+| 12/26 | RDG05_S3 おじいさんのランプ | Dgbuavf9MRU | RDG05 設定済み（12/10） |
 | 12/27 | RDG03_S1 午后の授業 | 7bXmN4SNVlA | RDG03 設定済み |
 | 12/28 | RDG04_S3 満願 | PMlL6ai8xzE | RDG04 設定済み |
 | 12/29 | RDG02_S2 トロッコ | WU8t_nOUnu4 | RDG02 設定済み |
 | 12/30 | RDG01_S3 第六夜 | 5hF-y6FlvMI | RDG01 設定済み |
 
-残り：RDG05の3本（adNRaiVxGfQ・6X75weicF8M・Dgbuavf9MRU）の関連動画を、12/10 10:00のRDG05本編（RCNsRfjixUU）公開後に設定する。
+2026-12-10 予約タスク（rdg05-shorts-related-video）で実施：RDG05本編（RCNsRfjixUU）が「公開」であることを確認のうえ、RDG05の3本（adNRaiVxGfQ・6X75weicF8M・Dgbuavf9MRU）の関連動画を本編に設定・保存。読み込み直して3本とも関連動画が本編、コンテンツ一覧で公開予約日が12/16・12/21・12/26のまま（公開予約）であることを確認。ほかの欄は変更していない。
