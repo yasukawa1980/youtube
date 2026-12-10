@@ -67,6 +67,32 @@ def replace(data,which):
 def full_table(tag,fmt,rows):
     return atom(tag,bytes(4)+u32.pack(len(rows))+b''.join(struct.pack(fmt,*r) for r in rows))
 
+def write_track(src,temp,conf,n,groups):
+    sizes=[];sync=[];composition=[]
+    with temp.open('w+b') as f:
+        f.write(atom(b'ftyp',b'isom\0\0\2\0isomiso2avc1mp41'))
+        start=f.tell();f.write(bytes(4)+b'mdat')
+        for b,it in groups:
+            for pts,is_key,buf in it:
+                i=len(sizes)
+                if is_key:sync.append((i+1,))
+                composition.append((pts-i+2)*512)
+                sizes.append((len(buf),));f.write(buf)
+            assert len(sizes)==b
+        end=f.tell();f.seek(start);f.write(u32.pack(end-start));f.seek(end)
+        movie=moov(src);trak=video_trak(movie)
+        mdia=child(trak,b'mdia');minf=child(mdia,b'minf');stbl=table(trak)
+        stsd=child(stbl,b'stsd');entry=child(stsd[8:],b'avc1')
+        stsd=stsd[:8]+atom(b'avc1',entry[:78]+replace(entry[78:],{b'avcC':conf}))
+        counts=[(sum(1 for _ in g),v) for v,g in groupby(composition)]
+        assert min(composition)>=0 and n==len(sizes)
+        tables=(atom(b'stsd',stsd)+full_table(b'stts','>II',[(n,512)])+full_table(b'ctts','>II',counts)
+                +full_table(b'stss','>I',sync)+full_table(b'stsc','>III',[(1,n,1)])
+                +atom(b'stsz',bytes(8)+u32.pack(n)+b''.join(u32.pack(x[0]) for x in sizes))
+                +full_table(b'stco','>I',[(start+8,)]))
+        track=replace(trak,{b'mdia':replace(mdia,{b'minf':replace(minf,{b'stbl':tables})})})
+        f.write(atom(b'moov',atom(b'mvhd',child(movie,b'mvhd'))+atom(b'trak',track)))
+
 def splice(lang,s,review=False):
     suf='_subtitled_review' if review else ''
     src=next((V1/'deliverables').glob(f'*_{lang}_v01{suf}_{1080*s}p30.mp4'))
@@ -103,34 +129,12 @@ def splice(lang,s,review=False):
     sps,pps=[list(dict.fromkeys([v for _,sets,_ in parts for v in sets[i]]+[extra[i]])) for i in range(2)]
     assert len(sps)==len(pps)==3
     conf=head+bytes([224+len(sps)])+b''.join(len(v).to_bytes(2,'big')+v for v in sps)+bytes([len(pps)])+b''.join(len(v).to_bytes(2,'big')+v for v in pps)+tail
-    sizes=[];sync=[];composition=[]
+    def region_samples(k,a,b):
+        if k=='original':return file_samples(src,[v for v in source if a<=v[0]<b],0)
+        elif k in clips:return file_samples(clips[k],packets(clips[k]),a)
+        else:return samples(src,a,b,s,box if k=='H08-A' else None)
     temp=folder/('video'+suf+'.mp4')
-    with temp.open('w+b') as f:
-        f.write(atom(b'ftyp',b'isom\0\0\2\0isomiso2avc1mp41'))
-        start=f.tell();f.write(bytes(4)+b'mdat')
-        for k,a,b in regions:
-            if k=='original':it=file_samples(src,[v for v in source if a<=v[0]<b],0)
-            elif k in clips:it=file_samples(clips[k],packets(clips[k]),a)
-            else:it=samples(src,a,b,s,box if k=='H08-A' else None)
-            for pts,is_key,buf in it:
-                i=len(sizes)
-                if is_key:sync.append((i+1,))
-                composition.append((pts-i+2)*512)
-                sizes.append((len(buf),));f.write(buf)
-            assert len(sizes)==b
-        end=f.tell();f.seek(start);f.write(u32.pack(end-start));f.seek(end)
-        movie=moov(src);trak=video_trak(movie)
-        mdia=child(trak,b'mdia');minf=child(mdia,b'minf');stbl=table(trak)
-        stsd=child(stbl,b'stsd');entry=child(stsd[8:],b'avc1')
-        stsd=stsd[:8]+atom(b'avc1',entry[:78]+replace(entry[78:],{b'avcC':conf}))
-        counts=[(sum(1 for _ in g),v) for v,g in groupby(composition)]
-        assert min(composition)>=0 and n==len(sizes)
-        tables=(atom(b'stsd',stsd)+full_table(b'stts','>II',[(n,512)])+full_table(b'ctts','>II',counts)
-                +full_table(b'stss','>I',sync)+full_table(b'stsc','>III',[(1,n,1)])
-                +atom(b'stsz',bytes(8)+u32.pack(n)+b''.join(u32.pack(x[0]) for x in sizes))
-                +full_table(b'stco','>I',[(start+8,)]))
-        track=replace(trak,{b'mdia':replace(mdia,{b'minf':replace(minf,{b'stbl':tables})})})
-        f.write(atom(b'moov',atom(b'mvhd',child(movie,b'mvhd'))+atom(b'trak',track)))
+    write_track(src,temp,conf,n,((b,region_samples(k,a,b)) for k,a,b in regions))
     part=out.with_suffix('.part.mp4')
     # Some bundled libass builds signal the filter time base as the codec rate.
     # Match the source level and 30 Hz timing in every review parameter set.

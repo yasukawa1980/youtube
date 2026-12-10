@@ -107,6 +107,11 @@ def render(lang,s):
     sig=[sha(Path(sh['file'])) for sh in shots]+[sha(audio)]
     state=folder/'assembly.json'
     if state.exists() and out.exists() and read(state)==sig:return
+    assemble(shots,lang,s,audio,tmp)
+    tmp.replace(out);save(state,sig)
+
+def assemble(shots,lang,s,audio,tmp):
+    """Decode each checkpoint separately and pass all frames to one H.264 encoder."""
     proc=subprocess.Popen(list(map(str,[*FF,'-f','rawvideo','-pix_fmt','yuv420p','-s',f'{1920*s}x{1080*s}','-framerate',30,'-i','pipe:0','-i',audio,'-map','0:v','-map','1:a','-c:a','copy',*enc(),'-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-metadata:s:a:0','language='+('eng' if lang=='en' else 'jpn'),'-movie_timescale',48000,'-movflags','+faststart',tmp])),stdin=subprocess.PIPE)
     try:
         for sh in shots:
@@ -115,5 +120,4 @@ def render(lang,s):
         proc.stdin.close();assert proc.wait()==0
     except BaseException:
         proc.kill();proc.wait();raise
-    tmp.replace(out);save(state,sig)
 if __name__=='__main__':render(sys.argv[1],int(sys.argv[2]))
