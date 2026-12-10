@@ -1,0 +1,47 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-10",
+  "heartbeat_at_utc": "2026-12-10T12:03:11.608Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-10T12:15:14.219857+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restored-whispers.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-10",
+  "analysis_tab_ids": [
+    "604615265"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "IROショート保持率と流入元の保存操作が各1回、自動承認レビューにより直前画面との取り違えの懸念で拒否された。保存は行われていない。現在のURL、SHORTSフィルター、7日期間、列名を明示的に再確認し、同じ保存操作の再実行が承認されて正しい表の取得を完了した。以降の長尺表も保存前に現在の形式・期間を明示確認した。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-09",
+    "gap_days": 1,
+    "note": "7日窓は12/2が外れ12/9が入り、28日窓は11/11が外れ12/9が入る。差は当日実績ではない。"
+  },
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": [
+    "登録者数はWhispers71人・IRO12人で前回同様。7日再生の変化はWhispers7.1→7.7時間、IRO0.7→0.9時間と小幅。",
+    "小春日和の既知の突出値は前回同様で、新しい内容変更の判断材料は不足。既存2候補を保留し、新規候補やユーザー操作は不要。",
+    "27原文の取得と開始時Whispersへの復元を確認。途中の承認レビュー拒否は現在画面の再確認後に解消し、未解決の取得失敗はない。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
