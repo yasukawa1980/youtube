@@ -1,0 +1,29 @@
+# 朗読 / 07 —— 小川未明 童話集（赤いろうそくと人魚・野ばら・眠い町・月夜と眼鏡）
+#
+# ★★音も映像も bgmkit の外で作っている。 bgmkit で使うのはサムネ（thumb）だけ。
+#   実装は bgm/RDG07_小川未明童話集/作業/（prep_text.py → narrate_satomi.py → render.py）。
+# ★画題は10場面＋サムネ（新版画）。プロンプトの全文は bgm/RDG07_小川未明童話集/画像プロンプト/ と bgm/RDG07_コピー用プロンプト.md
+
+genre: echoesofoldjapan     # RDG01〜06と同じく EOJ の新版画・題字の型を借りる
+volume: 7
+slug: rdg07
+dir: "/Users/ryo/youtube/bgm/RDG07_小川未明童話集"
+
+brand: WHISPERS OF JAPAN   # ★EOJ の型を借りるが、この巻はEOJではない
+runtime: "1 HOUR"   # 合成の実測 64.3分
+title_lines: [眠る前の朗読, 赤いろうそくと人魚]
+thumb_sub: 小川未明
+thumb_layout:
+  sub: 680
+thumb:
+  title_family: jp
+  sub_family: jp
+  sizes: {sub: 64}
+  font_index: {sub: 0}
+  tracking: {sub: 10}
+  title_fit: 760
+  tracking:
+    brand: 4
+
+background: "/Users/ryo/youtube/bgm/RDG07_小川未明童話集/画像/rdg07_11.png"
+thumb_out: "/Users/ryo/youtube/bgm/RDG07_小川未明童話集/rdg07_サムネ_16x9.png"
