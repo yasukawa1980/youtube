@@ -46,7 +46,7 @@ SSD = Path('/Volumes/ESD-EPB/BGM/9_朗読/RDG06_素材_宮沢賢治冬の童話'
 SUF = '_satomi'   # ElevenLabs v4・Satomi
 WORK = SSD / f'_work{SUF}'
 MIX = WORK / 'mix.wav'
-OUT = SSD / '完成' / 'RDG06_宮沢賢治冬の童話_朗読.mp4'
+OUT = SSD / '完成' / 'RDG06_宮沢賢治冬の童話_朗読_v2.mp4'   # 12/12 冒頭の誤り（新美南吉）を直した版
 
 
 def _starts(name):

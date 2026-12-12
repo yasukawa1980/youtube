@@ -64,7 +64,7 @@ def page_png(lines, path):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob('*.png'):
-        old.unlink()
+        old.unlink(missing_ok=True)   # ._ファイルは本体と一緒に消える
     cues = []
     for block in (HERE / f'narration{SUF}.srt').read_text().strip().split('\n\n'):
         _, span, text = block.split('\n', 2)

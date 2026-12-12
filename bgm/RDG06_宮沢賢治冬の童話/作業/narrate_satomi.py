@@ -28,7 +28,11 @@ SETTINGS = {'speed': 0.9}
 SR = 44100
 GAP = dict(short=0.35, sentence=0.7, para=1.6, after_title=2.5, before_title=3.0,
            missing=3.0, brk=2.0, lead_in=1.5, after_opening=3.0, tail=40.0)
-OPENING = ('にいみなんきち、たんぺんしゅう。', '新美南吉　短編集')
+OPENING = ('みやざわけんじ、ふゆのどうわ。', '宮沢賢治　冬の童話')
+# 12/12 修正：v1はRDG05の冒頭（新美南吉　短編集）が残っていた。題「雪渡り」以降は合成し直さないよう、
+# 2文目の previous_text はv1の冒頭のままにしてキャッシュを使い、題の開始時刻もv1と同じにそろえる。
+OLD_OPENING_SPOKEN = 'にいみなんきち、たんぺんしゅう。'
+FIRST_TITLE_AT = 7.14
 NOT_TO = ('とんでも', 'とうさん', 'ところ', 'とても', 'とにかく')
 
 
@@ -69,7 +73,7 @@ def plan():
 def request(n, seq):
     text = seq[n][0]
     body = {'text': text, 'model_id': MODEL, 'language_code': 'ja', 'voice_settings': SETTINGS,
-            'previous_text': seq[n - 1][0] if n else '',
+            'previous_text': (OLD_OPENING_SPOKEN if n == 1 else seq[n - 1][0]) if n else '',
             'next_text': seq[n + 1][0] if n + 1 < len(seq) else ''}
     key = hashlib.sha256(json.dumps([VOICE_ID, body], ensure_ascii=False).encode()).hexdigest()[:16]
     return body, CACHE / f'{key}.mp3'
@@ -148,6 +152,9 @@ def assemble():
         if kind == 'title':
             chapters.append((t, shown))
         cues.append((t, t + len(a) / SR, shown))
+        if kind == 'opening':
+            gap = FIRST_TITLE_AT - t - len(a) / SR
+            assert gap >= 2.0, gap
         chunks += [a, np.zeros(round(gap * SR), 'float32')]
         t += len(a) / SR + gap
     chunks.append(np.zeros(round(GAP['tail'] * SR), 'float32'))
