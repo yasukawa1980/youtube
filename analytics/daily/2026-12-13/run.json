@@ -1,0 +1,45 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-13",
+  "heartbeat_at_utc": "2026-12-13T11:55:44.714Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-13T12:06:04.579159+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-13",
+  "analysis_tab_ids": [
+    "604615434"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-12",
+    "gap_days": 1,
+    "note": "7日窓は12/5が外れ12/12が入り、28日窓は11/14が外れ12/12が入る。差は当日実績ではない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Whispersの過去7日総時間17.1→21.3、長尺15.4→19.6時間。新美南吉は90→164回・6.2→10.0時間。",
+    "IROの48時間5→61回、最新ショートが57回。平均割合245.2%と継続11.3%は別指標として扱い、公開直後の変更判断は保留。",
+    "27原文の取得と開始時Whispersへの復元を確認。既存2候補を保留、新規候補は追加しない。未解決の取得失敗と必要なユーザー操作はない。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
