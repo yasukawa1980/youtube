@@ -1,0 +1,42 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-14",
+  "heartbeat_at_utc": "2026-12-14T11:58:02.989Z",
+  "status": "failed_browser_unavailable",
+  "completed_at_utc": "2026-12-14T12:05:56.139492+00:00",
+  "connection_check": {
+    "method": "cua.getState",
+    "connected_browsers": [],
+    "chrome_native_app_running": true,
+    "recorded_at_utc": "2026-12-14T12:05:56.139492+00:00",
+    "note": "ツール応答のbrowsers配列は空。Google Chromeのネイティブアプリは稼働中と表示された。Studioの画面・認証状態は未確認。接続不能の原因は未特定。"
+  },
+  "original_channel": null,
+  "original_channel_id": null,
+  "restored_channel": null,
+  "restored_channel_id": null,
+  "restoration_verified": null,
+  "restoration_required": false,
+  "channel_switch_performed": false,
+  "analysis_tab_ids": [],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 0,
+  "main_screenshot_count": 0,
+  "unresolved_failures": [
+    "接続ブラウザの一覧が空で、両チャンネルのStudioへアクセスできなかった。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-13",
+    "status": "not_possible"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "両チャンネルの取得に失敗。Chromeの接続確認が必要。"
+  ],
+  "new_recommendations_count": 0,
+  "user_action_required": true,
+  "automation_should_remain_active": true,
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-14"
+}

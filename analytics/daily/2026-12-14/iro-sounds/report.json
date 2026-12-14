@@ -1,0 +1,146 @@
+{
+  "channel_name": "IRO Sounds",
+  "channel_id": "UCkmt7bOABac3-NZUS-WpgKQ",
+  "handle": "@irosounds",
+  "date_jst": "2026-12-14",
+  "status": "unavailable",
+  "attempt_recorded_at_utc": "2026-12-14T12:05:56.139492+00:00",
+  "attempt_recorded_at_jst": "2026-12-14T21:05:56.139768+09:00",
+  "acquired_at_jst": null,
+  "source": "接続されたChromeのYouTube Studioを対象としたが、接続ブラウザの一覧が空でStudioへアクセスできなかった。",
+  "periods": {
+    "7d": null,
+    "28d": null
+  },
+  "overview": {
+    "7d": {
+      "views": null,
+      "watch_time_hours": null,
+      "net_subscribers": null
+    },
+    "28d": {
+      "views": null,
+      "watch_time_hours": null,
+      "net_subscribers": null
+    },
+    "current_subscribers": null,
+    "realtime_48h_views": null,
+    "realtime_top_content": []
+  },
+  "format_metrics": {
+    "7d": {
+      "videos": {
+        "views": null,
+        "watch_time_hours": null,
+        "impressions": null,
+        "ctr_percent": null,
+        "average_view_duration": null,
+        "average_view_percentage": null,
+        "net_subscribers": null,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null
+      },
+      "shorts": {
+        "views": null,
+        "watch_time_hours": null,
+        "impressions": null,
+        "ctr_percent": null,
+        "average_view_duration": null,
+        "average_view_percentage": null,
+        "net_subscribers": null,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null
+      },
+      "live": {
+        "views": null,
+        "watch_time_hours": null,
+        "impressions": null,
+        "ctr_percent": null,
+        "average_view_duration": null,
+        "average_view_percentage": null,
+        "net_subscribers": null,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null
+      }
+    },
+    "28d": {
+      "videos": {
+        "views": null,
+        "watch_time_hours": null,
+        "impressions": null,
+        "ctr_percent": null,
+        "average_view_duration": null,
+        "average_view_percentage": null,
+        "net_subscribers": null,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null
+      },
+      "shorts": {
+        "views": null,
+        "watch_time_hours": null,
+        "impressions": null,
+        "ctr_percent": null,
+        "average_view_duration": null,
+        "average_view_percentage": null,
+        "net_subscribers": null,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null
+      },
+      "live": {
+        "views": null,
+        "watch_time_hours": null,
+        "impressions": null,
+        "ctr_percent": null,
+        "average_view_duration": null,
+        "average_view_percentage": null,
+        "net_subscribers": null,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null
+      }
+    }
+  },
+  "detailed_traffic_7d": null,
+  "detailed_format_retention": null,
+  "latest_content": null,
+  "raw_sources": [],
+  "comparison_to_previous_record": {
+    "previous_date_jst": "2026-12-13",
+    "comparison_gap_days": 1,
+    "status": "not_possible",
+    "note": "本日の数値が未取得のため比較不能。前日の数値を本日の値として転記しない。"
+  },
+  "facts": [
+    "cua.getStateの接続ブラウザ一覧は空だった。",
+    "Google Chromeのアプリは稼働中と表示されたが、Studioのページ・チャンネル名/ID・集計期間・認証状態は確認できていない。",
+    "チャンネル切替・Studioの動画/設定/公開状態/予約/コメントの変更は行っていない。"
+  ],
+  "hypotheses": [],
+  "recommendations": [],
+  "limitations": [
+    "過去7日・28日の全指標、現在登録者、48時間視聴、流入元、動画別視聴維持、ショートの継続/スワイプ指標は未取得。",
+    "接続不能の原因は未特定。ログインや追加認証が必要かどうかも未確認。"
+  ],
+  "data_quality": {
+    "channel_identity_verified_on_all_sources": false,
+    "core_sources_validated": 0,
+    "additional_detail_sources": 0,
+    "flags": [
+      "欠測はnullで保存。0や推測値、前日値で補わない。"
+    ]
+  },
+  "user_action_required": true,
+  "required_user_action": "Chromeのブラウザ接続を確認し、YouTube Studioを読み取れる状態にする。",
+  "publication_constraints_respected": "Studioの動画・設定・公開状態・予約・コメントは変更なし。",
+  "sharing": {
+    "repository": "yasukawa1980/youtube",
+    "branch": "bgm/production",
+    "shared_scope": "本日の取得不能と検証結果のreport.json。",
+    "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-14"
+  }
+}
