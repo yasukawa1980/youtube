@@ -1,0 +1,28 @@
+# 朗読 / 08 —— 新美南吉 小さな童話集（子どものすきな神さま・赤い蝋燭・飴だま ほか 全11編）
+#
+# ★★音も映像も bgmkit の外で作っている。 bgmkit で使うのはサムネ（thumb）だけ。
+#   実装は bgm/RDG08_新美南吉小さな童話集/作業/（prep_text.py → narrate_satomi.py → render.py）。
+# ★画題は14場面＋サムネ（新版画）。プロンプトの全文は bgm/RDG08_新美南吉小さな童話集/画像プロンプト/ と bgm/RDG08_コピー用プロンプト.md
+
+genre: echoesofoldjapan     # RDG01〜07と同じく EOJ の新版画・題字の型を借りる
+volume: 8
+slug: rdg08
+dir: "/Users/ryo/youtube/bgm/RDG08_新美南吉小さな童話集"
+
+brand: WHISPERS OF JAPAN   # ★EOJ の型を借りるが、この巻はEOJではない
+runtime: "1 HOUR"
+title_lines: [眠る前の朗読, 花のき村と盗人たち]
+thumb_sub: 新美南吉 全11編
+thumb_layout:
+  sub: 680
+  line_gap: auto
+thumb:
+  title_family: jp
+  sub_family: jp
+  sizes: {sub: 64}
+  font_index: {sub: 0}
+  title_fit: 930      # 仔牛の耳（x=1090〜）に題字が触れない幅
+  tracking: {sub: 10, brand: 4, title: 4}
+
+background: "/Users/ryo/youtube/bgm/RDG08_新美南吉小さな童話集/画像/rdg08_15.png"
+thumb_out: "/Users/ryo/youtube/bgm/RDG08_新美南吉小さな童話集/rdg08_サムネ_16x9.png"
