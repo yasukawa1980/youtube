@@ -1,0 +1,54 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-15",
+  "heartbeat_at_utc": "2026-12-15T12:01:43.026Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-15T12:12:58.479700+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-15",
+  "analysis_tab_ids": [
+    "604615616"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "前日Chrome未接続による取得不能から本日回復し、両チャンネルを取得した。",
+    "Whispers形式別画面が空白で主要指標を表示しなかった。分析専用タブを再読み込みし、描画後に長尺7日・28日を取り直した。空白2画面の原文・画像は採用せず、最終保存データは描画後の正しい期間・形式の27原文と16画像。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-13",
+    "gap_days": 2,
+    "intervening_missing_dates": [
+      "2026-12-14"
+    ],
+    "previous_attempt_date_jst": "2026-12-14",
+    "previous_attempt_status": "unavailable",
+    "note": "12/14はChrome未接続で欠測。直近取得済み12/13との2日差で比較する。7日窓から12/6～12/7が外れ12/13～12/14が入り、28日窓から11/15～11/16が外れ12/13～12/14が入る。差を日別実績や施策効果とは扱わない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Chrome接続が回復し両チャンネルの取得を完了。12/14の欠測は補完せず、直近取得済み12/13と比較。",
+    "Whispers7日総時間21.3→26.6、長尺19.6→25.8時間。新美南吉は164→194回・10.0→14.8時間。",
+    "小春日和の以前の突出した検索平均は現在の7日表で未表示。28日には残り、ショート全体の平均低下を通常の維持率悪化と扱わない。",
+    "27原文の取得と開始時Whispersへの復帰を確認。既存2候補は保留、新規候補は追加しない。必要なユーザー操作はない。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
