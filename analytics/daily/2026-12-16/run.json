@@ -1,0 +1,47 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-16",
+  "heartbeat_at_utc": "2026-12-16T12:00:38.185Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-16T12:11:21.362642+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-16",
+  "analysis_tab_ids": [
+    "604615818"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-15",
+    "gap_days": 1,
+    "intervening_missing_dates": [],
+    "note": "12/15の記録と重複する移動窓を比較。7日窓から12/8が外れ12/15が入り、28日窓から11/17が外れ12/15が入る。差を日別実績や施策効果とは扱わない。12/14の欠測は履歴上nullを維持。"
+  },
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": [
+    "両チャンネルの取得と元のWhispersへの復帰を確認。取得失敗や必要なユーザー操作はない。",
+    "登録数はWhispers71・IRO12で同じ。Whispersの7日時間26.6→29.0は既知の朗読伸長の範囲で、新しい施策採否の判断材料は不足。",
+    "IRO48時間97→32回は記録した。7日視聴215→216回・主要ショート4本の回数は同じで、窓の入替と公開後経過を含み追加対応は不要と判断。原因は未確定。",
+    "小春日和は個別7日平均11秒と28日突出値が同じ。保持率表の同名2行は個別ID未確定としてnullで扱い、既存2候補は保留。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
