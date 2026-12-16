@@ -1,0 +1,84 @@
+{
+ "model": "試作16曲＋A-91・E-91（重複送信）は v6.1（画面の既定）。v6.1 は長さの指定を無視して170〜224秒になったため、B-02 以降の本生成35回は v6（240秒・330秒どおり）",
+ "seconds_target": "作業 約4分（スライダー240秒）／休憩 約5分半（330秒）",
+ "lyrics": "",
+ "instrumental": true,
+ "runs_per_kind": {
+  "A-F": 5,
+  "G-H": 3
+ },
+ "songs_per_run": 2,
+ "estimated_credits": 360,
+ "budget": "Suno 360クレジット以内・購入なし（IRO25〜27と同じ上限。残高は着手時に確かめる）",
+ "order": "作業 A→F／休憩 G・H",
+ "trial": "まず各種1回（8回・16曲・80見込み）で声・楽器・尺を確かめてから残り28回（作業24・休憩4）",
+ "naming": "iro28_A-01a / iro28_A-01b（回番号＋a/b）",
+ "adopt": "作業42曲（7曲×6回・7曲目は25:00でフェード）＋休憩6曲（5:00でフェード・−2dB）",
+ "leads": [
+  {
+   "tag": "A",
+   "name": "ローズ（明るい電気ピアノ）",
+   "key": "F major",
+   "bpm": 84,
+   "style": "Bright, clean Rhodes electric piano in the foreground playing a simple, sunny, singing melody with warm bell-like chords, light tremolo, clear and fresh, no heavy distortion, no busy jazz runs. F major, 84 BPM. Instrumental study lo-fi hip hop for a bright, sunny winter-break morning, catching up on studies at a desk by a sunlit window, clear blue sky and crisp cold air outside, warm sunlight pooling on the desk. A relaxed, steady boom-bap groove with a soft kick, a gentle snare and light swung hi-hats, a round warm bass and mellow jazzy chords underneath, gentle tape warmth. Bright, fresh and quietly motivated, light and optimistic, focused, never sleepy, never dramatic. A long, continuous piece that keeps the same easy groove all the way through, with no breakdowns and no dramatic build. It continues in this same way for many minutes. About four minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no wind, no birds, no clock ticking, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "vocals, singing, humming, whistling, chanting, choir, spoken words, rap, vocal chops, rain, wind, birds, crickets, clock ticking, city ambience, field recordings, sleigh bells, jingle bells, church bells, temple bell, christmas, dog sounds, barking, accordion, bandoneon, ukulele, music box, charango, recorder, piano, vibraphone, saxophone, cello, glockenspiel, french horn, marimba, flute, acoustic guitar lead, kalimba, synth lead, violin, harp, celesta, bassoon, mandolin, hammered dulcimer, harmonium, clarinet, trombone, hammond organ, harmonica, viola, pedal steel, trumpet, oboe, harpsichord, steel drums, jazz guitar lead, wurlitzer"
+  },
+  {
+   "tag": "B",
+   "name": "ミュートトランペット（ハーモン・柔らかい旋律）",
+   "key": "B-flat major",
+   "bpm": 80,
+   "style": "Soft muted trumpet with a harmon mute in the foreground playing a gentle, cool, lyrical melody in its middle register, relaxed phrasing with space, intimate and bright, no big-band brass, no fanfare, no fast bebop runs. B-flat major, 80 BPM. Instrumental study lo-fi hip hop for a bright, sunny winter-break morning, catching up on studies at a desk by a sunlit window, clear blue sky and crisp cold air outside, warm sunlight pooling on the desk. A relaxed, steady boom-bap groove with a soft kick, a gentle snare and light swung hi-hats, a round warm bass and mellow jazzy chords underneath, gentle tape warmth. Bright, fresh and quietly motivated, light and optimistic, focused, never sleepy, never dramatic. A long, continuous piece that keeps the same easy groove all the way through, with no breakdowns and no dramatic build. It continues in this same way for many minutes. About four minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no wind, no birds, no clock ticking, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "vocals, singing, humming, whistling, chanting, choir, spoken words, rap, vocal chops, rain, wind, birds, crickets, clock ticking, city ambience, field recordings, sleigh bells, jingle bells, church bells, temple bell, christmas, dog sounds, barking, accordion, bandoneon, ukulele, music box, charango, recorder, piano, vibraphone, saxophone, cello, glockenspiel, french horn, marimba, flute, acoustic guitar lead, kalimba, synth lead, violin, harp, celesta, bassoon, mandolin, hammered dulcimer, harmonium, clarinet, trombone, hammond organ, harmonica, viola, pedal steel, rhodes, electric piano, oboe, harpsichord, steel drums, jazz guitar lead, big band, fanfare"
+  },
+  {
+   "tag": "C",
+   "name": "ジャズギター（クリーンなホロウボディ）",
+   "key": "G major",
+   "bpm": 82,
+   "style": "Clean hollow-body jazz guitar in the foreground playing a simple, warm, lyrical single-note melody with a few soft chord stabs, mellow round tone, bright and relaxed, no distortion, no fast shredding, no country twang. G major, 82 BPM. Instrumental study lo-fi hip hop for a bright, sunny winter-break morning, catching up on studies at a desk by a sunlit window, clear blue sky and crisp cold air outside, warm sunlight pooling on the desk. A relaxed, steady boom-bap groove with a soft kick, a gentle snare and light swung hi-hats, a round warm bass and mellow jazzy chords underneath, gentle tape warmth. Bright, fresh and quietly motivated, light and optimistic, focused, never sleepy, never dramatic. A long, continuous piece that keeps the same easy groove all the way through, with no breakdowns and no dramatic build. It continues in this same way for many minutes. About four minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no wind, no birds, no clock ticking, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "vocals, singing, humming, whistling, chanting, choir, spoken words, rap, vocal chops, rain, wind, birds, crickets, clock ticking, city ambience, field recordings, sleigh bells, jingle bells, church bells, temple bell, christmas, dog sounds, barking, accordion, bandoneon, ukulele, music box, charango, recorder, piano, vibraphone, saxophone, cello, glockenspiel, french horn, marimba, flute, acoustic guitar lead, kalimba, synth lead, violin, harp, celesta, bassoon, mandolin, hammered dulcimer, harmonium, clarinet, trombone, hammond organ, harmonica, viola, pedal steel, rhodes, electric piano, trumpet, oboe, harpsichord, steel drums, distortion"
+  },
+  {
+   "tag": "D",
+   "name": "チェンバロ（明るい撥弦の鍵盤）",
+   "key": "D major",
+   "bpm": 80,
+   "style": "Gentle harpsichord in the foreground playing a simple, light, sparkling melody and soft broken chords over the beat, bright and crisp like winter sunlight, no baroque fugue, no fast ornaments, no dramatic classical feel. D major, 80 BPM. Instrumental study lo-fi hip hop for a bright, sunny winter-break morning, catching up on studies at a desk by a sunlit window, clear blue sky and crisp cold air outside, warm sunlight pooling on the desk. A relaxed, steady boom-bap groove with a soft kick, a gentle snare and light swung hi-hats, a round warm bass and mellow jazzy chords underneath, gentle tape warmth. Bright, fresh and quietly motivated, light and optimistic, focused, never sleepy, never dramatic. A long, continuous piece that keeps the same easy groove all the way through, with no breakdowns and no dramatic build. It continues in this same way for many minutes. About four minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no wind, no birds, no clock ticking, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "vocals, singing, humming, whistling, chanting, choir, spoken words, rap, vocal chops, rain, wind, birds, crickets, clock ticking, city ambience, field recordings, sleigh bells, jingle bells, church bells, temple bell, christmas, dog sounds, barking, accordion, bandoneon, ukulele, music box, charango, recorder, piano, vibraphone, saxophone, cello, glockenspiel, french horn, marimba, flute, acoustic guitar lead, kalimba, synth lead, violin, harp, celesta, bassoon, mandolin, hammered dulcimer, harmonium, clarinet, trombone, hammond organ, harmonica, viola, pedal steel, rhodes, electric piano, trumpet, oboe, steel drums, jazz guitar lead, baroque orchestra"
+  },
+  {
+   "tag": "E",
+   "name": "オーボエ（柔らかい中音域の旋律）",
+   "key": "C major",
+   "bpm": 78,
+   "style": "Warm oboe in the foreground playing a simple, gentle, singing melody in its soft middle register, sweet and clear, relaxed phrasing with space, no orchestral drama, no fast passages. C major, 78 BPM. Instrumental study lo-fi hip hop for a bright, sunny winter-break morning, catching up on studies at a desk by a sunlit window, clear blue sky and crisp cold air outside, warm sunlight pooling on the desk. A relaxed, steady boom-bap groove with a soft kick, a gentle snare and light swung hi-hats, a round warm bass and mellow jazzy chords underneath, gentle tape warmth. Bright, fresh and quietly motivated, light and optimistic, focused, never sleepy, never dramatic. A long, continuous piece that keeps the same easy groove all the way through, with no breakdowns and no dramatic build. It continues in this same way for many minutes. About four minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no wind, no birds, no clock ticking, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "vocals, singing, humming, whistling, chanting, choir, spoken words, rap, vocal chops, rain, wind, birds, crickets, clock ticking, city ambience, field recordings, sleigh bells, jingle bells, church bells, temple bell, christmas, dog sounds, barking, accordion, bandoneon, ukulele, music box, charango, recorder, piano, vibraphone, saxophone, cello, glockenspiel, french horn, marimba, flute, acoustic guitar lead, kalimba, synth lead, violin, harp, celesta, bassoon, mandolin, hammered dulcimer, harmonium, clarinet, trombone, hammond organ, harmonica, viola, pedal steel, rhodes, electric piano, trumpet, harpsichord, steel drums, jazz guitar lead, orchestra"
+  },
+  {
+   "tag": "F",
+   "name": "スティールパン（明るい旋律）",
+   "key": "E-flat major",
+   "bpm": 84,
+   "style": "Soft steelpan (steel drums) in the foreground playing a simple, bright, gentle melody with light rolls, sunny and airy, mellow and not tropical party, no calypso band, no fast runs. E-flat major, 84 BPM. Instrumental study lo-fi hip hop for a bright, sunny winter-break morning, catching up on studies at a desk by a sunlit window, clear blue sky and crisp cold air outside, warm sunlight pooling on the desk. A relaxed, steady boom-bap groove with a soft kick, a gentle snare and light swung hi-hats, a round warm bass and mellow jazzy chords underneath, gentle tape warmth. Bright, fresh and quietly motivated, light and optimistic, focused, never sleepy, never dramatic. A long, continuous piece that keeps the same easy groove all the way through, with no breakdowns and no dramatic build. It continues in this same way for many minutes. About four minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no wind, no birds, no clock ticking, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "vocals, singing, humming, whistling, chanting, choir, spoken words, rap, vocal chops, rain, wind, birds, crickets, clock ticking, city ambience, field recordings, sleigh bells, jingle bells, church bells, temple bell, christmas, dog sounds, barking, accordion, bandoneon, ukulele, music box, charango, recorder, piano, vibraphone, saxophone, cello, glockenspiel, french horn, marimba, flute, acoustic guitar lead, kalimba, synth lead, violin, harp, celesta, bassoon, mandolin, hammered dulcimer, harmonium, clarinet, trombone, hammond organ, harmonica, viola, pedal steel, rhodes, electric piano, trumpet, oboe, harpsichord, jazz guitar lead, calypso band, reggae"
+  },
+  {
+   "tag": "G",
+   "name": "オートハープ（ゆっくりした柔らかい和音・ビートなし）",
+   "key": "G major",
+   "bpm": 60,
+   "style": "Soft autoharp gently strummed and plucked, slow warm open chords that ring and fade, a simple airy melody on top, intimate and sunny. G major, around 60 BPM feel. Beatless ambient interlude for a five-minute break on a sunny winter-break morning, restful and bright, like stretching by a sunny window with a warm drink. No drum kit, no beat, no bass groove. Slow, gentle and spacious. A long, continuous piece in the same calm mood all the way through, no build. It continues in this same way for many minutes. About five and a half minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no birds, no water, no wind, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "drum kit, snare, kick drum, beat, drum machine, hi-hats, bass groove, vocals, singing, humming, whistling, chanting, choir, spoken words, rain, water, wind, birds, field recordings, sleigh bells, jingle bells, church bells, christmas, dog sounds, barking, piano, synth lead, synth pad, string pad, tongue drum, handpan, glass harp, singing bowl, e-bow guitar, glass armonica, brass, clarinet, harp, celesta, kalimba, music box"
+  },
+  {
+   "tag": "H",
+   "name": "ライアー（柔らかい撥弦・ビートなし）",
+   "key": "C major",
+   "bpm": 58,
+   "style": "Gentle lyre (small hand-held harp-like lyre) softly plucked, slow sustained warm notes and simple arpeggios with long resonance, close and comforting, clear and bright. C major, around 58 BPM feel. Beatless ambient interlude for a five-minute break on a sunny winter-break morning, restful and bright, like stretching by a sunny window with a warm drink. No drum kit, no beat, no bass groove. Slow, gentle and spacious. A long, continuous piece in the same calm mood all the way through, no build. It continues in this same way for many minutes. About five and a half minutes, gentle natural ending. No vocals, no humming, no whistling. No rain, no birds, no water, no wind, no bells, no field recordings. No dog sounds, no barking.",
+   "exclude": "drum kit, snare, kick drum, beat, drum machine, hi-hats, bass groove, vocals, singing, humming, whistling, chanting, choir, spoken words, rain, water, wind, birds, field recordings, sleigh bells, jingle bells, church bells, christmas, dog sounds, barking, piano, synth lead, synth pad, string pad, tongue drum, handpan, glass singing bowl, e-bow guitar, glass armonica, brass, clarinet, celesta, kalimba, music box, concert harp"
+  }
+ ],
+ "style_note": "Suno の Style 欄は1000字まで。各 style の末尾の「No rain…No dog sounds」の1文は字数超過のため画面では削った（除外は exclude 欄で効かせた）"
+}
