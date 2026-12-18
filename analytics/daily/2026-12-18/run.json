@@ -1,0 +1,56 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-18",
+  "scheduled_date_jst": "2026-12-18",
+  "collection_date_jst": "2026-12-18",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2026-12-18T12:05:10.082Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-18T12:14:14.031898+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-18",
+  "analysis_tab_ids": [
+    "604616002"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-17",
+    "gap_days": 1,
+    "note": "12/17予定回の記録と重複する移動窓を比較。7日窓から12/10が外れ12/17が入り、28日窓から11/19が外れ12/17が入る。差を日別実績・施策効果とは扱わない。前回は12/18早朝に遅れて取得され、今回は同日21時台の取得。実取得間隔は約17時間で24時間比較ではない。"
+  },
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": [
+    "両チャンネルを取得し、元のWhispersへの復帰を確認。新しい取得失敗・認証操作はない。",
+    "登録現在数はWhispers73・IRO12で同じ。Whispers期間純増の+2進行と時間減は記録したが、移動窓と前回の遅延取得を含み新しい具体策の根拠は不足。",
+    "IROの地域ブロック通知は前回と同文・同一動画で通知済み。新しい制限拡大は確認しておらず、既存の照合依頼を重ねて通知しない。",
+    "既存2候補は同条件比較待ち。新作ショートは8回で少数標本。小春日和の28日外部突出値は継続観測。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "existing_user_follow_up": {
+    "notification_date_jst": "2026-12-17",
+    "channel": "iro-sounds",
+    "video_id": "GNQBu8AptcE",
+    "subject": "地域制限詳細と使用音源許諾の照合",
+    "status": "対応状況は未確認。通知表示は前回と同じ。"
+  },
+  "automation_should_remain_active": true
+}
