@@ -6,11 +6,11 @@ genre: whispers
 volume: 20
 slug: vol20
 dir: /Volumes/ESD-02/BGM/1_Whispers of Japan/Vol20_素材_梅林
-background: /Volumes/ESD-02/BGM/1_Whispers of Japan/Vol20_素材_梅林/画像/vol20_05.png
+background: /Volumes/ESD-02/BGM/1_Whispers of Japan/Vol20_素材_梅林/画像/vol20_thumb.png
 title_lines:
 - 月夜の
 - 梅林
-runtime: 73 MIN
+runtime: 72 MIN
 cta: true
 image_style: 'Photorealistic cinematic still, an old Japanese plum grove on a hillside at night in very
   early spring. The only light source is the moon: cool blue-silver, low key. There are no lamps, lanterns
@@ -127,7 +127,14 @@ kinds:
   v20_笙A-2: ⑦笙
   v20_笙A-3: ⑦笙
   v20_笙A-4: ⑦笙
-exclude: []
+# ASTのHummingが0.06以上（在庫の笙の基準は0.062以下）
+exclude:
+- v20_笙A-1.wav
+- v20_笙A-2.wav
+- v20_笙A-3.wav
+- v20_胡弓B-1.wav
+- v20_胡弓B-2.wav
+- v20_胡弓B-4.wav
 select:
   count: 22
   total_seconds:
@@ -274,35 +281,38 @@ image_prompts:
   of any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no bamboo, no snow, no frost,
   no tall conical mountain. No people, no animals, no birds, no footprints. No modern objects, no fences
   of wire, no power lines, no roads.'
-- 'Close view at night, looking slightly upward, of a crooked plum branch with five or six open white
-  blossoms and many round buds, every petal and stamen sharp, the full moon large and soft beyond it on
-  the left against deep blue sky. The trees are old Japanese ume plum trees, not cherry trees: low, gnarled,
-  wide-spreading trees with rough, almost black, deeply cracked and lichen-covered bark, crooked angular
-  branches and thin straight young shoots. The blossoms are small, with five round petals, and sit directly
-  on the bare twigs without stalks, scattered sparsely along the branches among many round closed buds,
-  so that the dark branches and the sky stay visible between them; never dense clouds of blossom, never
-  hanging clusters, no leaves. Very early spring, the cold clear air of late winter, a few faint stars.
-  The air is completely still and clear, nothing blurred, no petals drifting in the air. The only light
-  is the moon: no lamps, no lanterns, no candles, no fire, no lit windows. No water of any kind — no stream,
-  no river, no pond, no reflections, no wet ground. No mist, no fog, no clouds. No buildings, no temple,
-  no shrine, no torii, no pagodas, no stone lanterns, no tea house, no gate. No signs, no plant labels,
-  no name tags, no ropes, no paper, no lettering of any kind. No cherry blossoms, no pine trees, no maple
-  trees, no ginkgo, no bamboo, no snow, no frost, no tall conical mountain. No people, no animals, no
-  birds, no footprints. No modern objects, no fences of wire, no power lines, no roads.'
-- 'Looking up at night from beneath an old plum tree: a wide net of dark angular branches and thin straight
-  shoots against the deep blue sky, white blossoms scattered through it like stars, the full moon high
-  on the left, seen through the branches. The trunk rises on the right. The trees are old Japanese ume
-  plum trees, not cherry trees: low, gnarled, wide-spreading trees with rough, almost black, deeply cracked
-  and lichen-covered bark, crooked angular branches and thin straight young shoots. The blossoms are small,
-  with five round petals, and sit directly on the bare twigs without stalks, scattered sparsely along
-  the branches among many round closed buds, so that the dark branches and the sky stay visible between
-  them; never dense clouds of blossom, never hanging clusters, no leaves. Very early spring, the cold
-  clear air of late winter, a few faint stars. The air is completely still and clear, nothing blurred,
-  no petals drifting in the air. The only light is the moon: no lamps, no lanterns, no candles, no fire,
-  no lit windows. No water of any kind — no stream, no river, no pond, no reflections, no wet ground.
-  No mist, no fog, no clouds. No buildings, no temple, no shrine, no torii, no pagodas, no stone lanterns,
-  no tea house, no gate. No signs, no plant labels, no name tags, no ropes, no paper, no lettering of
-  any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no bamboo, no snow, no frost,
+- 'Extreme close view at night, looking slightly upward, of one crooked plum twig crossing the frame from
+  the right, with five open white blossoms and many round buds, every petal and stamen sharp. The full
+  moon is a large, softly glowing pale disc just behind the twig on the left, against plain deep blue
+  sky. No trunk, no ground, no hillside in the frame — only the twig, the blossoms, the moon and the sky.
+  The trees are old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading trees with
+  rough, almost black, deeply cracked and lichen-covered bark, crooked angular branches and thin straight
+  young shoots. The blossoms are small, with five round petals, and sit directly on the bare twigs without
+  stalks, scattered sparsely along the branches among many round closed buds, so that the dark branches
+  and the sky stay visible between them; never dense clouds of blossom, never hanging clusters, no leaves.
+  Very early spring, the cold clear air of late winter, a few faint stars. The air is completely still
+  and clear, nothing blurred, no petals drifting in the air. The only light is the moon: no lamps, no
+  lanterns, no candles, no fire, no lit windows. No water of any kind — no stream, no river, no pond,
+  no reflections, no wet ground. No mist, no fog, no clouds. No buildings, no temple, no shrine, no torii,
+  no pagodas, no stone lanterns, no tea house, no gate. No signs, no plant labels, no name tags, no ropes,
+  no paper, no lettering of any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no
+  bamboo, no snow, no frost, no tall conical mountain. No people, no animals, no birds, no footprints.
+  No modern objects, no fences of wire, no power lines, no roads.'
+- 'Standing beneath an old plum tree at night and looking almost straight up: no ground and no horizon
+  in the frame, only the sky. Dark angular branches enter from the right edge and the top and spread across
+  the right two thirds as a wide net, seen from below, with white blossoms scattered through them like
+  stars. The full moon hangs in the open deep blue sky on the left, beside the branch tips. The trees
+  are old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading trees with rough, almost
+  black, deeply cracked and lichen-covered bark, crooked angular branches and thin straight young shoots.
+  The blossoms are small, with five round petals, and sit directly on the bare twigs without stalks, scattered
+  sparsely along the branches among many round closed buds, so that the dark branches and the sky stay
+  visible between them; never dense clouds of blossom, never hanging clusters, no leaves. Very early spring,
+  the cold clear air of late winter, a few faint stars. The air is completely still and clear, nothing
+  blurred, no petals drifting in the air. The only light is the moon: no lamps, no lanterns, no candles,
+  no fire, no lit windows. No water of any kind — no stream, no river, no pond, no reflections, no wet
+  ground. No mist, no fog, no clouds. No buildings, no temple, no shrine, no torii, no pagodas, no stone
+  lanterns, no tea house, no gate. No signs, no plant labels, no name tags, no ropes, no paper, no lettering
+  of any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no bamboo, no snow, no frost,
   no tall conical mountain. No people, no animals, no birds, no footprints. No modern objects, no fences
   of wire, no power lines, no roads.'
 - 'Close view at night of the tip of one thin, straight plum shoot with a row of tight round buds, pale
@@ -336,21 +346,23 @@ image_prompts:
   no paper, no lettering of any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no
   bamboo, no snow, no frost, no tall conical mountain. No people, no animals, no birds, no footprints.
   No modern objects, no fences of wire, no power lines, no roads.'
-- 'Close view at night of the bark of an old plum trunk, rough, dark and deeply furrowed, with pale grey-green
-  lichen and a little moss, and one tiny white blossom growing straight out of the old bark. Moonlight
-  from the left. The trees are old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading
-  trees with rough, almost black, deeply cracked and lichen-covered bark, crooked angular branches and
-  thin straight young shoots. The blossoms are small, with five round petals, and sit directly on the
-  bare twigs without stalks, scattered sparsely along the branches among many round closed buds, so that
-  the dark branches and the sky stay visible between them; never dense clouds of blossom, never hanging
-  clusters, no leaves. Very early spring, the cold clear air of late winter, a few faint stars. The air
-  is completely still and clear, nothing blurred, no petals drifting in the air. The only light is the
-  moon: no lamps, no lanterns, no candles, no fire, no lit windows. No water of any kind — no stream,
-  no river, no pond, no reflections, no wet ground. No mist, no fog, no clouds. No buildings, no temple,
-  no shrine, no torii, no pagodas, no stone lanterns, no tea house, no gate. No signs, no plant labels,
-  no name tags, no ropes, no paper, no lettering of any kind. No cherry blossoms, no pine trees, no maple
-  trees, no ginkgo, no bamboo, no snow, no frost, no tall conical mountain. No people, no animals, no
-  birds, no footprints. No modern objects, no fences of wire, no power lines, no roads.'
+- 'Extreme macro view at night that fills the whole frame with the bark of an old plum trunk, from edge
+  to edge: rough, dark, deeply furrowed plates of bark, pale grey-green lichen, a little moss, and one
+  tiny white blossom with two round buds growing straight out of the bark right of centre. No sky, no
+  moon, no branches, no ground in the frame. Soft moonlight raking from the left. The trees are old Japanese
+  ume plum trees, not cherry trees: low, gnarled, wide-spreading trees with rough, almost black, deeply
+  cracked and lichen-covered bark, crooked angular branches and thin straight young shoots. The blossoms
+  are small, with five round petals, and sit directly on the bare twigs without stalks, scattered sparsely
+  along the branches among many round closed buds, so that the dark branches and the sky stay visible
+  between them; never dense clouds of blossom, never hanging clusters, no leaves. Very early spring, the
+  cold clear air of late winter, a few faint stars. The air is completely still and clear, nothing blurred,
+  no petals drifting in the air. The only light is the moon: no lamps, no lanterns, no candles, no fire,
+  no lit windows. No water of any kind — no stream, no river, no pond, no reflections, no wet ground.
+  No mist, no fog, no clouds. No buildings, no temple, no shrine, no torii, no pagodas, no stone lanterns,
+  no tea house, no gate. No signs, no plant labels, no name tags, no ropes, no paper, no lettering of
+  any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no bamboo, no snow, no frost,
+  no tall conical mountain. No people, no animals, no birds, no footprints. No modern objects, no fences
+  of wire, no power lines, no roads.'
 - 'A plain, low bench of old weathered wooden boards standing empty on the grass beneath a spreading white
   plum tree at night, the shadows of the blossoming branches falling across it. Nothing is on the bench.
   The moon is high on the left. The bench and the tree are in the right two thirds; the left third is
@@ -446,9 +458,11 @@ image_prompts:
   no pine trees, no maple trees, no ginkgo, no bamboo, no snow, no frost, no tall conical mountain. No
   people, no animals, no birds, no footprints. No modern objects, no fences of wire, no power lines, no
   roads.'
-- 'Low terraces of old dry-stone walls at night stepping up the hillside, one plum tree on each level,
-  their crooked branches of white blossom leaning out over the mossy stones. The moon is on the right,
-  out of frame, its light raking across the walls. The terraces are in the right two thirds. The trees
+- 'A frontal view at night, from below, of four long horizontal terraces of old dry-stone walls rising
+  one above another up the hillside like wide steps, filling the lower two thirds of the frame, mossy
+  grey stones in level bands. Small, low plum trees stand spaced apart along each terrace, each one small
+  in the frame, sparsely dotted with white blossom. No single large tree, no path. The moon is on the
+  right, out of frame, its light raking across the walls. A band of open deep blue sky above. The trees
   are old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading trees with rough, almost
   black, deeply cracked and lichen-covered bark, crooked angular branches and thin straight young shoots.
   The blossoms are small, with five round petals, and sit directly on the bare twigs without stalks, scattered
@@ -477,21 +491,23 @@ image_prompts:
   of any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no bamboo, no snow, no frost,
   no tall conical mountain. No people, no animals, no birds, no footprints. No modern objects, no fences
   of wire, no power lines, no roads.'
-- 'The full moon low in the west on the right at night, seen through the spreading dark branches of an
-  old plum tree, white blossoms silver along their edges, the dark grassy slope below. The left third
-  is open deep blue sky. The trees are old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading
-  trees with rough, almost black, deeply cracked and lichen-covered bark, crooked angular branches and
-  thin straight young shoots. The blossoms are small, with five round petals, and sit directly on the
-  bare twigs without stalks, scattered sparsely along the branches among many round closed buds, so that
-  the dark branches and the sky stay visible between them; never dense clouds of blossom, never hanging
-  clusters, no leaves. Very early spring, the cold clear air of late winter, a few faint stars. The air
-  is completely still and clear, nothing blurred, no petals drifting in the air. The only light is the
-  moon: no lamps, no lanterns, no candles, no fire, no lit windows. No water of any kind — no stream,
-  no river, no pond, no reflections, no wet ground. No mist, no fog, no clouds. No buildings, no temple,
-  no shrine, no torii, no pagodas, no stone lanterns, no tea house, no gate. No signs, no plant labels,
-  no name tags, no ropes, no paper, no lettering of any kind. No cherry blossoms, no pine trees, no maple
-  trees, no ginkgo, no bamboo, no snow, no frost, no tall conical mountain. No people, no animals, no
-  birds, no footprints. No modern objects, no fences of wire, no power lines, no roads.'
+- 'The full moon, low in the west, seen large through a screen of thin crossing plum branches at night:
+  the moon is right of centre and several dark twigs with small white blossoms pass directly in front
+  of its bright disc as sharp silhouettes, the petals nearest the moon glowing silver. No trunk and no
+  ground in the frame, only branches, blossoms, moon and deep blue sky. The left third is open sky. The
+  trees are old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading trees with rough,
+  almost black, deeply cracked and lichen-covered bark, crooked angular branches and thin straight young
+  shoots. The blossoms are small, with five round petals, and sit directly on the bare twigs without stalks,
+  scattered sparsely along the branches among many round closed buds, so that the dark branches and the
+  sky stay visible between them; never dense clouds of blossom, never hanging clusters, no leaves. Very
+  early spring, the cold clear air of late winter, a few faint stars. The air is completely still and
+  clear, nothing blurred, no petals drifting in the air. The only light is the moon: no lamps, no lanterns,
+  no candles, no fire, no lit windows. No water of any kind — no stream, no river, no pond, no reflections,
+  no wet ground. No mist, no fog, no clouds. No buildings, no temple, no shrine, no torii, no pagodas,
+  no stone lanterns, no tea house, no gate. No signs, no plant labels, no name tags, no ropes, no paper,
+  no lettering of any kind. No cherry blossoms, no pine trees, no maple trees, no ginkgo, no bamboo, no
+  snow, no frost, no tall conical mountain. No people, no animals, no birds, no footprints. No modern
+  objects, no fences of wire, no power lines, no roads.'
 - 'Close view at night of two white plum blossoms seen from behind and from the side on a dark twig, their
   thin petals lit through by the low moon on the right, the dark red-brown calyx visible. The trees are
   old Japanese ume plum trees, not cherry trees: low, gnarled, wide-spreading trees with rough, almost
@@ -562,3 +578,73 @@ images:
 - vol20_21.png
 - vol20_22.png
 tracks_subdir: /Volumes/ESD-02/BGM/1_Whispers of Japan/Vol20_素材_梅林/楽曲
+
+picked:
+- v16_龍笛B-3.wav
+- v18_箏B-2.wav
+- v20_金属B-2.wav
+- v11_尺八の独奏３.wav
+- v19_ピアノB-1.wav
+- v18_ピアノA-2.wav
+- v19_ピアノB-3.wav
+- v18_金属B-1.wav
+- v18_箏B-1.wav
+- v20_金属B-3.wav
+- v20_胡弓A-3.wav
+- v20_胡弓B-3.wav
+- v20_胡弓A-4.wav
+- v18_箏A-4.wav
+- v20_笙A-4.wav
+- v16_龍笛C-2.wav
+- 琵琶1−３.wav
+- 琵琶1−１.wav
+- 琵琶2−４.wav
+- 琵琶3−７.wav
+- v18_フル編成-1.wav
+- v14_Brand Standard３.wav
+
+order_tracks:
+- v18_フル編成-1.wav
+- 琵琶1−１.wav
+- v20_金属B-3.wav
+- v18_ピアノA-2.wav
+- 琵琶2−４.wav
+- v20_笙A-4.wav
+- v19_ピアノB-1.wav
+- v20_金属B-2.wav
+- v18_箏A-4.wav
+- 琵琶1−３.wav
+- v20_胡弓B-3.wav
+- v16_龍笛C-2.wav
+- v19_ピアノB-3.wav
+- v11_尺八の独奏３.wav
+- v16_龍笛B-3.wav
+- v18_箏B-2.wav
+- v14_Brand Standard３.wav
+- v20_胡弓A-3.wav
+- v18_金属B-1.wav
+- v18_箏B-1.wav
+- 琵琶3−７.wav
+- v20_胡弓A-4.wav
+shorts:
+- tag: A
+  image: 6            # 老梅・寄り。満月と白梅（サムネと同じ絵）
+  anchor: 0.40
+  at: "0:20:40"       # 7曲目 ピアノ（v19_ピアノB-1）の本体
+  title: 月夜の梅林
+  sub: [和風アンビエント, 72分版はチャンネルに]
+  move: in
+- tag: B
+  image: 16           # 薄紅の梅・寄り
+  anchor: 0.53
+  at: "0:50:00"       # 16曲目 箏（v18_箏B-2）の本体
+  title: 月夜の梅林
+  sub: [和風アンビエント, 72分版はチャンネルに]
+  move: out
+- tag: C
+  image: 19           # 枝越しの月・引き
+  anchor: 0.70
+  at: "0:53:40"       # 17曲目 フル編成（v14_Brand Standard３）の本体
+  title: 月夜の梅林
+  sub: [和風アンビエント, 72分版はチャンネルに]
+  move: in

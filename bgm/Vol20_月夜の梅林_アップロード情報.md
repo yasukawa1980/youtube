@@ -1,0 +1,170 @@
+# Whispers of Japan Vol.20 — アップロード情報
+
+本編 ESD-02 `1_Whispers of Japan/Vol20_素材_梅林/投稿用/vol20_完成.mp4`（実測は8節）
+サムネ 同 `投稿用/vol20_サムネ_16x9.jpg`（元画は場面06「一本の老梅・寄り」。題字が満月に重ならないよう絵を右へ寄せて左の夜空を伸ばした。168pxで題字が読めることを確認済み）
+
+> **★純器楽の巻。** 環境音なし。**タイトル・タグに `nature sounds` `rain` `wind` `water` を入れないこと。**
+> **★花は梅（plum / ume）。桜・cherry blossom・sakura と書かないこと。**
+
+## 1. タイトル（英語・元のタイトル・75字）
+
+```
+Moonlit Plum Grove 🌙 Japanese Ambient Music for Relaxation & Focus | 72 Min
+```
+
+## 2. タイトル（日本語ローカライズ）
+
+```
+月夜の梅林 🌙 和風アンビエント｜作業用BGM・読書に｜72分
+```
+
+## 3. 説明文（元・英語）
+
+```
+An old plum grove on a quiet hillside, under the cold, clear full moon of very
+early spring. We step through a gap in a mossy stone wall, follow the path between
+the trees, stop beneath one very old plum, look out over the whole grove from the
+hilltop, and come back to the same tree at first light.
+The blossoms are few, and most of the buds are still closed.
+A night for waiting with them, and letting the day settle.
+
+72 minutes of Japanese ambient music — biwa, koto, felt piano, struck metal,
+kokyu, sho, ryuteki and shakuhachi. Instruments only.
+
+For relaxation, reading, meditation and study.
+
+── Chapters ──
+00:00 The edge of the grove
+03:25 Plum over the stone wall
+07:04 The path between the trees
+10:29 Branch shadows on the path
+13:55 The old plum tree
+16:30 Blossoms and the moon
+19:56 Beneath the branches
+23:21 Buds, not yet open
+26:45 The old trunks
+30:11 A blossom on the bark
+32:55 The bench under the plum
+36:19 Petals on old boards
+39:35 The grove from the hilltop
+43:01 Hills beyond the branch
+46:10 The pale pink plum
+49:15 Pink blossoms, close up
+52:41 The stone terraces
+55:35 Petals on the moss
+59:00 The moon through the branches
+62:26 Moonlit petals
+65:52 First light
+68:47 A bud, opened
+
+── The series ──
+Vol.1  Moonlit Shrine Gate
+Vol.2  Moonlit Bamboo Grove
+Vol.3  Moonlit Shrine in Blossom
+Vol.4  Moonlit Hidden Onsen
+Vol.5  Firefly River
+Vol.6  Moonlit Sea of Clouds
+Vol.7  Moonlit Rice Terraces
+Vol.8  Moonlit Autumn Temple
+Vol.9  Moonlit Snow Village
+Vol.10 Moonlit Tatami Room
+Vol.11 Moonlit Zen Garden
+Vol.12 Moonlit Pagoda
+Vol.13 Moonlit Winter Woods
+Vol.14 Moonlit Pine
+Vol.15 Moonlit Silver Grass
+Vol.16 Moonlit Castle
+Vol.17 Moonlit Great Ginkgo
+Vol.18 Moonlit Tea House
+Vol.19 Moonlit Cliff Temple
+Vol.20 Moonlit Plum Grove  ← this one
+
+Long Nights (60+ min): Moonlit Mountain Path / Moonlit Temple Garden
+
+── About this recording ──
+The music is AI-generated, then chosen and sequenced by hand. For this volume
+106 candidates were measured and 22 were kept — selected by how closely each
+one resembles the others, and ordered so that no two similar textures sit side
+by side. The visuals are 22 AI-generated stills, cut on the boundaries between
+pieces.
+
+If you enjoyed this, a like and a subscribe would mean a lot. 🌙
+
+#JapaneseAmbient #StudyMusic #WhispersOfJapan #MoonlitPlumGrove #PlumBlossom
+#JapaneseGarden #Moonlight #FullMoon #Koto #Biwa
+#Instrumental #AmbientMusic #RelaxingMusic #ReadingMusic #Japan
+```
+
+## 4. 説明文（日本語ローカライズ用）
+
+```
+早春の、冷たく澄んだ満月の夜。静かな丘の斜面にある、古い梅林です。
+苔むした石垣の切れ目から入り、梅の小道を登り、一本の老梅の下で足を止めます。
+丘の上から梅林を見渡して、明け方にもう一度、同じ老梅のところへ戻ります。
+花はまだまばらで、つぼみの多くは閉じたまま。
+ほころぶのを待ちながら、一日を静かに置いていくための夜です。
+
+72分の和風アンビエント。琵琶・箏・フェルトピアノ・金属を叩いた音・
+胡弓・笙・龍笛・尺八。楽器の音だけです。
+
+作業・読書・瞑想・勉強のお供に。
+
+── チャプター ──
+00:00 梅林の入口
+03:25 石垣にかかる梅
+07:04 梅の小道
+10:29 道に落ちる枝の影
+13:55 一本の老梅
+16:30 梅と満月
+19:56 枝の天井
+23:21 まだ固いつぼみ
+26:45 老木の幹
+30:11 樹皮に咲く一輪
+32:55 梅の下の縁台
+36:19 縁台の花びら
+39:35 丘からの眺め
+43:01 枝の向こうの山
+46:10 薄紅の梅
+49:15 薄紅の花
+52:41 石垣の段
+55:35 苔の上の花びら
+59:00 枝越しの月
+62:26 月に透ける花びら
+65:52 薄明
+68:47 ほころんだつぼみ
+
+── 制作について ──
+楽曲はAIで生成したものを、こちらで選んで並べています。
+この巻は106曲の候補を測って、そのうち22曲を採用しました。
+似た響きが続かないよう、曲どうしの似かたを1曲ずつ測ってから選び、順番を決めています。
+映像もAIで生成した静止画22枚を、曲の切り替わりに合わせて繋いだものです。
+
+気に入っていただけたら、高評価とチャンネル登録をお願いします。次の巻も静かにお届けします🌙
+
+#和風BGM #作業用BGM #WhispersOfJapan #梅 #アンビエント
+#癒しの音楽 #早春 #和楽器 #読書のお供 #インストゥルメンタル
+```
+
+## 5. タグ欄
+
+```
+japanese ambient music, japanese instrumental, ambient music, relaxing japanese music, study music, reading music, focus music, meditation music, zen music, koto music, biwa, kokyu, shakuhachi, japan, moonlight, calm music, whispers of japan, moonlit plum grove, plum blossom, ume blossom, japanese plum, spring in japan, early spring, japanese garden
+```
+
+## 6. 固定コメント（本人が貼る）
+
+```
+早春の満月の夜、梅林の入口から丘の上まで歩いて、明け方に同じ老梅へ戻ります。
+13分ごろに老梅、39分ごろに丘からの眺め、46分ごろに一本だけ薄紅の梅が出てきます。
+お気に入りの場面があれば、コメントで教えてください。
+高評価とチャンネル登録が、次の巻を作るいちばんの励みになります。🌙
+```
+
+## 7. 忘れやすい設定
+
+- **公開案：2027/1/2（土）か 1/3（日）10:00**（未承認）。朗読ショートが 1/1〜1/9 の各18時に入っているので、ショート3本の日は1日3本・ショート2本までを予約時に照合する
+- **再生リスト**：`Whispers of Japan — The Complete Series`（PLbpk_w7CanKc）。自動では入らない
+- **終了画面**：最新の動画から取り込み（表示開始は尺 − 13秒＝1:12:02）
+- 子ども向け＝いいえ／「変更または合成されたコンテンツ」＝いいえ（写実の人物・顔なし）
+- 動画の言語 `English`、日本語のタイトル・説明をローカライズで追加
+- 字幕の「◯◯語（自動字幕起こし）」の行を削除（器楽なので誤判定される）
