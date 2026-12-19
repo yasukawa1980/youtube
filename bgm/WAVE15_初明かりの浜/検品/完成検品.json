@@ -1,0 +1,138 @@
+{
+ "file": "/Users/ryo/youtube/bgm/WAVE15_初明かりの浜/本編映像/wave15_初明かりの浜_3時間.mp4",
+ "bytes": 990980574,
+ "sha256": "ed381a1929f2d29a8cd56d1b9d09bfcdbc5d9cb5e2a2341e26175c93a16658de",
+ "probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "324000"
+   },
+   {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "nb_frames": "506251"
+   }
+  ],
+  "format": {
+   "duration": "10800.000000",
+   "size": "990980574"
+  }
+ },
+ "audio": {
+  "integrated_lufs": -16.46,
+  "true_peak_dbtp": -2.99,
+  "lra_lu": 5.6,
+  "silence_events": 0
+ },
+ "monotony": {
+  "envelope_std_db": 2.23,
+  "autocorrelation": {
+   "15s": 0.601,
+   "30s": 0.618,
+   "60s": 0.599,
+   "180s": 0.552,
+   "300s": 0.483
+  },
+  "search_limit_seconds": 600.0,
+  "strongest_period_seconds": 239.2,
+  "strongest_period_height": 0.015,
+  "ten_minute_block_spread_db": 6.66,
+  "ten_minute_blocks": 18
+ },
+ "chunk_seams": {
+  "chunk_seconds": 300.0,
+  "seams": 34,
+  "worst_drop_db": 2.41,
+  "median_drop_db": 0.58,
+  "verdict": "欠落なし"
+ },
+ "beat_after_aac": [
+  {
+   "position_seconds": 300.0,
+   "left_design_hz": 216.9426,
+   "left_measured_hz": 216.9426,
+   "left_error_hz": -0.0,
+   "left_dbfs": -28.7,
+   "left_separation_db": 53.1,
+   "right_design_hz": 223.0574,
+   "right_measured_hz": 223.0574,
+   "right_error_hz": -0.0,
+   "right_dbfs": -28.7,
+   "right_separation_db": 51.4,
+   "measured_difference_hz": 6.1148
+  },
+  {
+   "position_seconds": 2700.0,
+   "left_design_hz": 216.4981,
+   "left_measured_hz": 216.4981,
+   "left_error_hz": -0.0,
+   "left_dbfs": -28.8,
+   "left_separation_db": 62.5,
+   "right_design_hz": 223.5019,
+   "right_measured_hz": 223.5019,
+   "right_error_hz": -0.0,
+   "right_dbfs": -28.7,
+   "right_separation_db": 53.2,
+   "measured_difference_hz": 7.0037
+  },
+  {
+   "position_seconds": 5400.0,
+   "left_design_hz": 215.9981,
+   "left_measured_hz": 215.9981,
+   "left_error_hz": -0.0,
+   "left_dbfs": -28.7,
+   "left_separation_db": 47.8,
+   "right_design_hz": 224.0019,
+   "right_measured_hz": 224.0019,
+   "right_error_hz": -0.0,
+   "right_dbfs": -28.8,
+   "right_separation_db": 48.9,
+   "measured_difference_hz": 8.0037
+  },
+  {
+   "position_seconds": 8100.0,
+   "left_design_hz": 215.4981,
+   "left_measured_hz": 215.4981,
+   "left_error_hz": -0.0,
+   "left_dbfs": -28.8,
+   "left_separation_db": 58.3,
+   "right_design_hz": 224.5019,
+   "right_measured_hz": 224.5019,
+   "right_error_hz": -0.0,
+   "right_dbfs": -28.8,
+   "right_separation_db": 58.9,
+   "measured_difference_hz": 9.0037
+  },
+  {
+   "position_seconds": 10500.0,
+   "left_design_hz": 215.0537,
+   "left_measured_hz": 215.0537,
+   "left_error_hz": -0.0,
+   "left_dbfs": -28.7,
+   "left_separation_db": 70.5,
+   "right_design_hz": 224.9463,
+   "right_measured_hz": 224.9463,
+   "right_error_hz": -0.0,
+   "right_dbfs": -28.7,
+   "right_separation_db": 57.0,
+   "measured_difference_hz": 9.8926
+  }
+ ],
+ "scene_luminance": [
+  28.7,
+  38.7,
+  50.7,
+  65.6,
+  75.6
+ ]
+}
