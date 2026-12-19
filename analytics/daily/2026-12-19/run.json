@@ -1,0 +1,57 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-19",
+  "scheduled_date_jst": "2026-12-19",
+  "collection_date_jst": "2026-12-19",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2026-12-19T12:01:16.978Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-19T12:10:25.108174+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-19",
+  "analysis_tab_ids": [
+    "604616037"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "unresolved_failures": [],
+  "recovered_issues": [
+    "Whispersの長尺28日への切替直後は描画待ちとして採用せず、描画後の名前・形式・期間を確認して取得。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-18",
+    "gap_days": 1,
+    "note": "12/18の記録と重複する移動窓を比較。7日窓から12/11が外れ12/18が入り、28日窓から11/20が外れ12/18が入る。差を当日実績や施策効果とは扱わない。前回と今回の取得はともに21時台だが、リアルタイムと公開後カードは各取得時点の表示。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Whispersの7日総時間25.2→19.9時間、28日106.2→80.0時間と減少。7日長尺の内訳ではブラウジング8.2→3.9時間、関連14.9→14.7時間。移動窓の入替を明示して重要な変化を報告する。",
+    "登録現在数はWhispers73・IRO12で同じ。新作はいずれも0回で評価保留。変更提案の追加はしない。",
+    "IRO地域制限通知は既報と同一。取得と元のWhispers復帰を確認し、追加のユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "user_action_required": false,
+  "existing_user_follow_up": {
+    "notification_date_jst": "2026-12-17",
+    "channel": "iro-sounds",
+    "video_id": "GNQBu8AptcE",
+    "subject": "地域制限詳細と使用音源許諾の照合",
+    "status": "対応状況は未確認。通知表示は前回と同じ。"
+  },
+  "automation_should_remain_active": true
+}
