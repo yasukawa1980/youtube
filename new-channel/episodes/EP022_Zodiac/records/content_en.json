@@ -1,0 +1,250 @@
+{
+  "episode_id": "EP022",
+  "series": "Quiet Origins",
+  "language": "en",
+  "title": "Why Is There No Cat in the Chinese Zodiac?",
+  "subtitle": "A famous race, the face of a thief, and the bones of ancient cats",
+  "script_version": "v02 (2026-12-19, approved by the owner 2026-12-19)",
+  "opening_after": "P02",
+  "format": "evolution (変遷型: folktale → bamboo almanacs → Wang Chong → cat bones)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "The Missing Cat"
+    },
+    {
+      "id": "C02",
+      "title": "The Great Race"
+    },
+    {
+      "id": "C03",
+      "title": "The Face of a Thief"
+    },
+    {
+      "id": "C04",
+      "title": "Twelve Animals, One Life"
+    },
+    {
+      "id": "C05",
+      "title": "So, Where Was the Cat?"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-Z01",
+      "title": "Race folktale: W. Eberhard (ed.), Folktales of China (1965), no.74; Ting Nai-tung, A Type Index of Chinese Folktales (1978)",
+      "kind": "folktale_index",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 1: first recording of the Jade Emperor / cat / river version not confirmed; claim limited to the texts examined)"
+    },
+    {
+      "id": "X-Z02",
+      "title": "Sexagenary signs on oracle bones: Heji 37986, 37838 (late Shang)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 2: stems and branches used to count days)"
+    },
+    {
+      "id": "X-Z03",
+      "title": "Shuihudi tomb 11, Daybook A, \"Dao zhe\", slips 69 verso-80 verso (burial c. 217 BC)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 3: rat 兌口希須善弄手黑色; ox 大鼻長頸; 午=deer, 未=horse)"
+    },
+    {
+      "id": "X-Z04",
+      "title": "Fangmatan tomb 1, Daybook A, slips 30-41",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 4: 午=horse, 未=sheep; date of the tomb debated, not stated in the script)"
+    },
+    {
+      "id": "X-Z05",
+      "title": "Wang Chong, Lunheng, juan 3 \"Wushi\" and juan 23 \"Yandu\" (edition with preface dated 1748, National Diet Library, Japan)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 5: eleven animals in Wushi plus 辰為龍 in Yandu; 水勝火，鼠何不逐馬)"
+    },
+    {
+      "id": "X-Z06",
+      "title": "Zhou shu, juan 11, biography of Yuwen Hu (564)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 6: letter written by order of the Northern Qi ruler in the name of his mother; 大者屬鼠，次者屬兔，汝身屬蛇)"
+    },
+    {
+      "id": "X-Z07",
+      "title": "Han et al., Cell Genomics 6, 101099 (2026; online 27 Nov 2025), doi:10.1016/j.xgen.2025.101099",
+      "kind": "modern_study",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 7: FS12 Tongwan City, AD 706-883; six of seven earlier samples are leopard cats; the Han-era bone FS24 is a leopard cat)"
+    },
+    {
+      "id": "X-Z08",
+      "title": "Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (Rome, 1651), cols 287-288; L. C. Thompson, A Vietnamese Grammar (1965), p.320",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 8: hora do gato; sound theory is one hypothesis)"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "Z01-A"
+      ],
+      "text": "Why is there no cat in the Chinese zodiac? There is a rat, a rabbit, even a dragon. But the cat, one of the best-loved animals in the world, was left out. A famous story blames the rat. The oldest records tell something stranger. They begin with stolen goods, and the face of a thief."
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "Z03-A"
+      ],
+      "text": "Let's follow the twelve animals back, from a bedtime story to strips of bamboo buried more than two thousand years ago."
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-Z01",
+        "X-Z03",
+        "X-Z05"
+      ],
+      "classification": "folktale",
+      "visuals": [
+        "Z02-A",
+        "Z02-C",
+        "Z01-C"
+      ],
+      "text": "The story goes like this. The Jade Emperor called the animals to a race across a river. The cat asked the rat to wake it in time. The rat forgot, or chose to forget. It rode across on the back of the ox, jumped off at the end, and came first. The cat arrived too late, and has chased the rat ever since. It is a wonderful tale, told in many versions. But in the early texts we looked at for this video, there is no race at all."
+    },
+    {
+      "id": "P04",
+      "chapter": "C03",
+      "sources": [
+        "X-Z02"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z04-B",
+        "D_card_signs"
+      ],
+      "text": "Long before the animals appear in surviving records, there were twelve signs, now called the earthly branches. People in ancient China combined them with ten other signs to count the days. They are already there on oracle bones, more than three thousand years old."
+    },
+    {
+      "id": "P05",
+      "chapter": "C03",
+      "sources": [
+        "X-Z03"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_tomb",
+        "D_card_rat",
+        "D_card_ox"
+      ],
+      "text": "Then, in 1975, archaeologists opened a tomb at Shuihudi, in central China. It belonged to an official buried around 217 BC. Among his bamboo strips was an almanac, and in it, a guide to thieves. Each day had its sign, and each sign its animal. From the day of the theft, you could divine what the thief looked like. The day of the rat: a pointed mouth, thin whiskers, and black hands. The day of the ox: a large nose and a long neck."
+    },
+    {
+      "id": "P06",
+      "chapter": "C03",
+      "sources": [
+        "X-Z03",
+        "X-Z04"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z06-A",
+        "Z06-D",
+        "Z06-C",
+        "D_table"
+      ],
+      "text": "But look closely at the list. Where we expect the horse, there is a deer. Where we expect the sheep, there is a horse. Another almanac, found at Fangmatan in the northwest, has the horse and the sheep where we know them today. The two lists do not agree. And among the animals we can identify, neither one has a cat."
+    },
+    {
+      "id": "P07",
+      "chapter": "C04",
+      "sources": [
+        "X-Z05"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z07-C",
+        "Z07-B"
+      ],
+      "text": "In the first century, the twelve animals we know can be found in the writings of a philosopher named Wang Chong. He was not telling fortunes. He was arguing. Some said that animals overpower one another by the laws of the five elements. The rat belongs to water, and the horse to fire. If water overcomes fire, he asked, why doesn't the rat chase the horse?"
+    },
+    {
+      "id": "P08",
+      "chapter": "C04",
+      "sources": [
+        "X-Z06"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z08-A",
+        "Z09-A"
+      ],
+      "text": "In time, the animals came to mark the years of people's lives. In 564, a letter reached a powerful general, Yuwen Hu. It was written in the name of his mother. They had been parted when he was young, and she was being held by a rival state, Northern Qi. Its ruler had ordered the letter written. Your eldest brother was born under the rat, it said. The next, under the rabbit. And you, under the snake."
+    },
+    {
+      "id": "P09",
+      "chapter": "C05",
+      "sources": [
+        "X-Z05",
+        "X-Z07"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z10-A",
+        "Z01-B"
+      ],
+      "text": "So where was the cat? In 2025, scientists published a study of ancient cat bones from China. Most of the small cats living near people in earlier times were not house cats. They were wild leopard cats. Even a bone once thought to be a house cat of the Han dynasty turned out to be a leopard cat. The earliest house cat the study could confirm lived in the Tang dynasty, around the eighth century. Wang Chong had written about the twelve animals hundreds of years before. That does not prove why the cat is missing. We found no early text that explains it."
+    },
+    {
+      "id": "P10",
+      "chapter": "C05",
+      "sources": [
+        "X-Z08"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_vietnam"
+      ],
+      "text": "And in one country, the cat did find a place. In Vietnam today, the fourth animal is usually not the rabbit, but the cat. A dictionary printed in 1651 already gives an hour of the cat. One theory points to sound. The name of the sign, mão, is close to mèo, the word for cat. Nobody knows for certain."
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [
+        "X-Z03",
+        "X-Z04",
+        "X-Z05",
+        "X-Z07"
+      ],
+      "classification": "summary",
+      "visuals": [
+        "Z03-C"
+      ],
+      "text": "So, why is there no cat in the Chinese zodiac? The old records never say. They show animals tied to the counting of days, a list that changed from place to place, and a familiar twelve, written down centuries before the earliest house cat that study could confirm."
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "Z12-C"
+      ],
+      "text": "Every story has an origin. And sometimes, an empty place that no one thought to explain."
+    },
+    {
+      "id": "P13",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching."
+    }
+  ]
+}

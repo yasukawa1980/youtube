@@ -1,0 +1,250 @@
+{
+  "episode_id": "EP022",
+  "series": "Quiet Origins",
+  "language": "ja",
+  "title": "十二支に、なぜ猫がいないのか",
+  "subtitle": "有名な競走の話、泥棒の人相、そして古い猫の骨",
+  "script_version": "v02 (2026-12-19, approved by the owner 2026-12-19)",
+  "opening_after": "P02",
+  "format": "evolution (変遷型: folktale → bamboo almanacs → Wang Chong → cat bones)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "いない猫"
+    },
+    {
+      "id": "C02",
+      "title": "動物たちの競走"
+    },
+    {
+      "id": "C03",
+      "title": "泥棒の顔"
+    },
+    {
+      "id": "C04",
+      "title": "十二の動物と人の一生"
+    },
+    {
+      "id": "C05",
+      "title": "猫はどこにいたのか"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-Z01",
+      "title": "Race folktale: W. Eberhard (ed.), Folktales of China (1965), no.74; Ting Nai-tung, A Type Index of Chinese Folktales (1978)",
+      "kind": "folktale_index",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 1: first recording of the Jade Emperor / cat / river version not confirmed; claim limited to the texts examined)"
+    },
+    {
+      "id": "X-Z02",
+      "title": "Sexagenary signs on oracle bones: Heji 37986, 37838 (late Shang)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 2: stems and branches used to count days)"
+    },
+    {
+      "id": "X-Z03",
+      "title": "Shuihudi tomb 11, Daybook A, \"Dao zhe\", slips 69 verso-80 verso (burial c. 217 BC)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 3: rat 兌口希須善弄手黑色; ox 大鼻長頸; 午=deer, 未=horse)"
+    },
+    {
+      "id": "X-Z04",
+      "title": "Fangmatan tomb 1, Daybook A, slips 30-41",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 4: 午=horse, 未=sheep; date of the tomb debated, not stated in the script)"
+    },
+    {
+      "id": "X-Z05",
+      "title": "Wang Chong, Lunheng, juan 3 \"Wushi\" and juan 23 \"Yandu\" (edition with preface dated 1748, National Diet Library, Japan)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 5: eleven animals in Wushi plus 辰為龍 in Yandu; 水勝火，鼠何不逐馬)"
+    },
+    {
+      "id": "X-Z06",
+      "title": "Zhou shu, juan 11, biography of Yuwen Hu (564)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 6: letter written by order of the Northern Qi ruler in the name of his mother; 大者屬鼠，次者屬兔，汝身屬蛇)"
+    },
+    {
+      "id": "X-Z07",
+      "title": "Han et al., Cell Genomics 6, 101099 (2026; online 27 Nov 2025), doi:10.1016/j.xgen.2025.101099",
+      "kind": "modern_study",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 7: FS12 Tongwan City, AD 706-883; six of seven earlier samples are leopard cats; the Han-era bone FS24 is a leopard cat)"
+    },
+    {
+      "id": "X-Z08",
+      "title": "Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (Rome, 1651), cols 287-288; L. C. Thompson, A Vietnamese Grammar (1965), p.320",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-19 (research/wom22_原典訳文_20261219.md, check 8: hora do gato; sound theory is one hypothesis)"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "Z01-A"
+      ],
+      "text": "十二支に、なぜ猫がいないのでしょうか。鼠がいて、兎がいて、竜までいます。それなのに、世界でとりわけ愛されている動物の一つ、猫は入っていません。有名な昔話は、鼠のせいだと語ります。けれど、古い記録が語るのは、もっと不思議な話です。それは、盗まれた品物と、泥棒の顔から始まります。"
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "Z03-A"
+      ],
+      "text": "十二の動物を、さかのぼってみましょう。寝る前に聞く昔話から、二千年以上前に埋められた竹の札まで。"
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-Z01",
+        "X-Z03",
+        "X-Z05"
+      ],
+      "classification": "folktale",
+      "visuals": [
+        "Z02-A",
+        "Z02-C",
+        "Z01-C"
+      ],
+      "text": "昔話は、こう語ります。玉皇大帝が動物たちを集め、川を渡る競走をさせました。猫は鼠に、時間になったら起こしてほしいと頼みます。鼠は忘れたのか、忘れたふりをしたのか。牛の背に乗って川を渡り、最後に飛び降りて、一番になりました。猫は間に合わず、それからずっと鼠を追いかけている。いくつもの形で語られてきた、楽しい話です。けれど、この動画のために調べた古い書物には、競走の話は出てきません。"
+    },
+    {
+      "id": "P04",
+      "chapter": "C03",
+      "sources": [
+        "X-Z02"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z04-B",
+        "D_card_signs"
+      ],
+      "text": "動物が記録に現れるよりずっと前に、十二のしるしがありました。いま十二支と呼ばれる、子、丑、寅、卯と続く文字です。古代の中国の人々は、これを別の十のしるしと組み合わせて、日を数えました。三千年以上前の甲骨にも、すでに刻まれています。"
+    },
+    {
+      "id": "P05",
+      "chapter": "C03",
+      "sources": [
+        "X-Z03"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_tomb",
+        "D_card_rat",
+        "D_card_ox"
+      ],
+      "text": "そして1975年、中国中部の睡虎地で、ある役人の墓が見つかります。葬られたのは、紀元前217年ごろ。竹の札の中に、日の吉凶を記した書物があり、そこに泥棒の占い方が書かれていました。日にはしるしがあり、しるしには動物がいます。盗まれた日から、泥棒の人相を占ったのです。鼠の日なら、口がとがり、ひげが薄く、手が黒い。牛の日なら、鼻が大きく、首が長い。"
+    },
+    {
+      "id": "P06",
+      "chapter": "C03",
+      "sources": [
+        "X-Z03",
+        "X-Z04"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z06-A",
+        "Z06-D",
+        "Z06-C",
+        "D_table"
+      ],
+      "text": "けれど、並びをよく見てください。馬がいるはずの午の日に、鹿がいます。羊がいるはずの未の日に、馬がいます。北西の放馬灘で見つかった別の書物では、馬も羊も、いまと同じ場所にいます。二つの書物で、顔ぶれが違うのです。そして、読み取れる動物の中に、猫はどちらにもいません。"
+    },
+    {
+      "id": "P07",
+      "chapter": "C04",
+      "sources": [
+        "X-Z05"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z07-C",
+        "Z07-B"
+      ],
+      "text": "一世紀になると、いまと同じ十二の動物が、王充という思想家の書物の中にそろいます。王充は、占いをしていたのではありません。反論していたのです。動物の強い弱いは五行の法則で決まる、と言う人々がいました。鼠は水、馬は火。水が火に勝つのなら、なぜ鼠は馬を追わないのか。王充は、そう問いかけました。"
+    },
+    {
+      "id": "P08",
+      "chapter": "C04",
+      "sources": [
+        "X-Z06"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z08-A",
+        "Z09-A"
+      ],
+      "text": "やがて動物は、人の生まれ年も表すようになります。564年、宇文護という有力な将軍のもとに、手紙が届きました。母の名で書かれた手紙です。幼いころに離ればなれになり、母は対立する国、北斉に留め置かれていました。北斉の君主が、人に命じて書かせたのです。いちばん上の兄は鼠、次の兄は兎。そしてあなたは、蛇の年の生まれです、と。"
+    },
+    {
+      "id": "P09",
+      "chapter": "C05",
+      "sources": [
+        "X-Z05",
+        "X-Z07"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "Z10-A",
+        "Z01-B"
+      ],
+      "text": "では、猫はどこにいたのでしょうか。2025年、中国の古い猫の骨を調べた研究が発表されました。早い時代に人の近くにいた小さな猫の多くは、家猫ではなく、野生のベンガルヤマネコでした。漢の時代の家猫と考えられていた骨も、調べてみるとヤマネコだったのです。この研究で確かめられた最も古い家猫は、八世紀ごろ、唐の時代のものです。王充が十二の動物を書いてから、何百年もあとのことでした。これで、猫のいない理由が証明されたわけではありません。理由を説明する古い文献は、見つけられませんでした。"
+    },
+    {
+      "id": "P10",
+      "chapter": "C05",
+      "sources": [
+        "X-Z08"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_vietnam"
+      ],
+      "text": "そして、猫が居場所を見つけた国もあります。いまのベトナムでは、四番目の動物はふつう、兎ではなく猫です。1651年に刊行された辞書にも、すでに「猫の時刻」という言葉があります。卯を表す「マオ」という音が、猫を表す「メオ」に似ているから、という説があります。けれど、確かなことは分かっていません。"
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [
+        "X-Z03",
+        "X-Z04",
+        "X-Z05",
+        "X-Z07"
+      ],
+      "classification": "summary",
+      "visuals": [
+        "Z03-C"
+      ],
+      "text": "では、十二支に、なぜ猫がいないのでしょうか。古い記録は、その理由を語りません。見えてくるのは、日を数えるしるしと結びついた動物たちと、土地によって違った顔ぶれ。そして、おなじみの十二の動物は、研究で確かめられた最も古い家猫より、何百年も前に書きとめられていました。"
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "Z12-C"
+      ],
+      "text": "すべての物語には、はじまりがあります。そしてときには、誰も理由を書き残さなかった、空いたままの席があるのです。"
+    },
+    {
+      "id": "P13",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。"
+    }
+  ]
+}
