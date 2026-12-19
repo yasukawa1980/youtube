@@ -28,6 +28,7 @@ HERE = Path(__file__).resolve().parent
 SSD = Path("/Volumes/ESD-EPB/BGM/4_Waves of Japan")
 TARGETS = {
     # ★ESD-EPBが外れているときは、内蔵の作業フォルダを見る（先に見つかったほうを使う）
+    "wave15": HERE.parent / "WAVE15_初明かりの浜" / "本編映像" / "wave15_初明かりの浜_3時間.mp4",
     "wave14": HERE.parent / "WAVE14_湯けむりの山里" / "本編映像" / "wave14_湯けむりの山里_3時間.mp4",
     "wave13": HERE.parent / "WAVE13_冬星の峠" / "本編映像" / "wave13_冬星の峠_3時間.mp4",
     "wave12": HERE.parent / "WAVE12_川霧の渡し場" / "本編映像" / "wave12_川霧の渡し場_3時間.mp4",

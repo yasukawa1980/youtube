@@ -1,0 +1,45 @@
+genre: waves
+volume: 15
+slug: wave15
+dir: /Users/ryo/youtube/bgm/WAVE15_初明かりの浜
+# ★2026/10/8〜の標準：題字は [用途, 名前]。
+title_lines:
+- 静かに目覚める
+- 初明かりの浜
+thumb_sub: 6→10Hz バイノーラルビート
+thumb:
+  sub_family: jp
+runtime: 3 HOURS
+# ★画題は「夜明け前から朝への静かな浜。木の小舟・松・灯籠1つ」。月・太陽・正月飾り・鳥居・富士を出さない巻。
+# ★サムネの地は本編と別に起こした専用画（Codexの生成後に置く）。
+background: /Users/ryo/youtube/bgm/WAVE15_初明かりの浜/画像/wave15_サムネ_v1.png
+cta: true
+thumb_layout:
+  brand: 260
+  t1: 370
+  sub: 840
+images:
+- wave15_01_未明の浜.png
+- wave15_02_東雲の浜.png
+- wave15_03_暁の浜.png
+- wave15_04_初明かり.png
+- wave15_05_朝の浜.png
+scenes:
+- 未明の浜
+- 東雲の浜
+- 暁の浜
+- 初明かり
+- 朝の浜
+
+video:
+  still: true
+  card: /Users/ryo/youtube/bgm/WAVE05_雪明かりの書院/画像/エンドカード_waves.png
+  xfade: 10
+  supersample: [1920, 1080]
+  zoom_max: 1.0
+  encode: {vcodec: libx264, preset: fast, crf: 18}
+  card_len: 15
+  card_xfade: 2
+
+# ★実際の本編は bgmkit ではなく wavekit/連続合成.py（音）と wavekit/静止本編.py（映像）で作る。
+#   この yaml はサムネ生成と設定の記録のためだけに置いている。
