@@ -57,7 +57,7 @@ desc_en = ('Six rounds of 25 minutes of focus and 5 minutes of rest — a three-
 
 S = {'A': ('新しいノートの、1ページ目。', '朝8時。まだ何も書いていない見開きに、最初の1行。', 'The first page of a new notebook.'),
      'B': ('つぎの1冊ぶん、空けてある。', '使い終えたノートの横に、ちょうど1冊ぶんのすき間。', 'Room on the shelf for one more notebook.'),
-     'C': ('1ページ書いたら、ひと息。', '休憩の5分。マグを両手に、窓の外の朝をながめる。', 'One page down. Time for a breather.'),
+     'C': ('1ページ書いたら、ひと息。', '休憩の5分。席を立ったすきに、相棒は日だまりで夢の中。', 'One page down. Time for a breather.'),
      'D': ('見開き、埋まった。', '最後の行まで書いて、鉛筆を置く。相棒もちょうど目を覚ましたところ。', 'Two pages, all filled in.')}
 short = {t: f'【タイトル】\n{a}📓 ポモドーロ #shorts\n\n【説明】\n{b}\n{c}\n\n朝の勉強・作業用BGM（ポモドーロ 25分×6・3時間）の本編は、関連動画からどうぞ。\n\n#勉強用BGM #ポモドーロ #shorts\n\n【関連動画】本編 IRO29 を公開後に設定'
          for t, (a, b, c) in S.items()}

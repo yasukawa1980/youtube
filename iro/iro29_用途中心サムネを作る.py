@@ -63,12 +63,12 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     src = Image.open(SRC).convert('RGB')
     # 本編 1280×720：字は左上の無地の壁。窓（x≥465）・本棚（y≥328）にかけない
-    main_img = compose(src.resize((1280, 720), Image.LANCZOS), LINES, 28, 30, 0.8, strength=120)
+    main_img = compose(src.resize((1280, 720), Image.LANCZOS), LINES, 28, 30, 0.8, strength=160)
     main_img.save(OUT / 'iro29_サムネ.png')
     main_img.save(OUT / 'iro29_サムネ.jpg', quality=92)
     main_img.resize((168, 95), Image.LANCZOS).resize((336, 190), Image.NEAREST).save(OUT / 'iro29_サムネ_168px.png')
     # ショート 720×1280：窓の青空と書き始める女性が入る縦の切り抜き
-    crop = src.crop((1120, 0, 1728, 1080)).resize((720, 1280), Image.LANCZOS)
+    crop = src.crop((1000, 0, 1608, 1080)).resize((720, 1280), Image.LANCZOS)
     short_lines = [('ポモドーロ', HEAVY, 88, WHITE, 12), ('新しく始める3時間', BOLD, 40, YELLOW, 0)]
     short = compose(crop, short_lines, 0, 44, 1.0, center=True, strength=140)
     short = compose(short, [('新しいノートの、1ページ目。', MIN, 32, WHITE, 0)], 0, 1170, 1.0, center=True, strength=120)
