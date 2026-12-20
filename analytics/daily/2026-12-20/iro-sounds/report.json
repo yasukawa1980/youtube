@@ -1,0 +1,512 @@
+{
+  "channel_name": "IRO Sounds",
+  "channel_id": "UCkmt7bOABac3-NZUS-WpgKQ",
+  "handle": "@irosounds",
+  "limitations": [
+    "丸め表示から正確な件数を推定しない。欠測はnull。",
+    "形式別平均時間から総再生時間や全体への寄与を逆算しない。",
+    "画面の期間末日と公開日表示には日界・反映時差がある可能性。表示を保持し、公開後・48時間・7日・28日の数値を相互補完しない。",
+    "上位表・公開後・48時間・全体ファネルの指標を混同しない。",
+    "動画の形式は形式別画面・過去確認済み分類を使用。分類できないものはnot_classified。平均時間・割合だけで形式を断定しない。"
+  ],
+  "date_jst": "2026-12-20",
+  "status": "partial_failure",
+  "periods": {
+    "7d": {
+      "start": "2026-12-13",
+      "end": "2026-12-19"
+    },
+    "28d": {
+      "start": "2026-11-22",
+      "end": "2026-12-19"
+    }
+  },
+  "source": "ログイン済みChromeのYouTube Studio。主要指標は保存画像を目視し、詳細表はアクセシビリティ表示から取得。",
+  "overview": {
+    "7d": {
+      "views": 210,
+      "watch_time_hours": 0.4,
+      "net_subscribers": 0
+    },
+    "28d": {
+      "views": 1361,
+      "watch_time_hours": 3.8,
+      "net_subscribers": 0
+    },
+    "current_subscribers": 12,
+    "realtime_48h_views": 66,
+    "realtime_top_content": [
+      {
+        "title": "雪が降ってきた。年内、あと少し。❄️ ポモドーロ #shorts",
+        "views_48h": 60,
+        "video_id": "8nJSjwsdtw4"
+      },
+      {
+        "title": "雪が降ってきた。あと4回。❄️ ポモドーロ #shorts",
+        "views_48h": 1,
+        "video_id": "0LiKzFG0fh8"
+      },
+      {
+        "title": "みかん1個ぶん、休憩。❄️ ポモドーロ #shorts",
+        "views_48h": 1,
+        "video_id": null
+      }
+    ],
+    "realtime_observations": [
+      {
+        "source": "overview-28d.txt",
+        "captured_at_utc": "2026-12-20T12:05:45.992Z",
+        "views_48h": 66
+      },
+      {
+        "source": "overview-7d.txt",
+        "captured_at_utc": "2026-12-20T12:05:47.847Z",
+        "views_48h": 66
+      }
+    ]
+  },
+  "format_metrics": {
+    "7d": {
+      "videos": {
+        "views": 8,
+        "impressions": 45,
+        "impressions_display": "45",
+        "ctr_percent": 11.1,
+        "average_view_duration": "2:13",
+        "traffic_percent": null,
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "impressions_display": "0",
+        "ctr_percent": 0.0,
+        "average_view_duration": "0:00",
+        "traffic_percent": {},
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "shorts": {
+        "views": 202,
+        "engaged_views": 26,
+        "likes_net": 0,
+        "net_subscribers": 0,
+        "continued_viewing_percent": null,
+        "swiped_away_percent": null,
+        "traffic_percent": null,
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "average_view_duration": null,
+        "thumbnail_impressions": null,
+        "thumbnail_ctr_percent": null
+      },
+      "views_by_format_card": {
+        "videos": 8,
+        "shorts": 202,
+        "live": 0
+      },
+      "all_traffic_percent": {},
+      "net_subscribers_by_format_card": {}
+    },
+    "28d": {
+      "videos": {
+        "views": 53,
+        "impressions": 343,
+        "impressions_display": "343",
+        "ctr_percent": 9.0,
+        "average_view_duration": "3:54",
+        "traffic_percent": {
+          "関連動画": 67.9,
+          "YouTube 検索": 22.6,
+          "直接入力または不明": 3.8,
+          "ブラウジング機能": 3.8,
+          "チャンネル ページ": 1.9
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "live": {
+        "views": 3,
+        "impressions": 15,
+        "impressions_display": "15",
+        "ctr_percent": 6.7,
+        "average_view_duration": "0:09",
+        "traffic_percent": {
+          "YouTube 検索": 100.0
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "shorts": {
+        "views": 1305,
+        "engaged_views": 173,
+        "likes_net": 5,
+        "net_subscribers": 1,
+        "continued_viewing_percent": 12.7,
+        "swiped_away_percent": 87.3,
+        "traffic_percent": {
+          "ショート フィード": 91.9,
+          "YouTube 検索": 7.4,
+          "その他の YouTube 機能": 0.5,
+          "ブラウジング機能": 0.1,
+          "チャンネル ページ": 0.1
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "average_view_duration": null
+      },
+      "views_by_format_card": {
+        "videos": 53,
+        "shorts": 1305,
+        "live": 3
+      },
+      "all_traffic_percent": {},
+      "net_subscribers_by_format_card": {}
+    }
+  },
+  "detailed_traffic_7d": {
+    "shorts": null,
+    "videos": null
+  },
+  "detailed_format_retention": {
+    "7d": {
+      "shorts": null,
+      "videos": null
+    }
+  },
+  "overview_minus_format_card_views": {
+    "7d": 0,
+    "28d": 0
+  },
+  "latest_content": {
+    "7d": {
+      "title": "みかん1個ぶん、休憩。❄️ ポモドーロ #shorts",
+      "video_id": "34aqQ_Bocog",
+      "elapsed_time_display": "最初の 5 分間",
+      "views": 1,
+      "average_view_percentage": null,
+      "average_view_duration": null,
+      "ctr_percent": null,
+      "likes": null,
+      "format": "short",
+      "related_7d_detail": null,
+      "decision": "公開後カードと7日集計は別期間。公開後の経過とフィード分母を揃えた動画間比較は未実施。小標本のため変更判断は保留。",
+      "identity_source": "iro-dashboard.txtの最新動画種別の見出しと分析リンク。"
+    },
+    "28d": {
+      "title": "みかん1個ぶん、休憩。❄️ ポモドーロ #shorts",
+      "video_id": "34aqQ_Bocog",
+      "elapsed_time_display": "最初の 5 分間",
+      "views": 1,
+      "average_view_percentage": null,
+      "average_view_duration": null,
+      "ctr_percent": null,
+      "likes": null,
+      "format": "short",
+      "related_7d_detail": null,
+      "decision": "公開後カードと7日集計は別期間。公開後の経過とフィード分母を揃えた動画間比較は未実施。小標本のため変更判断は保留。",
+      "identity_source": "iro-dashboard.txtの最新動画種別の見出しと分析リンク。"
+    }
+  },
+  "raw_sources": [
+    {
+      "file": "content-live-28d.txt",
+      "captured_at_utc": "2026-12-20T12:06:34.594Z",
+      "captured_at_jst": "2026-12-20T21:06:34.594000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/22～2026/12/19",
+      "screenshot": "content-live-28d.png",
+      "sha256": "c901fd482e5b229eb78229ec10b8e700cb3b9d73e9db9b40c75196696cf47229",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-live-7d.txt",
+      "captured_at_utc": "2026-12-20T12:06:43.867Z",
+      "captured_at_jst": "2026-12-20T21:06:43.867000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/13～2026/12/19",
+      "screenshot": "content-live-7d.png",
+      "sha256": "366a55cba1bf42220b420f6d55465b99f3db1697bc57a8c05b98dfc81143a1db",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-shorts-28d.txt",
+      "captured_at_utc": "2026-12-20T12:06:22.157Z",
+      "captured_at_jst": "2026-12-20T21:06:22.157000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/22～2026/12/19",
+      "screenshot": "content-shorts-28d.png",
+      "sha256": "161f60e5a98b977dd6a2b2ba04a80904fe5b2504981f3ef3c7d6b7affd34f85c",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-shorts-7d.txt",
+      "captured_at_utc": "2026-12-20T12:06:24.132Z",
+      "captured_at_jst": "2026-12-20T21:06:24.132000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/13～2026/12/19",
+      "screenshot": "content-shorts-7d.png",
+      "sha256": "faf7d43380391ff8398cbbe4a4438810b21ea5985911bfadec7988b5159610a4",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-videos-28d.txt",
+      "captured_at_utc": "2026-12-20T12:06:11.528Z",
+      "captured_at_jst": "2026-12-20T21:06:11.528000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/22～2026/12/19",
+      "screenshot": "content-videos-28d.png",
+      "sha256": "9e5d800bc68823b8fb0caff6ebd6f726dcab97bfb3a309966f32b1397f396dc3",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "content-videos-7d.txt",
+      "captured_at_utc": "2026-12-20T12:06:13.546Z",
+      "captured_at_jst": "2026-12-20T21:06:13.546000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/13～2026/12/19",
+      "screenshot": "content-videos-7d.png",
+      "sha256": "e91a1016ba2b1b77d78f674c38252f88a7fa41e2e01ce088ea4ed0774f4764a5",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_content"
+    },
+    {
+      "file": "overview-28d.txt",
+      "captured_at_utc": "2026-12-20T12:05:45.992Z",
+      "captured_at_jst": "2026-12-20T21:05:45.992000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/11/22～2026/12/19",
+      "screenshot": "overview-28d.png",
+      "sha256": "f390d8332f22fb4dbfe210fdc5a95d8e254a4d8ceb20fa9c244ea323a0f4827b",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_overview"
+    },
+    {
+      "file": "overview-7d.txt",
+      "captured_at_utc": "2026-12-20T12:05:47.847Z",
+      "captured_at_jst": "2026-12-20T21:05:47.847000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/13～2026/12/19",
+      "screenshot": "overview-7d.png",
+      "sha256": "f3728e9a496d9a54185d2efabc3fcfc3a04f906ec18fd9482aa376325ef6a1ba",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ/analytics/hub_overview"
+    }
+  ],
+  "overview_supplemental_screenshots": [],
+  "capture_window_utc": {
+    "start": "2026-12-20T12:05:45.992Z",
+    "end": "2026-12-20T12:06:43.867Z"
+  },
+  "acquired_at_jst": {
+    "start": "2026-12-20T21:05:45.992000+09:00",
+    "end": "2026-12-20T21:06:43.867000+09:00"
+  },
+  "comparison_to_previous_record": {
+    "previous_date_jst": "2026-12-19",
+    "note": "12/19の記録と重複する移動窓を比較。7日窓から12/12が外れ12/19が入り、28日窓から11/21が外れ12/19が入る。差を当日実績や施策効果とは扱わない。日付はStudio画面の表示どおり、集計日のタイムゾーンは今回未確認。",
+    "overview": {
+      "7d": {
+        "views": 3,
+        "watch_time_hours": 0.0,
+        "net_subscribers": 0
+      },
+      "28d": {
+        "views": 55,
+        "watch_time_hours": 0.1,
+        "net_subscribers": 0
+      }
+    },
+    "current_subscribers_delta": 0,
+    "realtime_48h_views_delta": 62,
+    "format_7d": {
+      "shorts": {
+        "views": 2,
+        "engaged_views": 0,
+        "likes_net": 0,
+        "net_subscribers": 0
+      },
+      "videos": {
+        "views": 1,
+        "impressions": 1,
+        "ctr_percent": -0.3
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "ctr_percent": 0.0
+      }
+    },
+    "format_28d": {
+      "shorts": {
+        "views": 58,
+        "engaged_views": 7,
+        "likes_net": 0,
+        "net_subscribers": 0,
+        "continued_viewing_percent": -0.1,
+        "swiped_away_percent": 0.1
+      },
+      "videos": {
+        "views": -3,
+        "impressions": -6,
+        "ctr_percent": -0.2
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "ctr_percent": 0.0
+      }
+    },
+    "comparison_gap_days": 1,
+    "intervening_missing_dates": [],
+    "previous_attempt_date_jst": "2026-12-19",
+    "previous_attempt_status": "completed_with_limitations",
+    "actual_capture_start_gap_hours": 24.004
+  },
+  "sharing": {
+    "repository": "yasukawa1980/youtube",
+    "branch": "bgm/production",
+    "shared_scope": "数値と検証結果のreport.json。原文と画面証拠はMacの一時フォルダに保持。",
+    "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-20/iro-sounds"
+  },
+  "studio_measurement_notice": {
+    "notice": null,
+    "source": "overview-28d.txt",
+    "status": "not_displayed",
+    "comparison_limit": "今回の画面では告知が未表示。過去に表示された共視聴の寄与量は未確認。"
+  },
+  "data_quality": {
+    "channel_identity_verified_on_all_sources": true,
+    "core_sources_validated": 8,
+    "additional_detail_sources": 0,
+    "flags": [
+      "7日スワイプ率は今回の取得範囲で未確認。",
+      "下部の流入元・エンゲージメントカードは主要指標の選択期間と独立して28日表示。",
+      "公開後のカードと7日詳細表は期間が異なる。同題の動画はID一致を確認するまで紐付けない。",
+      "共視聴の集計や反映時点の影響は個別に確認できていない。異なる集計範囲の値を相互補完しない。",
+      "形式別28日再生時間・平均割合・長尺/ライブ登録純増、および7日ライブ再生時間は表示範囲で未取得のためnull。平均から逆算しない。",
+      "形式別登録純増の合計カードは今回は未取得。ショートの登録純増を全形式の純増とみなさない。",
+      "動画別公開日時と個別フィード分母は未取得。公開後経過を揃えた動画間比較は未実施。",
+      "概要・形式別・流入別の時間は小数1桁の丸め表示。合計差を補正しない。",
+      "12/19の記録と重複する移動窓を比較。7日窓から12/12が外れ12/19が入り、28日窓から11/21が外れ12/19が入る。差を当日実績や施策効果とは扱わない。日付はStudio画面の表示どおり、集計日のタイムゾーンは今回未確認。",
+      "最新ショートの7日詳細は未取得または一致行なし。公開後カードで欠測を補完しない。",
+      "公開直後の0回・0%と、未表示の—は分けて記録。実視聴がない段階の維持率評価は保留。",
+      "詳細4表は今回未取得。前回数値を流用せずnullを保持。7日ライブの再生時間と28日の形式別時間も未取得。"
+    ]
+  },
+  "publication_constraints_respected": "Studioの動画・設定・公開状態・予約・コメントは変更なし。",
+  "latest_dashboard_observations": [
+    {
+      "source": "iro-dashboard.txt",
+      "source_saved_at_utc": "2026-12-20T12:05:32.711383+00:00",
+      "video_id": "34aqQ_Bocog",
+      "elapsed_time_display": "最初の 4分",
+      "views": 0,
+      "average_view_percentage": null,
+      "average_view_duration": null,
+      "ctr_percent": null,
+      "likes": null
+    }
+  ],
+  "supplemental_dashboard_sources": [
+    {
+      "file": "iro-dashboard.txt",
+      "source_saved_at_utc": "2026-12-20T12:05:32.711383+00:00",
+      "timestamp_note": "保存時刻。画面取得と保存の間には短い処理時間がある。",
+      "url": "https://studio.youtube.com/channel/UCkmt7bOABac3-NZUS-WpgKQ",
+      "sha256": "e23e11cb196657797b905f7982d034156c64bce9a47be098878b5ebe0a67eade",
+      "identity_verified": true
+    }
+  ],
+  "facts": [
+    "7日（12/13～12/19）210回・0.4時間・登録純増0、28日（11/22～12/19）1361回・3.8時間・純増0。現在登録12人。",
+    "48時間4→66回。上位は「雪が降ってきた。年内、あと少し。」60回、「雪が降ってきた。あと4回。」1回、「みかん1個ぶん、休憩。」1回。",
+    "7日長尺8回・インプレッション45・CTR11.1%・平均2:13。28日53回・343・9.0%・平均3:54。各期間の長尺再生時間と平均割合は未取得。",
+    "7日ショート202回・エンゲージビュー26回・高評価純数0・登録純増0。28日1305回・173回・高評価純数5・登録純増+1。28日継続12.7%・スワイプ87.3%。7日継続・平均時間・平均割合・流入内訳は未取得。",
+    "最新「みかん1個ぶん、休憩。」（34aqQ_Bocog）はダッシュボード公開後4分・0回、概要は5分・1回。平均割合・高評価数は—表示のためnull。別時点の表示を保持する。",
+    "新しい「雪が降ってきた。年内、あと少し。」の公開カード58回と48時間60回は別範囲・別時点。7日詳細表での同動画の継続率は未取得。",
+    "分析専用タブ消失により4詳細表は取得不能。その後の専用タブではQuiet Originsの選択を確認し、他の操作を優先して追加切替と収集を中止。元のWhispersへの復帰は行わず、現在の選択を保持。",
+    "12/17 10:56表示の地域制限通知は前回と同文・同一動画。解除や拡大は未確認。"
+  ],
+  "video_sample_comparison": {
+    "period": "7d",
+    "note": "一意に同題で一致する前回行との表示比較。個別ID未照合の行は動画同一性を断定せず、公開後同条件比較とも扱わない。",
+    "rows": []
+  },
+  "scheduled_date_jst": "2026-12-20",
+  "collection_date_jst": "2026-12-20",
+  "report_date_basis": "scheduled_run_date",
+  "shorts_long_average_review": {
+    "period": {
+      "start": "2026-12-13",
+      "end": "2026-12-19"
+    },
+    "rows": null,
+    "interpretation": "表示どおり保存。詳細未取得の場合はnull。平均・回数から再生時間を逆算しない。"
+  },
+  "recommendations": [
+    {
+      "id": "iro-short-same-age-review",
+      "status": "既存候補を継続保留・今回の詳細再検証は不能",
+      "proposal": "「外は雪」の冒頭の画と音を同じ16秒のクリスマス3本と比較し、公開後24時間のフィード露出と継続率を揃えて次作候補を検討する。",
+      "evidence": "公開後経過と個別露出の分母を揃えた比較は未実施。IRO詳細表は今回未取得。新たな内容変更は決めない。",
+      "execution": "提案記録のみ。制作・投稿・設定変更は行わない。"
+    }
+  ],
+  "missing_sources": [
+    {
+      "file": "followup-videos-retention-7d.txt",
+      "reason": "分析専用タブ消失。他の操作による選択変更を確認し収集を中止。"
+    },
+    {
+      "file": "followup-videos-traffic-7d.txt",
+      "reason": "分析専用タブ消失。他の操作による選択変更を確認し収集を中止。"
+    },
+    {
+      "file": "followup-shorts-retention-7d.txt",
+      "reason": "分析専用タブ消失。他の操作による選択変更を確認し収集を中止。"
+    },
+    {
+      "file": "followup-shorts-traffic-7d.txt",
+      "reason": "分析専用タブ消失。他の操作による選択変更を確認し収集を中止。"
+    }
+  ],
+  "missing_metrics": [
+    "7日長尺の再生時間・平均割合・登録純増・流入詳細・動画別維持率",
+    "7日ショートの再生時間・平均時間・平均割合・継続率・流入詳細・動画別維持率"
+  ],
+  "hypotheses": [
+    "48時間値の増加は新しいショートの上位60回と重なるが、公開後経過と露出分母が揃っておらず内容改善の効果とは断定しない。",
+    "分析タブの消失と選択チャンネルの変化は確認した。操作主体とタブが閉じられた理由は未確認。"
+  ],
+  "operational_notices": [
+    {
+      "type": "regional_copyright_claim_block",
+      "title": "日が暮れるまで、集中する。｜ポモドーロタイマー 2時間 25分×4 勉強用BGM 夕方 Lo-fi",
+      "video_id": "GNQBu8AptcE",
+      "notice": "動画「日が暮れるまで、集中する。｜ポモドーロタイマー 2時間 25分×4 勉強用BGM 夕方 Lo-fi」は、1 件以上の申し立てによりブロックされています。これは著作権侵害の警告ではなく、チャンネルへの影響もありません。",
+      "displayed_notice_datetime": "2026/12/17 10:56",
+      "notice_timezone": null,
+      "displayed_datetime_note": "Studio表示を転記。通知欄のタイムゾーンは明示されていない。",
+      "source": "iro-dashboard.txt",
+      "source_saved_at_utc": "2026-12-20T12:05:32.711383+00:00",
+      "previous_dashboard_same_notice_present": true,
+      "claimant": null,
+      "blocked_regions": null,
+      "claim_segment": null,
+      "confirmed_effect": "1件以上の申し立てにより一部地域でブロック。画面には著作権侵害の警告ではなくチャンネルへの影響もないと明記。",
+      "user_follow_up": "Studioの当該動画の制限詳細で申立対象区間・権利者・対象地域を確認し、使用音源と利用許諾の記録を照合する。",
+      "changes_performed": false,
+      "status": "unchanged_since_notified",
+      "previous_notification_date_jst": "2026-12-17"
+    }
+  ],
+  "browser_interruption": {
+    "analysis_tab_disappeared": true,
+    "current_channel_preserved": "Quiet Origins",
+    "original_channel_restored": false,
+    "note": "分析専用タブ消失後、新しい専用タブで別チャンネルQuiet Originsの選択を確認。他の操作による選択を上書きせず、追加の切替と収集を中止。"
+  }
+}
