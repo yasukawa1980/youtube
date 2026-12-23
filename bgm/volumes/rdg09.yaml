@@ -1,0 +1,28 @@
+# 朗読 / 09 —— 中島敦 短編集（山月記・文字禍・名人伝 全3編）
+#
+# ★★音も映像も bgmkit の外で作っている。 bgmkit で使うのはサムネ（thumb）だけ。
+#   実装は bgm/RDG09_中島敦短編集/作業/（prep_text.py → narrate_satomi.py → subtitles.py → render.py）。
+# ★画題は12場面（新版画）。プロンプトの全文は bgm/RDG09_中島敦短編集/画像プロンプト/ と bgm/RDG09_コピー用プロンプト.md
+
+genre: echoesofoldjapan
+volume: 9
+slug: rdg09
+dir: "/Users/ryo/youtube/bgm/RDG09_中島敦短編集"
+
+brand: WHISPERS OF JAPAN
+runtime: "75 MIN"
+title_lines: [眠る前の朗読, 山月記]
+thumb_sub: 中島敦 全3編
+thumb_layout:
+  sub: 680
+  line_gap: auto
+thumb:
+  title_family: jp
+  sub_family: jp
+  sizes: {sub: 64}
+  font_index: {sub: 0}
+  title_fit: 930
+  tracking: {sub: 10, brand: 4, title: 4}
+
+background: "/Users/ryo/youtube/bgm/RDG09_中島敦短編集/画像/rdg09_12.png"
+thumb_out: "/Users/ryo/youtube/bgm/RDG09_中島敦短編集/rdg09_サムネ_16x9.png"
