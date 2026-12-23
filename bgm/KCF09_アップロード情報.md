@@ -4,7 +4,8 @@
 
 ## ファイル
 
-- 本編：`/Volumes/ESD-EPB/BGM/7_Kominka Cafe/KCF09_素材_初春の座敷/kcf09_完成.mp4`（書き出し後に実測を記入）
+- 本編：`/Volumes/ESD-EPB/BGM/7_Kominka Cafe/KCF09_素材_初春の座敷/kcf09_完成.mp4`
+  **102分50.767秒・1578.5MB・−14.0 LUFS・LRA 6.7・Peak −1.5**（ESD-02 に控え・MD5一致）
 - サムネ：同じフォルダの `kcf09_サムネ_16x9.png`（1920×1080）。題字「新年の作業時間／古民家カフェ」。確認用 `サムネ確認用/Whispers of Japan/KCF09_サムネ.jpg`
 - 音：`_work/music_bed.wav` 102分50.8秒・−14.0 LUFS・LRA 6.7・Peak −1.5
 - 章の時刻は `_work/manifest_30曲.json` の各曲の開始を秒で切り捨て（KCF07・08 と同じ）。絵は 27:24・51:21・1:18:48 の曲の変わり目で切り替わる
