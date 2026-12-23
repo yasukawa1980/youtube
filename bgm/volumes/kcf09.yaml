@@ -1,0 +1,114 @@
+# Kominka Café / 09 —— 初春の座敷（元日の朝。床の間の鏡餅と若松、火鉢の炭火）
+#
+# ★Whispers of Japan の巻（IRO ではない）。2026-12-23 本人が KCF09「初春の座敷」を選択。1/1（金）10:00 公開予定。
+#   設計は bgm/KCF09_テーマ設計.md、Suno・画像の全文は bgm/KCF09_コピー用プロンプト.md。
+#   ★音は KCF06〜08 と同じ Suno のピアノ独奏。ピアノ1台・和の音階にしない・ジャズにしない。2巡にしない。
+#   ★火は火鉢の炭火だけ（囲炉裏は KCF08）。梅は出さない（翌日 Vol.20 梅林）。雪は出さない。
+genre: kominkacafe
+volume: 9
+slug: kcf09
+dir: "/Volumes/ESD-EPB/BGM/7_Kominka Cafe/KCF09_素材_初春の座敷"
+
+runtime: "100 MIN"        # 仮。audio のあと実尺に直す
+cta: true
+
+# ★1行目は仮（7字）。絵が届いてから168pxで確かめて決める
+title_lines: [新年の作業時間, 古民家カフェ]
+thumb:
+  title_family: jp
+  title_fit: 760
+  title_weight: bold
+background: "/Volumes/ESD-EPB/BGM/7_Kominka Cafe/KCF09_素材_初春の座敷/画像/kcf09_05.png"
+
+tracks_subdir: "/Volumes/ESD-02/Suno書き出し/KCF09_48曲/wav"
+
+kinds:
+  "kcf09_A-1": A祝いの序
+  "kcf09_A-2": A祝いの序
+  "kcf09_A-3": A祝いの序
+  "kcf09_A-4": A祝いの序
+  "kcf09_A-5": A祝いの序
+  "kcf09_A-6": A祝いの序
+  "kcf09_A-7": A祝いの序
+  "kcf09_A-8": A祝いの序
+  "kcf09_B-1": B子守歌
+  "kcf09_B-2": B子守歌
+  "kcf09_B-3": B子守歌
+  "kcf09_B-4": B子守歌
+  "kcf09_B-5": B子守歌
+  "kcf09_B-6": B子守歌
+  "kcf09_B-7": B子守歌
+  "kcf09_B-8": B子守歌
+  "kcf09_C-1": C松風
+  "kcf09_C-2": C松風
+  "kcf09_C-3": C松風
+  "kcf09_C-4": C松風
+  "kcf09_C-5": C松風
+  "kcf09_C-6": C松風
+  "kcf09_C-7": C松風
+  "kcf09_C-8": C松風
+  "kcf09_D-1": D書き初め
+  "kcf09_D-2": D書き初め
+  "kcf09_D-3": D書き初め
+  "kcf09_D-4": D書き初め
+  "kcf09_D-5": D書き初め
+  "kcf09_D-6": D書き初め
+  "kcf09_D-7": D書き初め
+  "kcf09_D-8": D書き初め
+  "kcf09_E-1": E初日のうた
+  "kcf09_E-2": E初日のうた
+  "kcf09_E-3": E初日のうた
+  "kcf09_E-4": E初日のうた
+  "kcf09_E-5": E初日のうた
+  "kcf09_E-6": E初日のうた
+  "kcf09_E-7": E初日のうた
+  "kcf09_E-8": E初日のうた
+  "kcf09_F-1": F梅のつぼみ
+  "kcf09_F-2": F梅のつぼみ
+  "kcf09_F-3": F梅のつぼみ
+  "kcf09_F-4": F梅のつぼみ
+  "kcf09_F-5": F梅のつぼみ
+  "kcf09_F-6": F梅のつぼみ
+  "kcf09_F-7": F梅のつぼみ
+  "kcf09_F-8": F梅のつぼみ
+
+scenes:
+- 01 座敷の全景（部屋の隅から斜めに。床の間・鏡餅・若松・火鉢）
+- 02 縁側の手元（座った高さの近景。盆と白いカップ、奥に霜の庭）
+- 03 門松のある表口（屋外。いちばん明るい）
+- 04 襖ごしの次の間（膝をついた低い位置から、奥の明るい間の火鉢）
+- 05 サムネ専用（本編には使わない。左3分の1は暗い柱と土壁）
+
+image_anchor: [0.5, 0.5, 0.5, 0.5]
+
+images:
+- kcf09_01.png
+- kcf09_02.png
+- kcf09_03.png
+- kcf09_04.png
+
+exclude: []
+
+select:
+  count: 30
+  total_seconds: [5800, 6300]
+  require_all_kinds: true
+  max_per_kind: 6
+  restarts: 200
+  kind_limits:
+    A祝いの序: [4, 6]
+    B子守歌: [4, 6]
+    C松風: [4, 6]
+    D書き初め: [4, 6]
+    E初日のうた: [4, 6]
+    F梅のつぼみ: [4, 6]
+
+order:
+  restarts: 400
+
+short:
+  scrim:
+    top: 800
+    full: 1450
+    gamma: 1.0
+    opacity: 0.86
