@@ -1,0 +1,51 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-24",
+  "scheduled_date_jst": "2026-12-24",
+  "collection_date_jst": "2026-12-24",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2026-12-24T11:59:26.839Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-24T12:10:51.361241+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png",
+    "final-channel-selection.txt"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-24",
+  "analysis_tab_ids": [
+    "604616578"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "official_issue_source": "platform-issue.txt",
+  "unresolved_failures": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-23",
+    "gap_days": 1,
+    "note": "12/23の記録と重複する移動窓を比較。7日窓から12/16が外れ12/23が入り、28日窓から11/25が外れ12/23が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは今回未確認。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "IROの48時間37→1回（-97.3%）を確認。原因は未確定。",
+    "Whispersの7日長尺時間25.0→38.0時間（+52.0%）、関連18.5→30.5時間。新美南吉・小川未明の時間増と並行するが、個別の流入別寄与は未取得。",
+    "既存の朗読比較候補に新美南吉・小川未明を追加して記録。公開後同条件比較までは採用・実行保留。",
+    "公式告知は解決済みのまま、地域制限通知も同文。ユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "existing_recommendations_updated_count": 1,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
