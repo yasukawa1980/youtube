@@ -32,10 +32,14 @@ def frame(s,im,t,look,k):
     else: z=.8*(1+.10*(u if i%2 else 1-u))+.0; cx=.5+(.5-u)*.12*(1 if i%3 else -1)
     iw,ih=im.shape[1],im.shape[0];M=np.float32([[z,0,-(iw*z-W)*cx],[0,z,-(ih*z-H)*.5]])
     f=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
-    if s["fx"]=="petal":
+    if s["fx"]=="petal" and s["img"]!="knit": # 室内のセーターの場面には花びらを降らせない
         for a,b,c,d,e in P:
             v=.05+.07*c;x=(a+t*v)%1.1*W-60;y=(b+t*v*.55+.02*np.sin(t*1.5+d*6))%1.1*H-40
-            cv2.ellipse(f,((x,y),(12+14*e,6+7*e),(t*70*(d+.3)+d*360)%360),(200,190,255),-1,cv2.LINE_AA)
+            q=1.
+            if s["img"]=="face": # 顔に花びらを重ねない(近づくと小さくなって消える)
+                fx,fy=M[0,0]*1212+M[0,2],M[1,1]*480+M[1,2];q=np.clip((np.hypot((x-fx)/(z*270),(y-fy)/(z*370))-1)/.25,0,1)
+                if q<=0: continue
+            cv2.ellipse(f,((x,y),((12+14*e)*q,(6+7*e)*q),(t*70*(d+.3)+d*360)%360),(200,190,255),-1,cv2.LINE_AA)
     if look=="showa":
         f=np.clip(f.astype(np.int16)+GR[k//2%6],0,255).astype(np.uint8)
         f=cv2.multiply(f,VG,dtype=cv2.CV_8U)
