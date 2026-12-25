@@ -11,7 +11,8 @@ yy,xx=np.mgrid[0:H,0:W];VG=(1-.42*np.clip(np.hypot((xx-W/2)/(W/2),(yy-H/2)/(H/2)
 SEP=np.array([[.62,.22,.08],[.12,.74,.14],[.10,.26,.72]],np.float32) # BGR
 P=rng.random((46,5))
 OPT=[a for a in sys.argv[1:] if a.startswith("--")];sys.argv=[a for a in sys.argv if not a.startswith("--")]
-if "--notext" in OPT: T["text"]=[]
+if "--notext" in OPT: os.environ["EP_NOTEXT"]="1" # 分担する別プロセスには引数が届かないので環境変数で伝える
+if os.environ.get("EP_NOTEXT"): T["text"]=[]
 def base(i,img,look):
     im=None
     for f in (f"{D}/絵_差し替え/S{i+1:02d}.png",f"{D}/絵_差し替え/{img}.png",B+img+".png"):
