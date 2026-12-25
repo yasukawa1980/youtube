@@ -1,0 +1,29 @@
+# 朗読 / 10 —— 森鴎外 短編集（高瀬舟・山椒大夫 全2編）
+#
+# ★★音も映像も bgmkit の外で作っている。 bgmkit で使うのはサムネ（thumb）だけ。
+#   実装は bgm/RDG10_森鴎外短編集/作業/（prep_text.py → narrate_satomi.py → subtitles.py → render.py）。
+# ★画題は14場面（新版画）。プロンプトの全文は bgm/RDG10_森鴎外短編集/画像プロンプト/ と bgm/RDG10_コピー用プロンプト.md
+
+genre: echoesofoldjapan
+volume: 10
+slug: rdg10
+dir: "/Users/ryo/youtube/bgm/RDG10_森鴎外短編集"
+
+brand: WHISPERS OF JAPAN
+runtime: "118 MIN"   # 仮。山椒大夫の合成後に実測で直す
+title_lines: [眠る前の朗読, 高瀬舟]
+thumb_sub: 森鴎外 全2編
+thumb_layout:
+  sub: 680
+  line_gap: auto
+thumb:
+  title_family: jp
+  sub_family: jp
+  sizes: {sub: 64}
+  font_index: {sub: 0}
+  title_fit: 930
+  title_rule: false   # 「瀬」「舟」の下端に線が重なるので引かない
+  tracking: {sub: 10, brand: 4, title: 4}
+
+background: "/Users/ryo/youtube/bgm/RDG10_森鴎外短編集/画像/rdg10_15.png"
+thumb_out: "/Users/ryo/youtube/bgm/RDG10_森鴎外短編集/rdg10_サムネ_16x9.png"

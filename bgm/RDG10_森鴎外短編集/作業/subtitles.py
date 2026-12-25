@@ -13,7 +13,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = Path(__file__).resolve().parent
-SUF = '_satomi'   # RDG10は ElevenLabs v4・Satomi 版だけ
+SUF = os.environ.get('RDG_SUF', '_satomi')   # RDG10は ElevenLabs v4・Satomi 版だけ
 SSD = Path(f'/Volumes/ESD-EPB/BGM/9_朗読/RDG10_素材_森鴎外短編集/_work{SUF}')   # Macの空きが少ないのでSSDへ
 OUT = SSD / 'subs'
 SIZE = (1920, 1080)
