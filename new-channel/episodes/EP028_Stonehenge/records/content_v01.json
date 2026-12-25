@@ -1,0 +1,350 @@
+{
+  "episode_id": "EP028",
+  "series": "Quiet Origins",
+  "language": "ja",
+  "title": "ストーンヘンジは、ドルイドが建てたのか",
+  "subtitle": "魔術師、ローマ人、ドルイド、そして石そのもの",
+  "script_version": "v02 (2026-12-25, approved by the owner 2026-12-25)",
+  "opening_after": "P02",
+  "format": "check (点検型: Merlin → Romans → Druids → the stones)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "思い描かれた作り手たち"
+    },
+    {
+      "id": "C02",
+      "title": "魔術師"
+    },
+    {
+      "id": "C03",
+      "title": "ローマ人"
+    },
+    {
+      "id": "C04",
+      "title": "ドルイド"
+    },
+    {
+      "id": "C05",
+      "title": "石そのものに聞く"
+    },
+    {
+      "id": "C06",
+      "title": "では、ドルイドが建てたのか"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-46",
+      "title": "English Heritage, Summer Solstice at Stonehenge (2026)",
+      "kind": "primary_text",
+      "url": "https://www.english-heritage.org.uk/about/search-news/210626-summer-solstice-at-stonehenge/",
+      "status": "research/wom28_原典訳文_20261225.md EH 2026年夏至報告、冒頭"
+    },
+    {
+      "id": "X-47",
+      "title": "The Guardian, summer solstice at Stonehenge (2013)",
+      "kind": "primary_text",
+      "url": "https://www.theguardian.com/culture/2013/jun/21/summer-solstice-stonehenge-longest-day",
+      "status": "research/wom28_原典訳文_20261225.md Guardian 2013年夏至の現地取材、Pendragonの段落"
+    },
+    {
+      "id": "X-48",
+      "title": "The Druid Network, Robing Up: A Perspective",
+      "kind": "primary_text",
+      "url": "https://druidnetwork.org/who-are-todays-druids/the-druid-faq/robing-up-a-perspective/",
+      "status": "research/wom28_原典訳文_20261225.md The Druid Network, Robing Up"
+    },
+    {
+      "id": "X-17",
+      "title": "English Heritage, Set in Stone?",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/set-in-stone/",
+      "status": "research/wom28_原典訳文_20261225.md English Heritage, Set in Stone?, Roman de Brut"
+    },
+    {
+      "id": "X-18",
+      "title": "Geoffrey of Monmouth, Historia regum Britanniae VIII.9–12, ed. San-Marte (1854)",
+      "kind": "primary_text",
+      "url": "https://doi.org/10.3931/e-rara-88370",
+      "status": "research/wom28_原典訳文_20261225.md San-Marte 校訂1854年版"
+    },
+    {
+      "id": "X-26",
+      "title": "Inigo Jones, The Most Notable Antiquity of Great Britain (1655), pp. 1–2, 15, 101, 107–108",
+      "kind": "primary_text",
+      "url": "https://www.gutenberg.org/cache/epub/64069/pg64069-images.html",
+      "status": "research/wom28_原典訳文_20261225.md 1655年初版の翻刻"
+    },
+    {
+      "id": "X-31",
+      "title": "John Aubrey, The Natural History of Wiltshire VI",
+      "kind": "primary_text",
+      "url": "https://www.gutenberg.org/cache/epub/4934/pg4934-images.html",
+      "status": "research/wom28_原典訳文_20261225.md Aubrey, The Natural History of Wiltshire, VI “Architecture” 冒頭"
+    },
+    {
+      "id": "X-35",
+      "title": "English Heritage, Research on Stonehenge",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/research/",
+      "status": "research/wom28_原典訳文_20261225.md EH, Research, Antiquarian interest"
+    },
+    {
+      "id": "X-60",
+      "title": "William Stukeley, Stonehenge (1740), title, preface and plate I",
+      "kind": "primary_text",
+      "url": "https://www.gutenberg.org/cache/epub/61567/pg61567-images.html",
+      "status": "research/wom28_原典訳文_20261225.md 1740年版、扉・序・第I図"
+    },
+    {
+      "id": "X-62",
+      "title": "Caesar, De bello Gallico VI.13–14",
+      "kind": "primary_text",
+      "url": "https://www.thelatinlibrary.com/caesar/gall6.shtml",
+      "status": "research/wom28_原典訳文_20261225.md 『ガリア戦記』VI.13.4–5、10–12、14.3–6"
+    },
+    {
+      "id": "X-0",
+      "title": "English Heritage, History of Stonehenge",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/",
+      "status": "research/wom28_原典訳文_20261225.md English Heritage, History of Stonehenge"
+    },
+    {
+      "id": "X-2",
+      "title": "Nash et al., Science Advances 6, eabc0133 (2020)",
+      "kind": "primary_text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7439454/",
+      "status": "research/wom28_原典訳文_20261225.md Nash ほか 2020, Science Advances, eabc0133 全文"
+    },
+    {
+      "id": "X-3",
+      "title": "English Heritage, Building Stonehenge",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+      "status": "research/wom28_原典訳文_20261225.md English Heritage, Building Stonehenge"
+    },
+    {
+      "id": "X-7",
+      "title": "English Heritage, Significance of Stonehenge",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/significance/",
+      "status": "research/wom28_原典訳文_20261225.md English Heritage, Significance, The Stone Monument"
+    },
+    {
+      "id": "X-66",
+      "title": "English Heritage, Understanding Stonehenge",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+      "status": "research/wom28_原典訳文_20261225.md EH, Aligning with the sun"
+    },
+    {
+      "id": "X-68",
+      "title": "English Heritage, Stonehenge Glossary, Druid",
+      "kind": "secondary_source",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/stonehenge-glossary/",
+      "status": "research/wom28_原典訳文_20261225.md EH, Glossary, Druid"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [
+        "X-46",
+        "X-47",
+        "X-48",
+        "X-17",
+        "X-0",
+        "X-68"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "S02",
+        "S31",
+        "S04"
+      ],
+      "text": "夏至の朝、ストーンヘンジには、日の出を見ようと大勢の人が集まります。その中には、現代のドルイドもいて、白い衣をまとう人もいます。とても古い光景のようです。何世紀ものあいだ、ドルイドがここを建てたと、語られてきました。ただ、ひとつ困ったことがあります。ドルイドが記録に現れるころ、石はもう、はるか昔のものだったのです。"
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "S03"
+      ],
+      "text": "建てた人たちに会いに行きましょう。本当の作り手だけでなく、建てたとされてきた人たちにもです。"
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-18",
+        "X-17"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S05",
+        "S07",
+        "S06"
+      ],
+      "text": "最初の作り手は、魔術師です。十二世紀、ジェフリー・オブ・モンマスは、ブリテンの王たちの歴史を書きました。その中である王が、だまし討ちで殺された諸侯の記念碑を望みます。するとマーリンが、アイルランドに巨人の踊りと呼ばれる石の環がある、と教えました。巨人がアフリカから運んだ石で、癒やす力があるというのです。"
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-18",
+        "X-17"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S08",
+        "S29",
+        "S09"
+      ],
+      "text": "軍勢が海を渡ります。けれど、綱や梯子をどう使っても、石の環を外せません。マーリンは笑い、自分の仕掛けで軽々と下ろしました。そしてソールズベリーの近くで、墓を囲むように立て直します。のちの書き手たちも、この話を語り継ぎました。"
+    },
+    {
+      "id": "P05",
+      "chapter": "C03",
+      "sources": [
+        "X-26"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S11",
+        "S10",
+        "S12"
+      ],
+      "text": "二番目の作り手は、ローマ人です。1620年、ジェームズ一世は、建築家イニゴ・ジョーンズに、遺跡を調べるよう命じました。ジョーンズはその秩序と比例に感心し、昔のブリトン人に作れただろうか、と疑います。そして紙の上で、石を、空に開かれた優雅なローマの神殿に変えました。"
+    },
+    {
+      "id": "P06",
+      "chapter": "C04",
+      "sources": [
+        "X-31",
+        "X-17",
+        "X-35"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S14",
+        "S15",
+        "D_card_aubrey"
+      ],
+      "text": "そこへ、ドルイドが現れます。同じ世紀の後半、古い遺跡を調べていたジョン・オーブリーは、ブリテン各地の石の環を比べました。ローマ人が征服しなかった土地にも、似た環があります。ならば建てたのは、もとからいたブリトン人だ。そう論じて、古い書物で知った祭司と結びつけました。ドルイドです。"
+    },
+    {
+      "id": "P07",
+      "chapter": "C04",
+      "sources": [
+        "X-60",
+        "X-35"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "text": "1740年、ウィリアム・スタークリーが、その考えを広めます。遺跡を丁寧に測った人でした。けれど本の題は、『ストーンヘンジ、ブリテンのドルイドに返された神殿』。開くと、ひげをたくわえ、外套をまとい、杖を持ったドルイドが立っています。紙の上で、ドルイドが、石の環に住みついたのです。"
+    },
+    {
+      "id": "P08",
+      "chapter": "C04",
+      "sources": [
+        "X-62"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S21",
+        "S22"
+      ],
+      "text": "実際のドルイドについて、何が分かっているのでしょうか。早い時期の詳しい記述のひとつは、紀元前一世紀、ユリウス・カエサルのものです。ガリアで祭儀をつかさどり、争いを裁いた人々。その教えはブリテンから来たと考えられている、と書きました。そこに、石の環のことは出てきません。"
+    },
+    {
+      "id": "P09",
+      "chapter": "C05",
+      "sources": [
+        "X-0",
+        "X-62"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S23",
+        "S24",
+        "D_fig_time"
+      ],
+      "text": "では、遺跡そのものに聞いてみましょう。紀元前3000年ごろ、人々はここに大きな円い溝を掘りました。輪に並ぶ穴の中や周り、そして溝に、火葬した死者を葬ります。そのおよそ五百年後、中央に、大きな石が立てられました。カエサルがドルイドのことを書くより、二千年以上も前でした。"
+    },
+    {
+      "id": "P10",
+      "chapter": "C05",
+      "sources": [
+        "X-2",
+        "X-3",
+        "X-7",
+        "X-0"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "S30",
+        "S25",
+        "S19"
+      ],
+      "text": "石にも、それぞれの旅があります。大きなサーセン石の多くは、およそ二十五キロ北、いまのウェスト・ウッズの近くから来たとみられます。小さめのブルーストーンの多くは、二百キロ以上離れた、ウェールズ南西部の丘から。魔術師ではありません。人々が、力を合わせたのです。そのあとも何世代にもわたって、遺跡は姿を変えていきました。"
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [
+        "X-66",
+        "X-0"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_fig_axis",
+        "S27"
+      ],
+      "text": "なぜ、そこまでしたのでしょうか。石組みの中心の軸は、夏至の日の出と、冬至の日の入りの方向を結んでいます。死者のための場所でもありました。けれど、建てた人々が、自分たちのことを記したものは残っていません。名前さえ、分からないのです。"
+    },
+    {
+      "id": "P12",
+      "chapter": "C06",
+      "sources": [
+        "X-68",
+        "X-0",
+        "X-17"
+      ],
+      "classification": "summary",
+      "visuals": [
+        "S04",
+        "D_card_builders"
+      ],
+      "text": "では、ストーンヘンジは、ドルイドが建てたのでしょうか。いいえ。大きな石は、古い書物に出てくるドルイドより、はるか昔から立っていました。けれど、そう考えられたことにも、歴史があります。人々は石を見つめ、自分たちに思い描ける作り手を見ていました。魔術師、ローマ人、そしてドルイドです。"
+    },
+    {
+      "id": "P13",
+      "chapter": "C06",
+      "sources": [],
+      "classification": "framing",
+      "visuals": [
+        "S01"
+      ],
+      "text": "すべての物語には、はじまりがあります。作り手が忘れられ、そこに空白ができたとき、物語が始まることもあるのです。"
+    },
+    {
+      "id": "P14",
+      "chapter": "C06",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。"
+    }
+  ]
+}
