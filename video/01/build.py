@@ -58,11 +58,12 @@ def main():
     with ProcessPoolExecutor(4) as x: parts=list(x.map(part,[(c[i],c[i+1],f"{B}part{i}.mp4") for i in range(n)]))
     open(B+"list.txt","w").write("".join(f"file '{p}'\n" for p in parts))
     inp=[];fl=[];lab=[]
-    for name,src,pos,d in T["audio"]:
+    for name,src,pos,d,fo in T["audio"]:
         m=[p for p in glob.glob(D+"/audio/"+name+".*")]
         if not m: print("音なし:",name);continue
         i=len(lab)+2;inp+=["-ss",str(src),"-t",str(d),"-i",m[0]]
-        fl.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-1.5,aresample=48000,afade=t=in:d=0.3,afade=t=out:st={d-1.2}:d=1.2,adelay={int(pos*1000)}:all=1[a{i}]");lab.append(f"[a{i}]")
+        vol="anull" if name[:5] in("showa","reiwa") else "loudnorm=I=-15:TP=-1.5" # 曲は元から約-15LUFSで揃っているので音量を動かさない
+        fl.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,{vol},aresample=48000,afade=t=in:d=0.1,afade=t=out:st={d-fo}:d={fo},adelay={int(pos*1000)}:all=1[a{i}]");lab.append(f"[a{i}]")
     fl.append("[1:a]"+"".join(lab)+f"amix=inputs={len(lab)+1}:normalize=0:duration=first,alimiter=limit=0.89,atrim=start={s},asetpts=PTS-STARTPTS[o]")
     out=B+"ep01.mp4"
     sp.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",B+"list.txt","-f","lavfi","-t",str(e),"-i","anullsrc=r=48000:cl=stereo",*inp,"-filter_complex",";".join(fl),"-map","0:v","-map","[o]","-c:v","copy","-c:a","aac","-b:a","256k","-movflags","+faststart",out],check=True);print(out)

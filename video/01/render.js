@@ -5,7 +5,7 @@ const css=['500','800'].map(w=>`<link rel="stylesheet" href="file://${__dirname}
 const st=`<style>*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;font-family:'Shippori Mincho';font-weight:800;color:#fff}
 .t{position:absolute;left:0;right:0;text-align:center;-webkit-text-stroke:14px #140d12;paint-order:stroke;white-space:pre-line}
 .lyric{bottom:90px;font-size:76px;letter-spacing:.06em}.tell{bottom:84px;font-size:56px;line-height:1.5}
-.place{top:220px;font-size:52px;letter-spacing:.12em}.title{bottom:64px;font-size:116px;letter-spacing:.06em;line-height:1.3}
+.place{top:220px;left:270px;right:auto;text-align:left;font-size:52px;letter-spacing:.12em}.title{bottom:64px;font-size:116px;letter-spacing:.06em;line-height:1.3}
 .card{position:absolute;inset:0;background:#1b1720;padding:90px 130px;text-align:center}.card h2{font-size:64px;margin-bottom:60px}
 .row{display:flex;gap:50px;margin-bottom:34px;align-items:center;font-size:54px}.row>*{flex:1;padding:36px 20px;border-radius:14px}.row b{flex:.62;color:#cfc6b8;font-size:46px}.o{background:#a8683d}.n{background:#2a4b9c}</style>`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1.25});
