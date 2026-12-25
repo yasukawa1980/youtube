@@ -29,12 +29,101 @@
       "title": "So, Where Did It Come From?"
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "id": "X-N01",
+      "title": "Plato, Timaeus 19b–c, 20d–22b, 23c–25d, 26c–e (Burnet)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [T])"
+    },
+    {
+      "id": "X-N02",
+      "title": "Plato, Critias 108e–109a, 113a–117e, 120e–121c (Burnet)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [C])"
+    },
+    {
+      "id": "X-N03",
+      "title": "Plato, Timaeus, trans. Thomas Taylor (1793), p. 451",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [TT])"
+    },
+    {
+      "id": "X-N04",
+      "title": "Plato, Critias, trans. Benjamin Jowett, The Dialogues of Plato III (1892), p. 543",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [J])"
+    },
+    {
+      "id": "X-N05",
+      "title": "Constitution of the Athenians 5 (Solon)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [A])"
+    },
+    {
+      "id": "X-N06",
+      "title": "Strabo, Geography 2.3.6 (Posidonius and the unnamed remark)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [S])"
+    },
+    {
+      "id": "X-N07",
+      "title": "Proclus, In Timaeum I, ed. Diehl, 75.30–76.11 (ancient readings)",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [PR])"
+    },
+    {
+      "id": "X-N08",
+      "title": "Athanasius Kircher, Mundus Subterraneus, 3rd ed., I (1678), p. 82",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [K])"
+    },
+    {
+      "id": "X-N09",
+      "title": "Ignatius Donnelly, Atlantis: The Antediluvian World (1882), I.1, propositions 2–4, 8, pp. 1–2",
+      "kind": "primary_text",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [D1])"
+    },
+    {
+      "id": "X-N10",
+      "title": "Odysseum, French Ministry of Education, Atlantide, l’île engloutie (surviving accounts)",
+      "kind": "secondary_source",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [O])"
+    },
+    {
+      "id": "X-N11",
+      "title": "Christopher Gill, The Truth Behind Atlantis (Liverpool University Press, 2018)",
+      "kind": "secondary_source",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [G])"
+    },
+    {
+      "id": "X-N12",
+      "title": "Minnesota Historical Society, MNopedia, Ignatius Donnelly (1831–1901)",
+      "kind": "secondary_source",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [M])"
+    },
+    {
+      "id": "X-N13",
+      "title": "Woods Hole Oceanographic Institution, retrospective on searches for Atlantis",
+      "kind": "secondary_source",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [W])"
+    },
+    {
+      "id": "X-N14",
+      "title": "San Diego State University, Santorini, Overview and Location (eruption and hypothesis)",
+      "kind": "secondary_source",
+      "status": "Codex 2026-12-25 (research/wom25_原典訳文_20261225.md [TH])"
+    }
+  ],
   "segments": [
     {
       "id": "P01",
       "chapter": "C01",
-      "sources": [],
+      "sources": [
+        "X-N01",
+        "X-N02",
+        "X-N13"
+      ],
       "classification": "framing",
       "visuals": [
         "A01",
@@ -46,7 +135,9 @@
     {
       "id": "P02",
       "chapter": "C01",
-      "sources": [],
+      "sources": [
+        "X-N10"
+      ],
       "classification": "framing",
       "visuals": [
         "A08"
@@ -56,7 +147,12 @@
     {
       "id": "P03",
       "chapter": "C02",
-      "sources": [],
+      "sources": [
+        "X-N01",
+        "X-N02",
+        "X-N05",
+        "X-N10"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A02",
@@ -67,7 +163,10 @@
     {
       "id": "P04",
       "chapter": "C02",
-      "sources": [],
+      "sources": [
+        "X-N01",
+        "X-N02"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A09",
@@ -79,7 +178,10 @@
     {
       "id": "P05",
       "chapter": "C02",
-      "sources": [],
+      "sources": [
+        "X-N01",
+        "X-N03"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "D_card_sides",
@@ -92,7 +194,9 @@
     {
       "id": "P06",
       "chapter": "C03",
-      "sources": [],
+      "sources": [
+        "X-N02"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A20",
@@ -106,7 +210,10 @@
     {
       "id": "P07",
       "chapter": "C03",
-      "sources": [],
+      "sources": [
+        "X-N02",
+        "X-N04"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A22",
@@ -118,7 +225,13 @@
     {
       "id": "P08",
       "chapter": "C04",
-      "sources": [],
+      "sources": [
+        "X-N01",
+        "X-N06",
+        "X-N07",
+        "X-N10",
+        "X-N11"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A26",
@@ -130,7 +243,9 @@
     {
       "id": "P09",
       "chapter": "C04",
-      "sources": [],
+      "sources": [
+        "X-N08"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A01"
@@ -140,7 +255,10 @@
     {
       "id": "P10",
       "chapter": "C04",
-      "sources": [],
+      "sources": [
+        "X-N09",
+        "X-N12"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "D_card_donnelly",
@@ -151,7 +269,10 @@
     {
       "id": "P11",
       "chapter": "C04",
-      "sources": [],
+      "sources": [
+        "X-N13",
+        "X-N14"
+      ],
       "classification": "historical_fact",
       "visuals": [
         "A27",
@@ -162,7 +283,13 @@
     {
       "id": "P12",
       "chapter": "C05",
-      "sources": [],
+      "sources": [
+        "X-N01",
+        "X-N02",
+        "X-N08",
+        "X-N09",
+        "X-N10"
+      ],
       "classification": "summary",
       "visuals": [
         "A16",
@@ -173,7 +300,10 @@
     {
       "id": "P13",
       "chapter": "C05",
-      "sources": [],
+      "sources": [
+        "X-N02",
+        "X-N04"
+      ],
       "classification": "framing",
       "visuals": [
         "A29"
