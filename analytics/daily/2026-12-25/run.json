@@ -1,0 +1,51 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-25",
+  "scheduled_date_jst": "2026-12-25",
+  "collection_date_jst": "2026-12-25",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2026-12-25T12:03:43.543Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-25T12:12:39.851881+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png",
+    "final-channel-selection.txt"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-25",
+  "analysis_tab_ids": [
+    "604616642"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "restoration_screenshot_count": 1,
+  "official_issue_source": "platform-issue.txt",
+  "unresolved_failures": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-24",
+    "gap_days": 1,
+    "note": "12/24の記録と重複する移動窓を比較。7日窓から12/17が外れ12/24が入り、28日窓から11/26が外れ12/24が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは今回未確認。"
+  },
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": [
+    "両チャンネルを取得・照合し、元のWhispersへの復元を確認。",
+    "IROの48時間は低水準で1→5回。Whispersは137→119回。登録現在数12・74は同じで新たな対応判断は不要。",
+    "Whispersの長尺38.0→42.8時間、関連30.5→35.0時間は既報の時間増加の続き。改善候補2件を維持し、変更なし。",
+    "公式告知は解決済みのまま、地域制限通知も同文。小春日和7日—はnullで保持し、取得失敗や0と扱わない。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "existing_recommendations_updated_count": 0,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
