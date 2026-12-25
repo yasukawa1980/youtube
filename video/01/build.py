@@ -5,7 +5,8 @@ from concurrent.futures import ProcessPoolExecutor
 D=os.path.dirname(os.path.abspath(__file__));B=D+"/build/";T=json.load(open(D+"/timeline.json"));FPS=T["fps"];W,H=1920,1080
 cv2.setNumThreads(1)
 rng=np.random.default_rng(1)
-GR=[cv2.resize(rng.normal(0,9,(H//2+20,W//2+20)).astype(np.float32),(W,H)) for _ in range(6)]
+GN=5 if glob.glob(D+"/絵_差し替え/*.png") else 9 # 描き込んだ絵では昭和の粒子を弱める
+GR=[cv2.resize(rng.normal(0,GN,(H//2+20,W//2+20)).astype(np.float32),(W,H)) for _ in range(6)]
 GR=[cv2.merge([np.clip(g,-40,40).astype(np.int16)]*3) for g in GR]
 yy,xx=np.mgrid[0:H,0:W];VG=(1-.42*np.clip(np.hypot((xx-W/2)/(W/2),(yy-H/2)/(H/2))-.45,0,1)); VG=cv2.merge([VG.astype(np.float32)]*3)
 SEP=np.array([[.62,.22,.08],[.12,.74,.14],[.10,.26,.72]],np.float32) # BGR
