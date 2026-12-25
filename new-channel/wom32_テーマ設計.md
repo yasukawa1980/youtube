@@ -1,6 +1,6 @@
-# Quiet Origins 第32話「忍者は、本当に黒装束だったのか」：テーマ設計と台本 v01（2026-12-26 Claude）
+# Quiet Origins 第32話「忍者は、本当に黒装束だったのか」：テーマ設計と台本 v02（2026-12-26 Claude）
 
-管理ID：`wom32`。状態：**題材と公開日は本人が選択（2026-12-26）。台本v01は照合前。** 照合は七福神と並んで重い。
+管理ID：`wom32`。状態：**題材と公開日は本人が選択（2026-12-26）。台本v02とサムネは本人の了承待ち。** Codexの[原典照合](research/wom32_原典訳文_20261226.md)と[素材候補](wom32_素材候補_20261226.md)を反映済み。下調べの表は照合前の記録なので、食い違うときは原典照合を正とする。v01は0f015801に残っている。
 
 - 題（案）：*Did Ninja Really Wear Black?*／忍者は、本当に黒装束だったのか
 - 公開案：**1/8（金）10:00**。予約前にStudioで照合する。
@@ -8,10 +8,10 @@
 
 ## 狙い
 
-1. 忍びの仕事は記録にある（1638年の原城など）。だが服装の記録は少ない。
-2. 江戸時代の忍術書は、目立たない色と変装をすすめる。
-3. 黒装束の絵は江戸の本や版画に出る。北斎の1817年の図が代表。
-4. 歌舞伎の黒衣から来たという説は有力だが、**説**として扱う。
+1. 忍びの仕事は記録にある（1638年の原城）。だが、その箇所に服の色は書かれていない。
+2. 江戸時代の忍術書は**黒を否定していない**。『万川集海』はひそかな夜討ちに黒、『正忍記』は世間に多い色のひとつとして黒を挙げる。大事にしているのは「人に紛れること」。
+3. 黒装束の絵は江戸の本に出る。北斎の図は1817年初刊の『北斎漫画』六編。最初の絵がどれかは分からない。
+4. 十八世紀の半ばごろ、歌舞伎に黒装束の忍びが出る。黒衣から来たかどうかは、可能性にとどまる。
 
 ## 下調べと残る照合
 
@@ -27,72 +27,82 @@
 
 **言い切らない**：「黒い服は一度も着なかった」とは言えない。「歌舞伎が作った」も説。手裏剣には触れない。
 
-**読み**：ninja、shinobi（shee-NOH-bee）、Koka（KOH-kah）、Bansenshukai（bahn-SEN-shoo-kye）、Shoninki（SHOH-neen-kee）、Hokusai（HOH-koo-sigh）、kuroko（koo-ROH-koh）。日本語は忍び、甲賀（こうか）、万川集海（ばんせんしゅうかい）、正忍記（しょうにんき）、黒衣（くろご）、虚無僧（こむそう）。
+**読み**：ninja、shinobi（shee-NOH-bee）、Koka（KOH-kah）、Bansenshukai（bahn-SEN-shoo-kye）、Shoninki（SHOH-neen-kee）、Hokusai（HOH-koo-sigh）、kurogo（koo-ROH-goh）。日本語は忍び、甲賀（こうか）、万川集海（ばんせんしゅうかい）、正忍記（しょうにんき）、黒衣（くろご）、虚無僧（こむそう）。
 
-## 台本（英語・メイン）v01
+## v02 の直し（照合の反映）
 
-**P01** Close your eyes, and picture a ninja. Black hood. Black clothes. A shadow on a castle wall. Almost everyone sees the same figure. But if a spy is dressed so that everyone knows he is a spy, something has gone wrong. So where did the black costume come from?
+- **結論を変更**：「忍術書は黒をすすめない」は誤り。二冊とも黒を挙げているので、「黒もあった。ただし、いくつもの色のひとつ」に
+- P03・P04：松平輝綱の日記の内容に合わせ、見つかって追われ、旗を取って出たところまで。測量の報告は別の伝えなので外す
+- P05：『万川集海』は、ひそかに討つ夜の黒。P06：七つ目は「いつもの自分の姿」
+- P07：「月夜に黒は目立つ」は忍術書の原文が見つからず削除。色の理由は「世の中に多いから」
+- P08：1817年は『北斎漫画』六編の初刊年。最初の絵とは言わない
+- P09：読みは kurogo（くろご）。P10：黒衣が刀を抜く逸話は出どころ不明なので削除
+- 語りの引きを残すため、照合資料の修正案の言い回しはClaudeが変えた。史実の範囲は照合結果に合わせた
 
-**P02** Let's call four witnesses. A war record. A secret manual. A picture. And a theater.
+## 台本（英語・メイン）v02
+
+**P01** Close your eyes, and picture a ninja. A black hood. Black clothes. A shadow on a castle wall. But if a spy is dressed so that everyone knows he is a spy, something has gone wrong. So where did the black costume come from?
+
+**P02** Let's call four witnesses. A war record. The secret manuals. A picture. And a theater.
 
 （ここでオープニング）
 
-**P03** First, the war record. The people we call ninja were real. In their own time, a common word was shinobi, from a verb that means to hide, or to go unseen. In 1638, during the siege of Hara Castle in western Japan, men from Koka were sent to creep up to the walls at night, and report what they found.
+**P03** First, the war record. The people we call ninja were real. One old name for them was shinobi. In 1638, during the siege of Hara Castle in Kyushu, a man on the attacking side kept a diary. It tells of men who had come from Koka. Night after night, they crept up to the castle. And one night, they got inside.
 
-**P04** Records like this tell us about the work. Scouting. Slipping inside. Setting fires. Carrying news. What they rarely tell us is what anyone wore. A good night's work left few witnesses.
+**P04** They were discovered, and chased. On the way out, they took a flag from beside the wall, and escaped. It could be a scene from a film. But the diary leaves out the one thing we want to know. It doesn't say what they were wearing.
 
-**P05** So we call the second witness. In 1676, a large collection of ninja teachings was put together. It is called the Bansenshukai, ten thousand rivers flowing into the sea. By then, Japan was mostly at peace, and old knowledge was being written down. For clothing, it favors colors that ordinary people wore. Dark blue, for example. If everyone wears it, no one remembers it.
+**P05** So we call the second witness. The secret manuals. In 1676, a large collection of shinobi teachings was put together. It is called the Bansenshukai, ten thousand rivers flowing into the sea. One volume gives advice for a night raid. Don't wear a white robe on top. And if the attack must be quiet, black is a good choice. So there it is. Black. But for one kind of night.
 
-**P06** Another manual, the Shoninki, goes further. It lists seven disguises. A wandering monk with a flute. A priest. A mountain ascetic. A merchant. A street performer. An actor. And an ordinary person. This is the opposite of a uniform. The best costume was somebody else's.
+**P06** Another manual, the Shoninki, was written a few years later. It lists seven ways to go out. As a wandering monk with a flute. A Buddhist priest. A mountain ascetic. A merchant. A street performer. An actor. And the seventh? As your ordinary self. This is the opposite of a uniform.
 
-**P07** And black itself has a problem. Night is rarely completely black. Under the moon, a solid black shape can stand out against a wall. Researchers in Japan point instead to dark blue, or to a brown dyed with persimmon juice. Colors that a farmer might already own.
+**P07** The same book names some useful colors. Brown. Persimmon. Black. And dark blue. Why these? Not because they vanish in the dark. The reason it gives is that the world is full of them. In a crowd, nobody looks twice. So black was on the list. But as an ordinary color, not a secret one.
 
-**P08** Now, the third witness. In 1817, the artist Hokusai drew a man climbing a rope. He is wrapped in black from head to foot. Only his eyes can be seen. It looks completely modern. This is the ninja we know. But Hokusai drew it about two hundred years after the age of warring castles. He was drawing a story, not a memory.
+**P08** Now, the third witness. A picture. In 1817, a new volume of Hokusai's sketches was published. In one corner, a figure in black clings to a rope. A hood hides most of the face. It could almost come from a modern comic. This is the ninja we know. But by then, the age of warring castles had been over for about two hundred years.
 
-**P09** So where did artists learn to see him that way? That brings us to the last witness. The kabuki theater. On the kabuki stage, helpers move among the actors, handing over props, and changing costumes. They are called kuroko. They dress in black, with their faces covered. And the audience agrees not to see them.
+**P09** So where had people seen a figure like that? One answer brings us to the last witness. The kabuki theater. On the kabuki stage, some of the helpers dress in black, with hoods over their faces. They hand over props, and help with costumes. They are called kurogo. And the audience agrees not to see them.
 
-**P10** Now imagine this. One of those figures in black, someone you have agreed not to see, suddenly draws a sword. According to one theory, this is how the stage ninja was born. Black did not mean night. It meant invisible. It is a beautiful idea. But the exact play, and the exact day, have not been found.
+**P10** By the middle of the eighteenth century, spies dressed in black were appearing on the kabuki stage, too. Did they borrow their black from the kurogo? Perhaps. No one has proved it. But think of the difference. One black costume says, please don't look at me. The other says, look, there is the spy.
 
-**P11** From there, the figure spread. Into popular novels, and color prints. In the twentieth century, into films, and then around the world. A disguise meant for no one had become a costume that everyone could recognize.
+**P11** From there, we can follow the ninja into popular novels, and color prints. In the twentieth century, into films, and around the world. A person who was meant to go unnoticed had become someone everyone could recognize.
 
-**P12** So, did ninja really wear black? On some dark night, someone may have. But the manuals advise something quieter. Look like a farmer. Look like a monk. Look like nobody at all. The black suit belongs, above all, to the storytellers.
+**P12** So, did ninja really wear black? Sometimes, perhaps. The manuals allow it. But they care more about blending in. Look like a monk. Look like a merchant. Look like yourself. Black was one choice among many. In our stories, it became the only one we remember.
 
-**P13** Every story has an origin. This one was hiding in plain sight, at the edge of the stage. And perhaps the real ones passed by, and we never noticed.
+**P13** Every story has an origin. This one is still partly in the dark. And perhaps a real shinobi walked right past, in everyday clothes, and no one noticed.
 
 **P14** This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching.
 
-## 台本（日本語）v01
+## 台本（日本語）v02
 
-**P01** 目を閉じて、忍者を思い浮かべてみてください。黒い頭巾に、黒い装束。城の壁に張りつく影。たいていの人が、同じ姿を思い描きます。けれど、誰が見ても忍びだと分かる格好では、忍びの仕事になりません。あの黒装束は、どこから来たのでしょうか。
+**P01** 目を閉じて、忍者を思い浮かべてみてください。黒い頭巾に、黒い装束。城の壁に張りつく影。けれど、誰が見ても忍びだと分かる格好では、忍びの仕事になりません。あの黒装束は、どこから来たのでしょうか。
 
 **P02** 四人の証人を呼んでみましょう。戦の記録。秘伝の書。一枚の絵。そして、芝居小屋です。
 
 （ここでオープニング）
 
-**P03** まずは、戦の記録です。わたしたちが忍者と呼ぶ人々は、実際にいました。当時は、忍びという呼び名がよく使われました。隠れる、人に知られずに動く、という言葉からです。1638年、九州の原城が包囲されたとき、甲賀の者たちが夜の城壁に近づき、中の様子を調べて報告しました。
+**P03** まずは、戦の記録です。わたしたちが忍者と呼ぶ人々は、実際にいました。古い呼び名のひとつが、忍びです。1638年、九州の原城が包囲されたとき、攻める側にいた松平輝綱が、日記を残しました。甲賀から来た者たちが、夜ごと城に忍び寄ります。そしてある晩、城の中に入ったのです。
 
-**P04** こうした記録から、仕事の中身は分かります。様子を探る。忍び込む。火をつける。知らせを運ぶ。けれど、何を着ていたのかは、めったに書かれていません。うまくいった夜ほど、見た人は少ないのです。
+**P04** けれど見つかって、追われます。塀のそばの旗を取り、城の外へ逃げました。まるで、映画の一場面です。ところが、いちばん知りたいことが書かれていません。何を着ていたのか、日記のこのくだりは、何も言わないのです。
 
-**P05** そこで、二人目の証人です。1676年、忍びの教えを集めた、大きな書物がまとめられました。『万川集海』。よろずの川が、海に集まるという名です。世の中はすでに穏やかになり、古い知恵が書きとめられていました。服については、ふつうの人が着る色をすすめています。たとえば、紺色。誰もが着ている色なら、誰の記憶にも残りません。
+**P05** そこで、二人目の証人です。秘伝の書。1676年、忍びの教えを集めた、大きな書物がまとめられました。『万川集海』。よろずの川が、海に集まるという名です。その一巻に、夜討ちの支度が書かれています。上に白い小袖は着ないこと。ひそかに討つときは、黒がよい。黒は、ありました。ただし、ある決まった夜のための黒です。
 
-**P06** 『正忍記』という書物は、さらに具体的です。七つの変装を挙げています。尺八を吹く虚無僧。僧侶。山伏。商人。大道芸人。役者。そして、ふつうの人。そろいの装束とは、正反対です。いちばんよい衣装は、ほかの誰かの服でした。
+**P06** 数年後に書かれた『正忍記』には、七つの姿が出てきます。虚無僧。僧侶。山伏。商人。旅の芸人。猿楽の役者。では、七つ目は何でしょう。いつもの、自分の姿です。そろいの装束とは、正反対でした。
 
-**P07** それに、黒には困ったところがあります。夜は、めったに真っ黒にはなりません。月の光の下では、黒い影がかえって浮かび上がることがあるのです。日本の研究者が挙げるのは、紺や、柿の渋で染めた茶色です。農家の人が、ふだんから持っていそうな色でした。
+**P07** 同じ書物は、役に立つ色も挙げています。茶色。柿色。黒。そして、紺。なぜ、この色なのでしょう。闇に消えるから、ではありません。世の中によくある色だから、人に紛れる。それが理由です。黒は、たしかに入っていました。けれど、秘密の色ではなく、ありふれた色としてです。
 
-**P08** さて、三人目の証人です。1817年、北斎が、縄をのぼる男を描きました。頭から足まで黒ずくめで、見えるのは目だけ。今の漫画に出てきても、おかしくありません。わたしたちの知る忍者です。けれど、戦国の世からは、およそ二百年がたっていました。北斎が描いたのは、思い出ではなく、物語でした。
+**P08** さて、三人目の証人は、一枚の絵です。1817年、『北斎漫画』の新しい一冊が刊行されました。その片隅で、黒い装束の人が、縄に取りついています。頭巾が、顔をほとんど隠しています。今の漫画に出てきても、おかしくありません。わたしたちの知る忍者です。けれど、戦国の世が終わってから、およそ二百年がたっていました。
 
-**P09** では、絵師たちは、どこでこの姿を覚えたのでしょう。ここで、最後の証人が登場します。歌舞伎です。舞台には、役者のあいだを動いて、小道具を渡したり、衣装を替えたりする人がいます。黒衣です。黒い着物で、顔も隠しています。そして客は、見えないものとして扱う約束になっています。
+**P09** 人々は、こんな姿をどこで見ていたのでしょう。ここで、最後の証人が登場します。歌舞伎です。舞台には、黒い着物に頭巾で顔を隠し、小道具を渡したり、衣装替えを手伝ったりする人がいます。黒衣です。そして客は、見えないものとして扱う約束になっています。
 
-**P10** 想像してみてください。見えないはずの黒い人影が、突然、刀を抜く。舞台の忍者は、こうして生まれたという説があります。黒は、夜の色ではなく、見えないというしるしだったのです。美しい考えです。けれど、どの芝居の、いつのことだったのかは、見つかっていません。
+**P10** 十八世紀の半ばごろには、黒装束の忍びも、歌舞伎の舞台に立っていました。あの黒は、黒衣から借りたものなのでしょうか。そうかもしれません。証明した人は、いません。けれど、違いを考えてみてください。片方の黒は、見ないでください、と言っています。もう片方の黒は、ほら、忍びがいますよ、と言っているのです。
 
-**P11** そこから、この姿は広がっていきます。読みものや、色あざやかな版画へ。二十世紀には映画へ、そして世界へ。誰にも気づかれないための姿が、誰もが知っている衣装になりました。
+**P11** そのあと忍者は、読みものや、色あざやかな版画にも登場します。二十世紀には映画へ、そして世界へ。誰にも気づかれないはずの人が、誰もが知っている姿になりました。
 
-**P12** では、忍者は本当に黒装束だったのでしょうか。どこかの暗い夜に、着た人はいたかもしれません。けれど忍びの書物がすすめるのは、もっと静かなやり方です。農民のように。僧のように。誰でもない人のように。あの黒装束は、何よりも、物語を語る人たちのものでした。
+**P12** では、忍者は本当に黒装束だったのでしょうか。着ることも、あったかもしれません。忍びの書物にも、黒は出てきます。けれど大切にしていたのは、人に紛れることでした。僧のように。商人のように。いつもの自分のように。黒は、いくつもある色のひとつ。物語の中で、それだけが心に残ったのです。
 
-**P13** すべての物語には、はじまりがあります。この物語は、舞台の端の、見えているのに見えない場所に隠れていました。本物の忍びは、すぐそばを通り過ぎていたのかもしれません。
+**P13** すべての物語には、はじまりがあります。この物語のはじまりは、まだ半分、闇の中です。ふだん着の忍びが、すぐそばを通り過ぎても、きっと誰も気づかなかったのでしょう。
 
 **P14** この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。
 
 ## 尺
 
-英語 638語、日本語 1577字。第19話の実測（710語で317秒）の速さなら、英語版は約285秒の見込み。
+英語 674語、日本語 1590字。第19話の実測（710語で317秒）の速さなら、英語版は約301秒の見込み。

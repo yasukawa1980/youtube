@@ -1,6 +1,6 @@
-# Quiet Origins 第30話「七福神は、なぜこの七人なのか」：テーマ設計と台本 v01（2026-12-26 Claude）
+# Quiet Origins 第30話「七福神は、なぜこの七人なのか」：テーマ設計と台本 v02（2026-12-26 Claude）
 
-管理ID：`wom30`。状態：**題材と公開日は本人が選択（2026-12-26）。台本v01は照合前。** 下調べは二次資料が中心なので、合っている前提で進めない。
+管理ID：`wom30`。状態：**題材と公開日は本人が選択（2026-12-26）。台本v02とサムネは本人の了承待ち。** Codexの[原典照合](research/wom30_原典訳文_20261226.md)と[素材候補](wom30_素材候補_20261226.md)を反映済み。下調べの表は照合前の記録なので、食い違うときは原典照合を正とする。v01は0f015801に残っている。
 
 - 題（案）：*Why These Seven? Japan's Lucky Gods*／七福神は、なぜこの七人なのか
 - 公開案：**1/6（水）10:00**（松の内）。予約前にStudioで照合する。
@@ -10,7 +10,7 @@
 
 1. 七人の出身はばらばら。インドにさかのぼる神が三、中国の人物・神が三、日本の神が一。
 2. 顔ぶれは初めから決まっていたわけではない。1717年の辞書には、寿老人の代わりに猩々がいる。
-3. 入れ替わりの理由は、福禄寿と寿老人がどちらも同じ星の化身とされたこと。
+3. 理由の手がかりは、福禄寿と寿老人が同じ星の二つの姿とされたこと。ただし、辞書が猩々を選んだ理由そのものは分からない。
 4. なぜ七か。仏典の句と竹林の七賢の二つの説があり、決められない。
 
 ## 下調べと残る照合
@@ -30,70 +30,81 @@
 
 **読み**：Ebisu（eh-BEE-soo）、Daikokuten、Bishamonten、Benzaiten、Hotei（HOH-tay）、Fukurokuju（foo-koo-ROH-koo-joo）、Jurojin（joo-ROH-jeen）、Shojo（SHOH-joh）。日本語は猩々（しょうじょう）、寿老人（じゅろうじん）、福禄寿（ふくろくじゅ）、大黒天、毘沙門天、弁財天、獏（ばく）。
 
-## 台本（英語・メイン）v01
+## v02 の直し（照合の反映）
 
-**P01** A ship is coming in, loaded with treasure. On board are seven smiling passengers. In Japan, they are called the Seven Lucky Gods, and at New Year they seem to be everywhere. But look at the group again. A warrior. A musician. A monk with a sack. They don't look like a family. So how did these seven end up in the same boat?
+- P04：「いちばん変わった」を削除。怒りの姿は「一部の古い絵」とする
+- P07：成立は「室町時代とされる」。狂言は二神が婿の座を争う『夷毘沙門』の例にし、七人がそろう絵は江戸時代とする
+- P08：『仁王経』は古い漢訳の句と特定。七賢は「手本になったのかもしれない」まで
+- P09：1717年の辞書は原本画像で確認済み。猩々の姿と酒は能の説明として分ける
+- P10：**辞書が猩々を選んだ理由は不明**と明言。同じ星の話と吉祥天は、別の本『日本七福神伝』の例にする
+- P11：獏の字の帆は、江戸の市販の絵ではなく宮中の絵の伝えとして分ける
+- P12・P13：「役者や版元が集めた」「みな海から来た」を削除
+- 語りの引きを残すため、照合資料の修正案の言い回しはClaudeが変えた。史実の範囲は照合結果に合わせた
+
+## 台本（英語・メイン）v02
+
+**P01** A ship is coming in, loaded with treasure. On deck are seven passengers. In Japan, they are called the Seven Lucky Gods, and at New Year they seem to be everywhere. But look at the group again. A warrior. A musician. A monk with a sack. They don't look like a family. So how did these seven end up in the same boat?
 
 **P02** Let's go aboard, and check the passenger list. Where did each of them come from? And was everyone always on it?
 
 （ここでオープニング）
 
-**P03** Three of them began their journey in India. Benzaiten, with her lute, goes back to Sarasvati, a goddess of flowing water, music, and learning. Bishamonten, in armor, was a guardian of the north. They came east with Buddhism, by way of China, and changed as they traveled.
+**P03** Three of them have roots in India. Benzaiten, with her lute, goes back to Sarasvati, a goddess of water, music, and learning. Bishamonten, in armor, is a guardian of the north. As Buddhism spread east across Asia, their images changed along the way.
 
-**P04** The third changed the most. Daikokuten's name means the Great Black One. It translates Mahakala, a fierce protector, with an angry face. In Japan, he met a native god, Okuninushi. Part of that name can be read with the same sound, Daikoku. Over time, the fierce guardian became a smiling man with a mallet, standing on bales of rice.
+**P04** The third is Daikokuten. His name means the Great Black One. It translates Mahakala, and some old images show a fierce protector, with an angry face. In Japan, he was linked to a native god, Okuninushi. Part of that name can also be read Daikoku. Today, most people know him as a smiling man with a mallet, standing on bales of rice.
 
-**P05** The next three are from China. Hotei is the one with the round belly. He is said to have been a real monk, who wandered the roads about eleven hundred years ago with everything he owned in a cloth sack. Fukurokuju has a very tall head. Jurojin is an old man, often with a deer. Remember those two. We will come back to them.
+**P05** The next three are from China. Hotei is the one with the round belly. He is said to have been a real monk, about eleven hundred years ago, who walked around town with his belongings in a cloth sack. Fukurokuju has a very tall head. Jurojin is an old man, often with a deer. Remember those two. We will come back to them.
 
-**P06** That leaves one. Ebisu, with his fishing rod, and a red sea bream under his arm. He is usually counted as the only one born in Japan. In fishing villages, the name Ebisu was also given to things that drifted in from the sea. Good fortune, arriving on the tide.
+**P06** That leaves one. Ebisu, with his fishing rod and a sea bream. He is usually counted as the only one from Japan. In some fishing villages, even a stone washed up on the shore could be called Ebisu. A little good fortune, arriving on the tide.
 
-**P07** So, three from India, three from China, and one from Japan. By about the fifteenth or sixteenth century, they were being brought together. Lucky gods walked onto the stage, in short comic plays. And painters began to seat them side by side.
+**P07** So, three from India, three from China, and one from Japan. The group is usually traced to the Muromachi period, between the fourteenth and sixteenth centuries. Lucky gods also turn up in short comic plays. In one, Ebisu and Bishamonten compete for the same bride. And later, in paintings of the Edo period, all seven appear together.
 
-**P08** But why seven? One explanation points to a Buddhist text. It promises that seven misfortunes will vanish, and seven fortunes will arise. Another points to a favorite subject of painters, the Seven Sages of the Bamboo Grove. Seven wise men from China, exchanged for seven lucky ones. No single answer has been proven.
+**P08** But why seven? One explanation points to a Buddhist text, the Sutra of the Benevolent Kings. An old Chinese translation promises that seven troubles will vanish, and seven blessings will arise. Another points to a favorite subject of painters, the Seven Sages of the Bamboo Grove. Perhaps seven wise men were the model for seven lucky ones. Neither has been proven.
 
-**P09** And the list was not fixed. Open a Japanese dictionary printed in 1717. Under the seven gods of fortune, one familiar name is missing. Jurojin, the old man with the deer, is not there. In his seat is someone else. A shojo, a red-haired spirit from the sea, who loves to drink sake.
+**P09** And the list was not always the same. Open a Japanese dictionary printed in 1717. Under the Seven Lucky Gods, one familiar name is missing. Jurojin, the old man with the deer, is not there. The last name on the list is someone else. A shojo. In Noh theater, that is a red-haired spirit from the sea, who loves to drink sake.
 
-**P10** Why would anyone lose a seat? Remember the two old men. Fukurokuju and Jurojin were both linked to the same star, the Old Man of the South Pole, a sign of long life. In other words, one star may have been holding two tickets. So some writers offered the place to another. The shojo was one. A goddess of beauty and fortune, Kichijoten, was another.
+**P10** Why a shojo? The dictionary doesn't say. But remember the two old men. Another old book explains that Fukurokuju and Jurojin are two pictures of one being, a star called the Old Man of the South Pole. It was a sign of long life. One star, holding two tickets. So that book counts him only once, and its list includes Kichijoten, a goddess of fortune.
 
-**P11** In the end, the two old men both stayed. And in the city of Edo, the ship itself became a custom. On the second night of the new year, people placed a picture of it under their pillow, hoping for a good first dream. Some prints added one more helper. On the sail, they wrote the name of the baku, a creature said to eat bad dreams.
+**P11** Today, the two old men usually sail together. And in the city of Edo, the ship itself became part of the new year. On the second night, some people slept with a picture of it under their pillow, hoping for a lucky dream. At the imperial court, it is said, the sail carried one more helper. The character for the baku, a creature said to eat bad dreams.
 
-**P12** So, why these seven? Not because one old book chose them. They came from three lands, by different roads, and they were gathered by actors, painters, printers, and the people who hoped for a better year. For a while, even the guest list was open to discussion.
+**P12** So, why these seven? We can't point to one book that chose them. Their stories lead back to three lands, by different roads. We meet them on the stage, in paintings, and in prints for the new year. And the old lists remind us that the passengers were not always the same.
 
-**P13** Every story has an origin. This one has seven of them, and they all arrived by sea. May your first dream be a good one.
+**P13** Every story has an origin. This one has seven of them, all in one boat. May your first dream be a good one.
 
 **P14** This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching.
 
-## 台本（日本語）v01
+## 台本（日本語）v02
 
-**P01** 宝を積んだ船が、やって来ます。乗っているのは、にこやかな七人。七福神です。お正月には、あちこちで姿を見かけます。けれど、もう一度よく見てみましょう。鎧の武将。琵琶を弾く女神。袋をかついだ僧。とても、家族には見えません。この七人は、どうして同じ船に乗ることになったのでしょうか。
+**P01** 宝を積んだ船が、やって来ます。乗っているのは、七人。七福神です。お正月には、あちこちで姿を見かけます。けれど、もう一度よく見てみましょう。鎧の武将。琵琶を弾く女神。袋をかついだ僧。とても、家族には見えません。この七人は、どうして同じ船に乗ることになったのでしょうか。
 
-**P02** 船に上がって、乗客の名簿を確かめてみましょう。それぞれ、どこから来たのか。そして、顔ぶれは、はじめから同じだったのか。
+**P02** 船に上がって、乗客の名簿を確かめてみましょう。それぞれ、どこから来たのか。そして、顔ぶれは、いつも同じだったのか。
 
 （ここでオープニング）
 
-**P03** 三人の旅は、インドから始まりました。琵琶を持つ弁財天は、もとをたどるとサラスヴァティー。水の流れと、音楽と、学びの女神です。鎧姿の毘沙門天は、北の方角を守る神でした。仏教とともに中国を通り、東へ旅するうちに、姿も変わっていきました。
+**P03** 三人のルーツは、インドにあります。琵琶を持つ弁財天は、もとをたどるとサラスヴァティー。水と、音楽と、学びの女神です。鎧姿の毘沙門天は、北の方角を守る神。仏教がアジアを東へ伝わるなかで、その姿も変わっていきました。
 
-**P04** いちばん大きく変わったのが、大黒天です。大いなる黒いもの、という名は、マハーカーラを訳したもの。怒りの顔をした、恐ろしい守り神でした。日本では、大国主の神と出会います。大国という字は、だいこくとも読めます。やがて恐ろしい守り神は、打ち出の小槌を持って米俵に乗る、笑顔の神になりました。
+**P04** 三人目は、大黒天です。大いなる黒いもの、という名は、マハーカーラを訳したもの。古い絵には、怒りの顔をした、恐ろしい守り神の姿もあります。日本では、大国主の神と結びつきました。大国という字は、だいこくとも読めるからです。いまおなじみなのは、打ち出の小槌を持って米俵に乗る、笑顔の神です。
 
-**P05** 次の三人は、中国からです。おなかの丸い布袋は、実在の僧だったと伝えられています。およそ千百年前、持ち物をすべて布の袋に入れて、町を歩いたといいます。頭の長い福禄寿。鹿を連れた老人、寿老人。この二人のことは、覚えておいてください。あとで、もう一度出てきます。
+**P05** 次の三人は、中国からです。おなかの丸い布袋は、実在の僧だったと伝えられています。およそ千百年前、身の回りの物を布の袋に入れて、町を歩いたといいます。頭の長い福禄寿。鹿を連れた老人、寿老人。この二人のことは、覚えておいてください。あとで、もう一度出てきます。
 
-**P06** 残るは、ひとり。釣り竿と、赤い鯛を抱えた恵比寿です。七人のうち、ただひとり日本生まれとされています。漁村では、海から流れ着いたものも、えびすと呼びました。福は、潮に乗ってやって来たのです。
+**P06** 残るは、ひとり。釣り竿と鯛を持った、恵比寿です。七人のうち、ただひとり日本生まれとされています。漁村によっては、浜に流れ着いた石まで、えびすと呼ぶことがありました。福は、潮に乗ってやって来たのです。
 
-**P07** インドから三人、中国から三人、日本からひとり。十五世紀から十六世紀ごろには、この神々が集められるようになります。狂言の舞台には、福の神たちが登場しました。絵師たちも、神々を並べて描きはじめます。
+**P07** インドから三人、中国から三人、日本からひとり。この顔合わせは、室町時代に始まったとされています。狂言の舞台にも、福の神は登場します。ある曲では、恵比寿と毘沙門が、同じ家の婿の座を争います。やがて江戸時代の絵には、七人がそろって描かれました。
 
-**P08** では、なぜ七人なのでしょう。ひとつの説は、仏教の経典に手がかりを求めます。七つの難が消え、七つの福が生まれる、という言葉です。もうひとつの説は、絵の題材に注目します。竹林の七賢。中国の七人の賢者を、七人の福の神に置きかえたというのです。どちらが正しいのか、決め手はありません。
+**P08** では、なぜ七人なのでしょう。ひとつの説は、『仁王経』という仏教の経典に手がかりを求めます。古い漢訳に、七つの難が消え、七つの福が生まれる、とあるのです。もうひとつの説は、絵の題材に注目します。竹林の七賢。中国の七人の賢者が、手本になったのかもしれません。どちらも、決め手はありません。
 
-**P09** しかも、名簿は決まっていませんでした。1717年に刊行された、日本の辞書を開いてみましょう。七福神の項に、見慣れた名前がひとつありません。鹿を連れた、寿老人です。その席には、別の者が座っています。猩々。赤い髪をした、酒の好きな海の精です。
+**P09** しかも、名簿はいつも同じではありませんでした。1717年に刊行された、日本の辞書を開いてみましょう。七福神の項に、見慣れた名前がひとつありません。鹿を連れた、寿老人です。最後に書かれているのは、別の名前。猩々です。能の舞台では、赤い髪をした、酒の好きな海の精として登場します。
 
-**P10** なぜ、席を失うことになったのでしょう。二人の老人を思い出してください。福禄寿と寿老人は、どちらも同じ星と結びつけられていました。長寿のしるし、南極老人星です。ひとつの星が、切符を二枚持っていたようなもの。そこで、席を別の者にゆずる書き手が現れました。猩々のほかに、美と福の女神、吉祥天の名も挙がっています。
+**P10** なぜ、猩々なのか。辞書は、理由を書いていません。けれど、二人の老人を思い出してください。別の古い本は、福禄寿と寿老人を、同じひとつの星を描いた二枚の絵だと説明します。長寿のしるし、南極老人星です。ひとつの星が、切符を二枚持っていたようなもの。その本では老人をひとりと数え、福の女神、吉祥天が名簿に入っています。
 
-**P11** 結局、二人の老人は、どちらも船に残りました。そして江戸の町では、この船が正月の習わしになります。正月二日の夜、宝船の絵を枕の下に敷いて、よい初夢を願ったのです。帆に、獏という字を書いた絵もありました。悪い夢を食べるという、生きものの名です。
+**P11** いまの宝船には、たいてい二人とも乗っています。そして江戸の町では、この船が正月の習わしになりました。正月二日の夜、宝船の絵を枕の下に敷いて、よい初夢を願ったのです。宮中の絵には、帆に獏という字が書かれていた、とも伝わります。悪い夢を食べるという、生きものの名です。
 
-**P12** では、なぜこの七人なのでしょうか。一冊の古い書物が、選んだのではありません。三つの国から、別々の道を通ってやって来ました。集めたのは、役者と、絵師と、版元と、よい年を願う人々です。名簿には、しばらくのあいだ、相談の余地がありました。
+**P12** では、なぜこの七人なのでしょうか。この本が選んだ、と言える一冊は、見つかっていません。由来をたどると、三つの国へ、別々の道が続いています。わたしたちが出会うのは、舞台の上や、絵の中や、正月の刷り物です。そして古い名簿は、乗客がいつも同じではなかったことを、教えてくれます。
 
-**P13** すべての物語には、はじまりがあります。この物語には、七つありました。そしてみな、同じ船に乗っています。どうぞ、よい初夢を。
+**P13** すべての物語には、はじまりがあります。この物語には、七つありました。それがみな、ひとつの船に乗っています。どうぞ、よい初夢を。
 
 **P14** この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。
 
 ## 尺
 
-英語 704語、日本語 1609字。第19話の実測（710語で317秒）の速さなら、英語版は約314秒の見込み。
+英語 733語、日本語 1679字。第19話の実測（710語で317秒）の速さなら、英語版は約327秒の見込み。
