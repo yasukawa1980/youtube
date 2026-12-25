@@ -3,9 +3,6 @@ import json,os
 shots=[];text=[]
 def shot(a,b,img,look,fx=None): shots.append(dict(start=a,end=b,img=img,look=look,fx=fx))
 def t(a,b,s,style="lyric"): text.append(dict(start=a,end=b,text=s,style=style))
-def run(a,b,imgs,look,fx=None):
-    d=(b-a)/len(imgs)
-    for i,m in enumerate(imgs): shot(a+i*d,a+(i+1)*d,m,look,fx)
 F=["二番線の約束 もう古びても","時刻表の春は 破れないまま","泣いてなんかいません 嘘をつきました","汽車よ一度 遅れておいで","あの人乗せて 遅れておいで"]
 V1=["売店の灯り ひとつ残して","釣り銭かぞえる 指がかじかむ","あなたにあげた 青いみかんは","どこの町まで 香ったかしら","ベルが鳴るたび 髪をなおして","知らない人に 頭をさげる"]
 V2=["編みかけの袖 片方だけで","季節がひとつ 先に着いたわ","あなたの訛り まねてみたなら","ガラスに映る わたしが笑う","ベルが鳴るたび 胸をおさえて","違う背中を 見送っている"]
@@ -30,13 +27,20 @@ def tell(off,rows):
         if x:
             nx=rows[i+1][0]-.1 if i+1<len(rows) else b+.8
             t(round(off+s-.15,2),round(off+min(b+.8,nx-.05),2),x,"title" if x.startswith("次回") else "tell");s=None
-run(N1,SH,["kiosk","mikan","leave","faceS","leave"],"showa")
+def cuts(a,b,rows,look,fx=None):
+    """rows＝[(絵, その絵に替わる秒)]。最初の絵は a から。切り替えは0.6秒かけて、歌い出し・語り出しに重なる"""
+    s=[a]+[round(x[1]+.15,2) for x in rows[1:]]+[b]
+    for i,x in enumerate(rows): shot(s[i],s[i+1],x[0],look,fx)
+n1=[N1+.4+x[0] for x in NT[1]]
+cuts(N1,SH,[("kiosk",0),("mikan",n1[2]),("leave",n1[3]),("faceS",n1[5]),("leave",n1[6])],"showa")
 t(N1+1,N1+7,"昭和47年　みずいろ駅（架空）","place")
 tell(N1+.4,NT[1])
-run(SH,N2,["kiosk","kiosk","mikan","faceS","leave","leave","knit","knit","faceS","kiosk","leave","leave"],"showa")
+v=[SH-10.515+x[0] for x in SV]+[SH+66.485-175.845+x[0] for x in SF]
+cuts(SH,N2,[("kiosk",0),("faceS",v[1]),("mikan",v[2]),("leave",v[3]),("faceS",v[4]),("kiosk",v[5]),("leave",v[6]),("knit",v[7]),("faceS",v[8]),("kiosk",v[9]),("leave",v[10]),("knit",v[10]+10)],"showa")
 t(SH+1.5,SH+8.5,"二番線の約束\n昭和版","title");lyr(SH-10.515,SV,V1);lyr(SH+66.485-175.845,SF,F)
-run(N2,RE,["compare"],"plain");tell(N2+.2,NT[2])
-run(RE,N3,["modern","koto","knit","koto","face","modern","koto","face","koto","face","modern","koto"],"reiwa","petal")
+shot(N2,RE,"compare","plain");tell(N2+.2,NT[2])
+w=[RE-131+x[0] for x in RV+RF]
+cuts(RE,N3,[("modern",0),("knit",w[0]),("koto",w[1]),("face",w[2]),("modern",w[3]),("face",w[4]),("modern",w[5]),("koto",w[6]),("knit",w[7]),("face",w[8]),("modern",w[9]),("koto",w[10]),("face",w[10]+9),("modern",w[10]+17)],"reiwa","petal")
 t(RE+1,RE+7.5,"二番線の約束\n令和版","title");lyr(RE-131,RV+RF,V2+F)
 shot(N3,END,"dawn","plain");tell(N3,NT[3])
 t(Q,END-1,"あなたは昭和版派？　令和版派？","tell")
