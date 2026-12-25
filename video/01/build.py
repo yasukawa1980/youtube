@@ -1,0 +1,69 @@
+"""python3 build.py [開始秒 終了秒] : build/ の画像と audio/ の音から動画を書き出す"""
+import cv2,json,subprocess as sp,sys,os,glob,numpy as np
+from concurrent.futures import ProcessPoolExecutor
+D=os.path.dirname(os.path.abspath(__file__));B=D+"/build/";T=json.load(open(D+"/timeline.json"));FPS=T["fps"];W,H=1920,1080
+cv2.setNumThreads(1)
+rng=np.random.default_rng(1)
+GR=[cv2.resize(rng.normal(0,9,(H//2+20,W//2+20)).astype(np.float32),(W,H)) for _ in range(6)]
+GR=[cv2.merge([np.clip(g,-40,40).astype(np.int16)]*3) for g in GR]
+yy,xx=np.mgrid[0:H,0:W];VG=(1-.42*np.clip(np.hypot((xx-W/2)/(W/2),(yy-H/2)/(H/2))-.45,0,1)); VG=cv2.merge([VG.astype(np.float32)]*3)
+SEP=np.array([[.62,.22,.08],[.12,.74,.14],[.10,.26,.72]],np.float32) # BGR
+P=rng.random((46,5))
+def base(img,look):
+    im=cv2.imread(B+img+".png")
+    if look=="showa": im=np.clip(cv2.transform(im.astype(np.float32),SEP)*.93+12,0,255).astype(np.uint8)
+    return im
+def frame(s,im,t,look,k):
+    u=(t-s["start"])/(s["end"]-s["start"]);i=T["shots"].index(s)
+    if look=="plain" and s["img"]=="compare": z,cx=.8,.5
+    else: z=.8*(1+.10*(u if i%2 else 1-u))+.0; cx=.5+(.5-u)*.12*(1 if i%3 else -1)
+    iw,ih=im.shape[1],im.shape[0];M=np.float32([[z,0,-(iw*z-W)*cx],[0,z,-(ih*z-H)*.5]])
+    f=cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    if s["fx"]=="petal":
+        for a,b,c,d,e in P:
+            v=.05+.07*c;x=(a+t*v)%1.1*W-60;y=(b+t*v*.55+.02*np.sin(t*1.5+d*6))%1.1*H-40
+            cv2.ellipse(f,((x,y),(12+14*e,6+7*e),(t*70*(d+.3)+d*360)%360),(200,190,255),-1,cv2.LINE_AA)
+    if look=="showa":
+        f=np.clip(f.astype(np.int16)+GR[k//2%6],0,255).astype(np.uint8)
+        f=cv2.multiply(f,VG,dtype=cv2.CV_8U)
+    return f
+def part(j):
+    a,b,out=j
+    ff=sp.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","veryfast","-crf","21","-threads","1","-pix_fmt","yuv420p",out],stdin=sp.PIPE)
+    C={};X={}
+    def g(s,t,k):
+        key=(s["img"],s["look"]); C.setdefault(key,None)
+        if C[key] is None: C[key]=base(*key)
+        return frame(s,C[key],t,s["look"],k)
+    for k in range(a,b):
+        t=k/FPS;n=next(i for i,s in enumerate(T["shots"]) if t<s["end"]);s=T["shots"][n];f=g(s,t,k)
+        r=s["end"]-t
+        if r<.6 and n+1<len(T["shots"]): f=cv2.addWeighted(f,r/.6,g(T["shots"][n+1],s["end"],k),1-r/.6,0)
+        for i,e in enumerate(T["text"]):
+            if e["start"]<=t<e["end"]:
+                if i not in X:
+                    q=cv2.imread(f"{B}t{i}.png",-1);ys,xs=np.where(q[...,3]>0);y0,y1,x0,x1=ys.min(),ys.max()+1,xs.min(),xs.max()+1
+                    q=q[y0:y1,x0:x1].astype(np.float32);X[i]=(y0,y1,x0,x1,q[...,:3],q[...,3:]/255)
+                y0,y1,x0,x1,c,al=X[i];o=min(1,(t-e["start"])/.4,(e["end"]-t)/.4)*al
+                f[y0:y1,x0:x1]=(f[y0:y1,x0:x1]*(1-o)+c*o).astype(np.uint8)
+        e=min(1,(T["length"]-t)/1.5)
+        if e<1: f=(f*max(e,0)).astype(np.uint8)
+        ff.stdin.write(f.tobytes())
+    ff.stdin.close()
+    if ff.wait(): raise RuntimeError(out)
+    return out
+def main():
+    s,e=(float(sys.argv[1]),float(sys.argv[2])) if len(sys.argv)>2 else (0,T["length"])
+    a,b=int(s*FPS),int(e*FPS);n=8;c=[a+(b-a)*i//n for i in range(n+1)]
+    with ProcessPoolExecutor(4) as x: parts=list(x.map(part,[(c[i],c[i+1],f"{B}part{i}.mp4") for i in range(n)]))
+    open(B+"list.txt","w").write("".join(f"file '{p}'\n" for p in parts))
+    inp=[];fl=[];lab=[]
+    for name,src,pos,d in T["audio"]:
+        m=[p for p in glob.glob(D+"/audio/"+name+".*")]
+        if not m: print("音なし:",name);continue
+        i=len(lab)+2;inp+=["-ss",str(src),"-t",str(d),"-i",m[0]]
+        fl.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-1.5,aresample=48000,afade=t=in:d=0.3,afade=t=out:st={d-1.2}:d=1.2,adelay={int(pos*1000)}:all=1[a{i}]");lab.append(f"[a{i}]")
+    fl.append("[1:a]"+"".join(lab)+f"amix=inputs={len(lab)+1}:normalize=0:duration=first,alimiter=limit=0.89,atrim=start={s},asetpts=PTS-STARTPTS[o]")
+    out=B+"ep01.mp4"
+    sp.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",B+"list.txt","-f","lavfi","-t",str(e),"-i","anullsrc=r=48000:cl=stereo",*inp,"-filter_complex",";".join(fl),"-map","0:v","-map","[o]","-c:v","copy","-c:a","aac","-b:a","256k","-movflags","+faststart",out],check=True);print(out)
+if __name__=="__main__": main()
