@@ -1,0 +1,21 @@
+{
+  "v01": "EP030_SevenLuckyGods_en_v01_2160p30.mp4",
+  "v02": "EP030_SevenLuckyGods_en_v02_2160p30.mp4",
+  "source_sha256": "373a679fac8f007ca5942410216112d4d73d8e1895a02afcdbe097cb80005635",
+  "output_sha256": "12a4839c5d1b4fe14a64d348b21b168ea39f52d08f45214c79b7e260940df5d3",
+  "video_extradata": "SHA256:225c04916e581067ef20e34655da38be12d5e8e3e46fa34d24d5ccfe8bcb6359",
+  "card_frames_half_open": [
+    4848,
+    5310
+  ],
+  "frames": 10171,
+  "outside_checked": 9709,
+  "outside_different": 0,
+  "inside_different": 305,
+  "full_pass_outside_reverted": 1,
+  "before_sha256": "7c1adb4d254a70a28478b4b5e52805a99a2f7e9cbc7f79b23682880e7f57bf5e",
+  "after_sha256": "5d1783e6796d9e3ce4e8d7e75aa6c68fd9ba63b4bd753e9f4d1495ca619e181e",
+  "audio_packet_timing_and_payload_match": true,
+  "aac": "SHA256=5487712baeb091abc8a3ad14ae38acb2e735910ea5da96d775cdd232f491da7c",
+  "method": "ffprobe SHA-256 per video packet with pts/dts/duration/flags, original AVC configuration, closed GOP boundaries"
+}
