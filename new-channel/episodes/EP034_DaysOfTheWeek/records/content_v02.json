@@ -1,0 +1,340 @@
+{
+  "episode_id": "EP034",
+  "series": "Quiet Origins",
+  "language": "ja",
+  "title": "曜日は、なぜこの順番なのか",
+  "subtitle": "七つの光と、二十四の時間と、かき混ぜられた一週間",
+  "script_version": "v02 (2026-12-26, approved by the owner 2026-12-26)",
+  "opening_after": "P02",
+  "format": "a puzzle solved by counting (計算で解くなぞ)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "かき混ぜられた一週間"
+    },
+    {
+      "id": "C02",
+      "title": "空の順番"
+    },
+    {
+      "id": "C03",
+      "title": "時間を数える"
+    },
+    {
+      "id": "C04",
+      "title": "名前の旅"
+    },
+    {
+      "id": "C05",
+      "title": "では、なぜこの順番なのか"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-0",
+      "title": "Cassius Dio, Roman History 37.18",
+      "kind": "primary_text",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0385.tlg001.perseus-grc2%3A37.18/",
+      "status": "research/wom34_原典訳文_20261226.md カッシウス・ディオ『ローマ史』37.18.1–4、Cary校訂ギリシャ語"
+    },
+    {
+      "id": "X-1",
+      "title": "Cassius Dio, Roman History 37.19",
+      "kind": "primary_text",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0385.tlg001.perseus-grc2%3A37.19/",
+      "status": "research/wom34_原典訳文_20261226.md 37.19.1–3"
+    },
+    {
+      "id": "X-4",
+      "title": "Bultrighini & Stern, The seven-day week in the Roman Empire, pp. 17–19 (PDF)",
+      "kind": "secondary_source",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10126925/3/Stern_Chapter%201.pdf#page=17",
+      "status": "research/wom34_原典訳文_20261226.md Bultrighini・Stern、PDF pp.17–19"
+    },
+    {
+      "id": "X-5",
+      "title": "Bultrighini & Stern, pp. 14–15, CIL IV 5202",
+      "kind": "secondary_source",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10126925/3/Stern_Chapter%201.pdf#page=14",
+      "status": "research/wom34_原典訳文_20261226.md Bultrighini・Stern「The seven-day week in the Roman Empire」PDF pp.14–15、注60–62"
+    },
+    {
+      "id": "X-6",
+      "title": "Mau & Sogliano, transcription via P. Gainsford, Roman weekday names",
+      "kind": "secondary_source",
+      "url": "https://kiwihellenist.blogspot.com/2024/04/weekdays.html",
+      "status": "research/wom34_原典訳文_20261226.md Peter Gainsford「Roman weekday names」掲載のMau・Sogliano転写"
+    },
+    {
+      "id": "X-11",
+      "title": "Ptolemy, Almagest IX.1, trans. Toomer",
+      "kind": "primary_text",
+      "url": "https://classicalliberalarts.com/resources/PTOLEMY_ALMAGEST_ENGLISH.pdf#page=399",
+      "status": "research/wom34_原典訳文_20261226.md プトレマイオス『アルマゲスト』IX.1、Toomer英訳、PDF p.399以降"
+    },
+    {
+      "id": "X-17",
+      "title": "University of St Andrews, Old English §6",
+      "kind": "secondary_source",
+      "url": "https://www.st-andrews.ac.uk/~cr30/Mercian/1%20Old%20English%20Language%20Teacher%27s%20Copy.pdf#page=3",
+      "status": "research/wom34_原典訳文_20261226.md St Andrews大学、古英語教材 §6 p.3"
+    },
+    {
+      "id": "X-18",
+      "title": "Bosworth–Toller, Frig-dæg",
+      "kind": "secondary_source",
+      "url": "https://bosworthtoller.com/12393",
+      "status": "research/wom34_原典訳文_20261226.md 古英語辞書 Frig-dæg"
+    },
+    {
+      "id": "X-19",
+      "title": "Barber et al., p. 112",
+      "kind": "secondary_source",
+      "url": "https://englishilm.com/wp-content/uploads/2023/02/The-English-Language-A-Historical-Introduction.pdf#page=128",
+      "status": "research/wom34_原典訳文_20261226.md Barberほか p.112"
+    },
+    {
+      "id": "X-21",
+      "title": "Kukai, catalogue of imported texts, Keicho edition, f. 10",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/2532136/1/10",
+      "status": "research/wom34_原典訳文_20261226.md 『新請來經等目録』慶長年間古活字版、10コマ右頁右から2行目〜3行目冒頭"
+    },
+    {
+      "id": "X-23",
+      "title": "Cultural Heritage Online, catalogue record",
+      "kind": "secondary_source",
+      "url": "https://online.bunka.go.jp/db/heritages/detail/244548",
+      "status": "research/wom34_原典訳文_20261226.md 文化遺産データベース"
+    },
+    {
+      "id": "X-24",
+      "title": "Xiuyao jing, T21 no. 1299, lower scroll",
+      "kind": "primary_text",
+      "url": "https://dlbs.liberal.ntu.edu.tw/FULLTEXT/sutra/T/T21n1299.pdf#page=28",
+      "status": "research/wom34_原典訳文_20261226.md 『宿曜経』巻下、七曜直日、T21・1299、PDF p.28前後"
+    },
+    {
+      "id": "X-25",
+      "title": "Kotyk, Early Tantric Hemerology in Chinese Buddhism, p. 20 (PDF)",
+      "kind": "secondary_source",
+      "url": "https://thecjbs.org/wp-content/uploads/2018/04/Early-Tantric-Hemerology-in-Chinese-Buddhism_Kotyk_1-29.pdf#page=20",
+      "status": "research/wom34_原典訳文_20261226.md Kotyk、PDF p.20前後"
+    },
+    {
+      "id": "X-31",
+      "title": "Dajokan Order 27, March 1876, Horei Zensho, p. 290",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/787956/1/199",
+      "status": "research/wom34_原典訳文_20261226.md 『法令全書』明治9年、太政官達、印刷頁290・199コマ右頁中央"
+    },
+    {
+      "id": "X-43",
+      "title": "Plutarch, Table Talk IV.7, Moralia 672C, title via Bultrighini & Stern, n. 70",
+      "kind": "secondary_source",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10126925/3/Stern_Chapter%201.pdf#page=16",
+      "status": "research/wom34_原典訳文_20261226.md プルタルコス『食卓歓談』IV.7、Moralia 672C、研究論文PDF pp.16–17 注70に原題"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [
+        "X-11",
+        "X-1",
+        "X-17"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "D28",
+        "D07"
+      ],
+      "text": "日、月、火、水、木、金、土。子どものころから知っている、この並び。太陽の日、月の日、そして、惑星の日が続きます。けれど、古い宇宙の図と見比べると、合わないのです。火星、水星、木星。昔の人が考えた空は、こんな順番ではありません。いったい誰が、一週間をかき混ぜたのでしょうか。"
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [
+        "X-0",
+        "X-1"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "D29"
+      ],
+      "text": "これは、計算でほとんど解けてしまうなぞです。使うのは、七つの光と、二十四の時間だけです。"
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-0",
+        "X-5"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D09",
+        "D_fig_lights",
+        "D02"
+      ],
+      "text": "まずは、七つの光です。望遠鏡が生まれるずっと前から、人々は気づいていました。ほとんどの星は、並び方が変わらないように見えます。けれど、さまよう光が七つあります。太陽、月、水星、金星、火星、木星、土星。ローマの世界では、それぞれが神と結びついていました。"
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-11",
+        "X-1"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D06",
+        "D_fig_sky"
+      ],
+      "text": "ある古代の宇宙の図では、地球が真ん中にあり、七つの光がそのまわりをめぐります。いちばん遠いのが、土星。それから、木星、火星、太陽、金星、水星。最後が、いちばん近い月です。これを、空の順番と呼ぶことにしましょう。"
+    },
+    {
+      "id": "P05",
+      "chapter": "C02",
+      "sources": [
+        "X-5",
+        "X-6"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D13",
+        "D_card_pompeii"
+      ],
+      "text": "次に、ポンペイの壁を見てみましょう。西暦七十九年、火山に埋もれた町です。誰かがギリシャ語で、神々の日々、という一覧を刻んでいました。星の名で読むと、土星、太陽、月、火星、水星、木星、金星。土曜日から始まる、今と同じ一週間です。このときにはもう、順番はかき混ぜられていたのです。"
+    },
+    {
+      "id": "P06",
+      "chapter": "C03",
+      "sources": [
+        "X-4",
+        "X-0",
+        "X-1"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D14",
+        "D15",
+        "D16"
+      ],
+      "text": "三世紀のはじめ、歴史家のカッシウス・ディオが、二つの説明を伝えています。ひとつは、音楽から。竪琴の音をとるように、星をひとつ選び、二つ飛ばして、次を取る。くり返すと、曜日の順番になります。もうひとつは、時間を使います。こちらを試してみましょう。"
+    },
+    {
+      "id": "P07",
+      "chapter": "C03",
+      "sources": [
+        "X-1"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_fig_hours"
+      ],
+      "text": "一時間ごとに、空の順番で星を割り当てます。最初の一時間は、土星。次は、木星。その次は、火星。七時間たったら、はじめに戻ります。一日は、二十四時間。七で割ると、三回まわって、三つ余ります。"
+    },
+    {
+      "id": "P08",
+      "chapter": "C03",
+      "sources": [
+        "X-1"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_fig_week"
+      ],
+      "text": "ですから次の日は、土星からは始まりません。三つ先へ進んで、太陽から始まります。もう一度、三つ先へ。月です。それから、火星。水星。木星。金星。金星の次は、また土星に戻ります。一日の最初の時間の星を、その日の名前にする。すると、一週間がぴたりと並びます。"
+    },
+    {
+      "id": "P09",
+      "chapter": "C03",
+      "sources": [
+        "X-0",
+        "X-1",
+        "X-43"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D11",
+        "D_card_plutarch"
+      ],
+      "text": "みごとに解けました。けれど、計算が合うことと、実際にそうだったことは、同じではありません。ディオも、聞いた話を伝えただけです。ギリシャの著述家プルタルコスも、同じことを問いかけていました。なぜ曜日は、星の順番と違うのか。その答えは失われ、残っているのは、題だけです。"
+    },
+    {
+      "id": "P10",
+      "chapter": "C04",
+      "sources": [
+        "X-17",
+        "X-18",
+        "X-19"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D18",
+        "D_card_names",
+        "D01"
+      ],
+      "text": "名前は、旅を続けます。英語の曜日では、四つの日がゲルマンの神々に置きかわりました。火曜日は、ティウ。水曜日は、ウォーデン。木曜日は、雷の神。金曜日は、女神の名です。けれど土曜日には、いまもローマの神、サトゥルヌスの名が残っています。"
+    },
+    {
+      "id": "P11",
+      "chapter": "C04",
+      "sources": [
+        "X-21",
+        "X-23",
+        "X-24",
+        "X-25"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D19",
+        "D20",
+        "D21",
+        "D_card_stars",
+        "D22"
+      ],
+      "text": "七つの曜日は、インドや中国でも知られていました。806年、空海が唐から帰り、持ち帰った書物の目録を作ります。その中に、七日でひとめぐりする日を説く、占いの書がありました。東アジアでは、惑星に別の名前があります。火の星、水の星、木の星、金の星、土の星。ですから、火星の日は、火曜日です。その書には、それぞれの日が何に向くのかまで書かれています。"
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [
+        "X-31",
+        "X-1"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D26",
+        "D24",
+        "D_fig_week"
+      ],
+      "text": "けれど、曜日があることと、休みの日があることは別です。日本の役所の休みは、もともと、一と六のつく日でした。日曜日に変わったのは、1876年の四月です。では、なぜこの順番なのでしょうか。空の時間を数えると、今の一週間が、そのまま出てきます。そうやって決めたのかもしれません。けれど、誰が、なぜ選んだのかは、まだ分かっていません。"
+    },
+    {
+      "id": "P13",
+      "chapter": "C05",
+      "sources": [
+        "X-1",
+        "X-17"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "D27"
+      ],
+      "text": "すべての物語には、はじまりがあります。この物語は、七日ごとにめぐってきます。この古い並びでは、どの日にも、さまよう光がひとつずつあるのです。"
+    },
+    {
+      "id": "P14",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。"
+    }
+  ]
+}
