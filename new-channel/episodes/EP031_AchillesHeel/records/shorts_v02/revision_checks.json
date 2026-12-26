@@ -1,0 +1,141 @@
+{
+  "settings": {
+    "voice": "af_heart",
+    "speed": 0.82,
+    "sentence_pause": 0.3,
+    "clause_pause": 0.12
+  },
+  "source_commit": "9b42e01d8df6e44d10528d8c10d832d25e4a0625",
+  "reference_queries": "/Volumes/ESD-02/新チャンネル/EP031_AchillesHeel/確認版_v02_20261226/records/queries_en.json",
+  "models": {
+    "kokoro-v1.0.onnx": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "v01": {
+    "original_mp4_hashes_match": true,
+    "same_art_notes_marks_and_camera": true,
+    "identical_layers": [
+      "A1_caption00.png",
+      "A1_caption01.png",
+      "A1_caption02.png",
+      "A1_caption03.png",
+      "A1_caption04.png",
+      "A1_caption05.png",
+      "A1_caption06.png",
+      "A2_caption00.png",
+      "A2_caption01.png",
+      "A2_caption02.png",
+      "A2_caption03.png",
+      "A2_caption04.png",
+      "A2_caption05.png",
+      "A2_caption06.png",
+      "A3_caption00.png",
+      "A3_caption01.png",
+      "A3_caption02.png",
+      "A3_caption03.png",
+      "A3_caption04.png",
+      "A3_caption05.png",
+      "A1_headline.png",
+      "A2_headline.png",
+      "A3_headline.png",
+      "common_cta.png"
+    ]
+  },
+  "A1": {
+    "raw_duration_with_cta": 22.333333333333332,
+    "sample_rate": 24000,
+    "batches": 1,
+    "sentences_pcm_verified": 5,
+    "interior_splices": 0,
+    "removed_pause_samples": 0,
+    "matching_main_queries": {
+      "Achilles": {
+        "phonemes": "ɐkˈɪliːz",
+        "main": "P12-01",
+        "occurrences": 1
+      },
+      "Iliad": {
+        "phonemes": "ˈɪlɪˌæd",
+        "main": "P01-06",
+        "occurrences": 1
+      },
+      "Homer's": {
+        "phonemes": "hˈoʊmɚz",
+        "main": "P01-06",
+        "occurrences": 1
+      }
+    },
+    "srt_sha256": "1553b8034aa0b786d9e02aab72167cb751cb0fb4083f78c3c38b9954a534a5fc",
+    "clean_decode_warnings": 0,
+    "same_aac": true,
+    "subtitle_pages": 7
+  },
+  "A2": {
+    "raw_duration_with_cta": 25.2,
+    "sample_rate": 24000,
+    "batches": 1,
+    "sentences_pcm_verified": 6,
+    "interior_splices": 0,
+    "removed_pause_samples": 35520,
+    "matching_main_queries": {
+      "Achilles": {
+        "phonemes": "ɐkˈɪliːz",
+        "main": "P12-01",
+        "occurrences": 1
+      },
+      "Thetis": {
+        "phonemes": "θˈiːtɪs",
+        "main": "P07-02",
+        "occurrences": 1
+      },
+      "BC": {
+        "phonemes": "bˌiːsˈiː",
+        "main": "P07-04",
+        "occurrences": 1
+      }
+    },
+    "srt_sha256": "ebfd5cd0ceabec926fabce09254fecda80da9eacd18f0f98ff606182c83ccdaf",
+    "clean_decode_warnings": 0,
+    "same_aac": true,
+    "subtitle_pages": 7
+  },
+  "A3": {
+    "raw_duration_with_cta": 22.5,
+    "sample_rate": 24000,
+    "batches": 1,
+    "sentences_pcm_verified": 5,
+    "interior_splices": 0,
+    "removed_pause_samples": 0,
+    "matching_main_queries": {
+      "Achilles": {
+        "phonemes": "ɐkˈɪliːz",
+        "main": "P12-01",
+        "occurrences": 2
+      },
+      "Philip": {
+        "phonemes": "fˈɪlɪp",
+        "main": "P10-02",
+        "occurrences": 1
+      },
+      "Verheyen": {
+        "phonemes": "fɚhˈaɪən",
+        "main": "P10-02",
+        "occurrences": 1
+      },
+      "1693": {
+        "phonemes": "sˈɪkstiːn nˈaɪntiθɹˈiː",
+        "main": "P10-02",
+        "occurrences": 1
+      },
+      "Coleridge": {
+        "phonemes": "kˈoʊlɹɪdʒ",
+        "main": "P11-02",
+        "occurrences": 1
+      }
+    },
+    "srt_sha256": "247d103d8972d9e6f80909ce1ddcafb1373725373c45965476d53b708487da78",
+    "clean_decode_warnings": 0,
+    "same_aac": true,
+    "subtitle_pages": 6
+  }
+}
