@@ -1,0 +1,313 @@
+{
+  "settings": {
+    "voice": "af_heart",
+    "speed": 0.82,
+    "sentence_pause": 0.3,
+    "clause_pause": 0.12
+  },
+  "main_queries_sha256": "a175815998cfc920edb4e6133232d0a94755f66c22d7c0fe5d0eec446cf587da",
+  "verification": "Each complete take starts at sample 0. Per sentence, compare the native 24 kHz signal with the decoded mono AAC minus the saved music at the same samples. The analysis windows end at estimated final phonemes. No speech edits.",
+  "results": [
+    {
+      "id": "D1",
+      "one_complete_take": true,
+      "sample_rate": 24000,
+      "used_samples": 470701,
+      "source_sha256": "bc633ceeea36c9ed19904996018103bdf061ca56adcf9cb8b35dbde17b65ea54",
+      "sentences": [
+        {
+          "text": "Mars, then Mercury, then Jupiter.",
+          "from_sample": 0,
+          "to_sample_exclusive": 73896,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999433,
+          "raw_vs_decoded_minus_bgm_correlation": 0.981266
+        },
+        {
+          "text": "That is the order of the week.",
+          "from_sample": 73896,
+          "to_sample_exclusive": 127896,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999278,
+          "raw_vs_decoded_minus_bgm_correlation": 0.984881
+        },
+        {
+          "text": "But in one ancient picture of the universe, Saturn is the farthest away.",
+          "from_sample": 127896,
+          "to_sample_exclusive": 250296,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999007,
+          "raw_vs_decoded_minus_bgm_correlation": 0.971585
+        },
+        {
+          "text": "Then come Jupiter, Mars, the Sun, Venus, Mercury, and last, the Moon.",
+          "from_sample": 250296,
+          "to_sample_exclusive": 393816,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998945,
+          "raw_vs_decoded_minus_bgm_correlation": 0.982398
+        },
+        {
+          "text": "So who shuffled the week?",
+          "from_sample": 393816,
+          "to_sample_exclusive": 432216,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998705,
+          "raw_vs_decoded_minus_bgm_correlation": 0.985712
+        },
+        {
+          "text": "We still can't say.",
+          "from_sample": 432216,
+          "to_sample_exclusive": 464104,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998215,
+          "raw_vs_decoded_minus_bgm_correlation": 0.987785
+        }
+      ],
+      "pronunciations": [
+        {
+          "term": "Mars",
+          "phonemes": "mˈɑːɹz",
+          "main_cue": "P03-04",
+          "seconds": 0.1
+        },
+        {
+          "term": "Mercury",
+          "phonemes": "mˈɜːkjʊɹi",
+          "main_cue": "P03-04",
+          "seconds": 1.079
+        },
+        {
+          "term": "Jupiter",
+          "phonemes": "dʒˈuːpɪɾɚ",
+          "main_cue": "P03-04",
+          "seconds": 2.154
+        },
+        {
+          "term": "Saturn",
+          "phonemes": "sˈæɾɜːn",
+          "main_cue": "P03-04",
+          "seconds": 8.03
+        },
+        {
+          "term": "Jupiter",
+          "phonemes": "dʒˈuːpɪɾɚ",
+          "main_cue": "P03-04",
+          "seconds": 11.204
+        },
+        {
+          "term": "Mars",
+          "phonemes": "mˈɑːɹz",
+          "main_cue": "P03-04",
+          "seconds": 11.97
+        },
+        {
+          "term": "Sun",
+          "phonemes": "sˈʌn",
+          "main_cue": "P03-04",
+          "seconds": 12.859
+        },
+        {
+          "term": "Venus",
+          "phonemes": "vˈiːnəs",
+          "main_cue": "P03-04",
+          "seconds": 13.44
+        },
+        {
+          "term": "Mercury",
+          "phonemes": "mˈɜːkjʊɹi",
+          "main_cue": "P03-04",
+          "seconds": 14.094
+        },
+        {
+          "term": "Moon",
+          "phonemes": "mˈuːn",
+          "main_cue": "P03-04",
+          "seconds": 15.684
+        }
+      ],
+      "cta_seconds": 19.633333333333333,
+      "unvoiced_tail_over_cta_samples": 0,
+      "v01_hash_verified": true
+    },
+    {
+      "id": "D2",
+      "one_complete_take": true,
+      "sample_rate": 24000,
+      "used_samples": 497804,
+      "source_sha256": "b4d03f5ff7b5c2407832b6f1943d774592a8fb86f32c1dbf3f0b8d446dc2003a",
+      "sentences": [
+        {
+          "text": "Give every hour of the day to a planet, in the order of the sky.",
+          "from_sample": 0,
+          "to_sample_exclusive": 100624,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999465,
+          "raw_vs_decoded_minus_bgm_correlation": 0.950903
+        },
+        {
+          "text": "The first hour goes to Saturn.",
+          "from_sample": 100624,
+          "to_sample_exclusive": 161224,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998507,
+          "raw_vs_decoded_minus_bgm_correlation": 0.944111
+        },
+        {
+          "text": "After seven hours, begin again.",
+          "from_sample": 161224,
+          "to_sample_exclusive": 229984,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998643,
+          "raw_vs_decoded_minus_bgm_correlation": 0.957935
+        },
+        {
+          "text": "Twenty-four hours later, the next day begins with the Sun.",
+          "from_sample": 229984,
+          "to_sample_exclusive": 323704,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998827,
+          "raw_vs_decoded_minus_bgm_correlation": 0.968669
+        },
+        {
+          "text": "Then the Moon.",
+          "from_sample": 323704,
+          "to_sample_exclusive": 356104,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998933,
+          "raw_vs_decoded_minus_bgm_correlation": 0.973888
+        },
+        {
+          "text": "Then Mars.",
+          "from_sample": 356104,
+          "to_sample_exclusive": 390304,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998623,
+          "raw_vs_decoded_minus_bgm_correlation": 0.987101
+        },
+        {
+          "text": "Name each day after its first hour, and the week falls into place.",
+          "from_sample": 390304,
+          "to_sample_exclusive": 490488,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999006,
+          "raw_vs_decoded_minus_bgm_correlation": 0.978085
+        }
+      ],
+      "pronunciations": [
+        {
+          "term": "Saturn",
+          "phonemes": "sˈæɾɜːn",
+          "main_cue": "P03-04",
+          "seconds": 5.817667
+        },
+        {
+          "term": "Sun",
+          "phonemes": "sˈʌn",
+          "main_cue": "P03-04",
+          "seconds": 12.787667
+        },
+        {
+          "term": "Moon",
+          "phonemes": "mˈuːn",
+          "main_cue": "P03-04",
+          "seconds": 14.037667
+        },
+        {
+          "term": "Mars",
+          "phonemes": "mˈɑːɹz",
+          "main_cue": "P03-04",
+          "seconds": 15.337667
+        }
+      ],
+      "cta_seconds": 20.766666666666666,
+      "unvoiced_tail_over_cta_samples": 0,
+      "v01_hash_verified": true
+    },
+    {
+      "id": "D3",
+      "one_complete_take": true,
+      "sample_rate": 24000,
+      "used_samples": 518654,
+      "source_sha256": "a512abc985c0f16cc2072772d7e0a591b590593b52dd5469f888fe8aed7cfba0",
+      "sentences": [
+        {
+          "text": "In Japanese, Tuesday is the day of fire.",
+          "from_sample": 0,
+          "to_sample_exclusive": 80496,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999521,
+          "raw_vs_decoded_minus_bgm_correlation": 0.985608
+        },
+        {
+          "text": "Why?",
+          "from_sample": 80496,
+          "to_sample_exclusive": 103296,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999295,
+          "raw_vs_decoded_minus_bgm_correlation": 0.987431
+        },
+        {
+          "text": "In East Asia, the planets had other names.",
+          "from_sample": 103296,
+          "to_sample_exclusive": 180336,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.999276,
+          "raw_vs_decoded_minus_bgm_correlation": 0.972105
+        },
+        {
+          "text": "Fire star, water star, wood star, metal star, earth star.",
+          "from_sample": 180336,
+          "to_sample_exclusive": 305136,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998765,
+          "raw_vs_decoded_minus_bgm_correlation": 0.964968
+        },
+        {
+          "text": "So the day of Mars is the day of fire.",
+          "from_sample": 305136,
+          "to_sample_exclusive": 375936,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.997908,
+          "raw_vs_decoded_minus_bgm_correlation": 0.969005
+        },
+        {
+          "text": "In 806, the monk Kukai listed a book with seven days that return again and again.",
+          "from_sample": 375936,
+          "to_sample_exclusive": 512056,
+          "normalized_vs_decoded_minus_bgm_correlation": 0.998945,
+          "raw_vs_decoded_minus_bgm_correlation": 0.976159
+        }
+      ],
+      "pronunciations": [
+        {
+          "term": "Japanese",
+          "phonemes": "dʒˌæpənˈiːz",
+          "main_cue": "P11-07",
+          "seconds": 0.279
+        },
+        {
+          "term": "Tuesday",
+          "phonemes": "tˈuːzdeɪ",
+          "main_cue": "P01-03",
+          "seconds": 1.229
+        },
+        {
+          "term": "East",
+          "phonemes": "ˈiːst",
+          "main_cue": "P11-04",
+          "seconds": 4.704
+        },
+        {
+          "term": "Asia",
+          "phonemes": "ˈeɪʒə",
+          "main_cue": "P11-04",
+          "seconds": 4.954
+        },
+        {
+          "term": "Mars",
+          "phonemes": "mˈɑːɹz",
+          "main_cue": "P03-04",
+          "seconds": 13.514
+        },
+        {
+          "term": "806",
+          "phonemes": "ˈeɪt ˈoʊ sˈɪks",
+          "main_cue": "P11-02",
+          "seconds": 16.064
+        },
+        {
+          "term": "Kukai",
+          "phonemes": "kˈuːkaɪ",
+          "main_cue": "P11-02",
+          "seconds": 17.43
+        }
+      ],
+      "cta_seconds": 21.5,
+      "unvoiced_tail_over_cta_samples": 2654,
+      "v01_hash_verified": true
+    }
+  ]
+}
