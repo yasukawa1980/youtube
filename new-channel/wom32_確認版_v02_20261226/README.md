@@ -1,0 +1,9 @@
+# Quiet Origins 第32話　確認版v02
+
+[制作結果と編集引き継ぎ](../wom32_制作結果_v02_20261226.md)。本人検品待ちです。確認するファイルは指定SSDの `/Volumes/ESD-02/新チャンネル/EP032_NinjaBlack/確認版_v02_20261226/deliverables/` 直下です。動画・音声・字幕・ZIPはSSDのみです。投稿、予約、Releaseは行っていません。
+
+- [サムネB](../サムネ確認用/wom32/EP032_thumbnail_B_v02.jpg) と [168px](../サムネ確認用/wom32/EP032_thumbnail_B_168px_v02.jpg)
+- [英語の試聴時刻](../episodes/EP032_NinjaBlack/records/pronunciation_en_v02.md) と [日本語の試聴時刻](../episodes/EP032_NinjaBlack/records/pronunciation_ja_v02.md)
+- [英語の場面表](../episodes/EP032_NinjaBlack/records/scenes_en_v02.csv) と [日本語の場面表](../episodes/EP032_NinjaBlack/records/scenes_ja_v02.csv)
+- [英語の投稿情報](../episodes/EP032_NinjaBlack/records/EP032_upload_info_en_v02.md) と [日本語の投稿情報](../episodes/EP032_NinjaBlack/records/EP032_upload_info_ja_v02.md)
+- [出典・画像利用条件](../episodes/EP032_NinjaBlack/records/EP032_source_credits_v02.md) と [納品物の照合値](../episodes/EP032_NinjaBlack/records/shipping_manifest_v02.json)
