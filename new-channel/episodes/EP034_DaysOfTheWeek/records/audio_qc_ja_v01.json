@@ -1,0 +1,174 @@
+{
+  "selection": {
+    "common": "QO_THEME_A02",
+    "only": "QO_THEME_A02"
+  },
+  "sources": {
+    "QO_THEME_A02": {
+      "path": "/Volumes/ESD-02/新チャンネル/EP014_Oni/素材/_共通/QO_THEME_A02.wav",
+      "sha256": "5b52d6aa9eacb441ae4e28a62dcede30c542161c7a2a585e49f62977685dc31d"
+    }
+  },
+  "source_spans": [
+    {
+      "track": "QO_THEME_A02",
+      "source_start": 10,
+      "source_end": 170.0,
+      "timeline_start": 0,
+      "timeline_end": 160.0,
+      "crossfade_seconds": 3.0
+    },
+    {
+      "track": "QO_THEME_A02",
+      "source_start": 10,
+      "source_end": 170.0,
+      "timeline_start": 157.0,
+      "timeline_end": 317.0,
+      "crossfade_seconds": 3.0
+    },
+    {
+      "track": "QO_THEME_A02",
+      "source_start": 10,
+      "source_end": 29.4,
+      "timeline_start": 314.0,
+      "timeline_end": 333.4,
+      "crossfade_seconds": 3.0
+    }
+  ],
+  "filters": "highpass 100 Hz, 2 poles; equalizer 2828 Hz, one octave, -3.5 dB",
+  "pause_boost_db": 6,
+  "crossfade_seconds": 3,
+  "bgm_bands_percent": {
+    "below_200Hz": 27.25168252438781,
+    "200_to_2000Hz": 72.28219535778031,
+    "at_or_above_2000Hz": 0.4661221178318921
+  },
+  "languages": {
+    "ja": {
+      "levels": {
+        "input_i": "-16.01",
+        "input_tp": "-5.14",
+        "input_lra": "3.40",
+        "input_thresh": "-26.72",
+        "output_i": "-16.07",
+        "output_tp": "-3.00",
+        "output_lra": "3.20",
+        "output_thresh": "-26.64",
+        "normalization_type": "dynamic",
+        "target_offset": "0.07"
+      },
+      "voice_during_narration_dbfs": -18.306885805802168,
+      "bgm_during_narration_dbfs": -36.3068853869779,
+      "bgm_during_full_boost_breaks_dbfs": -30.53270034354448,
+      "voice_minus_bgm_db": 17.999999581175736,
+      "break_samples": 217864,
+      "band_percent": {
+        "below_200Hz": 27.093738136133013,
+        "200_to_2000Hz": 72.44707490924594,
+        "at_or_above_2000Hz": 0.4591869546210484
+      },
+      "P08_P10_pause_boost_db": 0,
+      "segment_levels": [
+        {
+          "id": "P01",
+          "start": 1.8,
+          "end": 29.366666666666667,
+          "voice_dbfs": -18.721801762986143,
+          "bgm_dbfs": -37.75934920123062
+        },
+        {
+          "id": "P02",
+          "start": 29.366666666666667,
+          "end": 37.833333333333336,
+          "voice_dbfs": -18.547270924620815,
+          "bgm_dbfs": -38.11410388104062
+        },
+        {
+          "id": "P03",
+          "start": 41.833333333333336,
+          "end": 66.16666666666667,
+          "voice_dbfs": -18.802977169897332,
+          "bgm_dbfs": -35.73156466985796
+        },
+        {
+          "id": "P04",
+          "start": 66.16666666666667,
+          "end": 86.16666666666667,
+          "voice_dbfs": -18.962177031011144,
+          "bgm_dbfs": -35.27483498941911
+        },
+        {
+          "id": "P05",
+          "start": 86.16666666666667,
+          "end": 112.7,
+          "voice_dbfs": -18.748585394591853,
+          "bgm_dbfs": -35.45564757124573
+        },
+        {
+          "id": "P06",
+          "start": 112.7,
+          "end": 134.7,
+          "voice_dbfs": -19.579796283840555,
+          "bgm_dbfs": -34.05589428141785
+        },
+        {
+          "id": "P07",
+          "start": 134.7,
+          "end": 154.26666666666668,
+          "voice_dbfs": -18.838507081242067,
+          "bgm_dbfs": -34.55741472866499
+        },
+        {
+          "id": "P08",
+          "start": 154.26666666666668,
+          "end": 181.7,
+          "voice_dbfs": -19.2357014913962,
+          "bgm_dbfs": -38.38157755291047
+        },
+        {
+          "id": "P09",
+          "start": 181.7,
+          "end": 204.66666666666666,
+          "voice_dbfs": -19.080501202376887,
+          "bgm_dbfs": -37.7965359471239
+        },
+        {
+          "id": "P10",
+          "start": 204.66666666666666,
+          "end": 226.43333333333334,
+          "voice_dbfs": -18.127665253698243,
+          "bgm_dbfs": -35.91850724062493
+        },
+        {
+          "id": "P11",
+          "start": 226.43333333333334,
+          "end": 258.06666666666666,
+          "voice_dbfs": -19.130289765829033,
+          "bgm_dbfs": -35.9238250171888
+        },
+        {
+          "id": "P12",
+          "start": 258.06666666666666,
+          "end": 287.6333333333333,
+          "voice_dbfs": -18.829182803949777,
+          "bgm_dbfs": -34.47144752032181
+        },
+        {
+          "id": "P13",
+          "start": 287.6333333333333,
+          "end": 301.6,
+          "voice_dbfs": -18.598145658209077,
+          "bgm_dbfs": -32.110827063294856
+        },
+        {
+          "id": "P14",
+          "start": 301.6,
+          "end": 323.4,
+          "voice_dbfs": -18.932758365873198,
+          "bgm_dbfs": -38.49528598893609
+        }
+      ],
+      "brand_samples_unchanged": true
+    }
+  }
+}
