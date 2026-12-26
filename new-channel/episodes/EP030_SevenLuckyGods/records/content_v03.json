@@ -1,0 +1,451 @@
+{
+  "episode_id": "EP030",
+  "series": "Quiet Origins",
+  "language": "ja",
+  "title": "七福神は、なぜこの七人なのか",
+  "subtitle": "宝船と、古い辞書と、名簿にいない一人",
+  "script_version": "v02 (2026-12-26, approved by the owner 2026-12-26)",
+  "opening_after": "P02",
+  "format": "passenger list (乗船名簿型)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "船に上がって"
+    },
+    {
+      "id": "C02",
+      "title": "三つの国から"
+    },
+    {
+      "id": "C03",
+      "title": "なぜ、七人なのか"
+    },
+    {
+      "id": "C04",
+      "title": "名簿にいない一人"
+    },
+    {
+      "id": "C05",
+      "title": "では、なぜこの七人なのか"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-0",
+      "title": "H. Iwai, Shichifukujin, Encyclopedia of Shinto, Kokugakuin University",
+      "kind": "secondary_source",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9974",
+      "status": "research/wom30_原典訳文_20261226.md 國學院大學『Encyclopedia of Shinto』Shichifukujin"
+    },
+    {
+      "id": "X-5",
+      "title": "Izumi-ryu Kyogen Taisei I (1916), Ebisu Bishamon, pp. 10–11",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/926643/1/13",
+      "status": "research/wom30_原典訳文_20261226.md 『夷毘沙門』pp.10–11"
+    },
+    {
+      "id": "X-7",
+      "title": "Wakan Onshaku Shogen Jiko Setsuyoshu, vol. 10, Shichifukujin (1717), frame 26",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/14672360/1/26",
+      "status": "research/wom30_原典訳文_20261226.md 国会図書館・わ813-111、26コマ"
+    },
+    {
+      "id": "X-8",
+      "title": "Setsuyoshu, colophon, frame 49",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/14672360/1/49",
+      "status": "research/wom30_原典訳文_20261226.md 刊記49コマ"
+    },
+    {
+      "id": "X-10",
+      "title": "Nihon Shichifukujinden, NIJL 100311737",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/biblio/100311737",
+      "status": "research/wom30_原典訳文_20261226.md 国書DB・小泉吉永／国文学研究資料館、100311737"
+    },
+    {
+      "id": "X-12",
+      "title": "Nihon Shichifukujinden, frame 19",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00019.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 19コマ左「南極老人傳」"
+    },
+    {
+      "id": "X-13",
+      "title": "Nihon Shichifukujinden, frame 20",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00020.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 20コマ右末〜左冒頭"
+    },
+    {
+      "id": "X-15",
+      "title": "Nihon Shichifukujinden, preface, frame 2",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00002.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 2コマ左・凡例"
+    },
+    {
+      "id": "X-16",
+      "title": "Nihon Shichifukujinden, frame 4",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00004.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 4コマ"
+    },
+    {
+      "id": "X-19",
+      "title": "Sutra of the Benevolent Kings, T245, 832b28–c1",
+      "kind": "primary_text",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0245_002#0832b29",
+      "status": "research/wom30_原典訳文_20261226.md T245 巻下 受持品第七 832b28–c1"
+    },
+    {
+      "id": "X-23",
+      "title": "Tendai, Shichifukujin",
+      "kind": "secondary_source",
+      "url": "https://www.tendai.or.jp/houwashuu/kiji.php?nid=61",
+      "status": "research/wom30_原典訳文_20261226.md 天台宗法話「七福神」"
+    },
+    {
+      "id": "X-30",
+      "title": "Kitagawa Morisada, Morisada Manko, vol. 26, frame 10",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/2592412/1/10",
+      "status": "research/wom30_原典訳文_20261226.md 10コマ左「正月二日」"
+    },
+    {
+      "id": "X-31",
+      "title": "Morisada Manko, frame 11",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/2592412/1/11",
+      "status": "research/wom30_原典訳文_20261226.md 11コマ左"
+    },
+    {
+      "id": "X-34",
+      "title": "Nihon Kokugo Daijiten, Takarabune (as cited by Komazawa)",
+      "kind": "secondary_source",
+      "url": "https://www.komazawa-k.org/aigo/procolu_no177/",
+      "status": "research/wom30_原典訳文_20261226.md 『日本国語大辞典』「宝船」語誌(1)の引用"
+    },
+    {
+      "id": "X-36",
+      "title": "Song Gaoseng Zhuan, T2061, 848b–c",
+      "kind": "primary_text",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T2061_021#0848b23",
+      "status": "research/wom30_原典訳文_20261226.md 『宋高僧傳』巻21「唐明州奉化縣契此傳」T2061・848b23–c8"
+    },
+    {
+      "id": "X-38",
+      "title": "Jingde Chuandeng Lu, T2076, 434a–b",
+      "kind": "primary_text",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T2076_027#0434a19",
+      "status": "research/wom30_原典訳文_20261226.md 『景德傳燈錄』巻27「明州布袋和尚」T2076・434a19–24、b22–27"
+    },
+    {
+      "id": "X-41",
+      "title": "Nishinomiya Shrine, Ebisu",
+      "kind": "secondary_source",
+      "url": "https://nishinomiya-ebisu.com/about/",
+      "status": "research/wom30_原典訳文_20261226.md 西宮神社「御祭神」「御由緒」"
+    },
+    {
+      "id": "X-43",
+      "title": "Ebisu Shinko, Encyclopedia of Shinto",
+      "kind": "secondary_source",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9023",
+      "status": "research/wom30_原典訳文_20261226.md 國學院 Ebisu shinkō"
+    },
+    {
+      "id": "X-44",
+      "title": "Ketsudenji, the Seven Gods",
+      "kind": "secondary_source",
+      "url": "https://www.ketsudenji.or.jp/seven02.html",
+      "status": "research/wom30_原典訳文_20261226.md 傑傳寺"
+    },
+    {
+      "id": "X-47",
+      "title": "Minneapolis Institute of Art, 62350",
+      "kind": "secondary_source",
+      "url": "https://collections.artsmia.org/art/62350",
+      "status": "research/wom30_原典訳文_20261226.md F01 柴田是真"
+    },
+    {
+      "id": "X-51",
+      "title": "The Met, Sarasvati, 849503",
+      "kind": "secondary_source",
+      "url": "https://www.metmuseum.org/art/collection/search/849503",
+      "status": "research/wom30_原典訳文_20261226.md Met"
+    },
+    {
+      "id": "X-52",
+      "title": "National Institute of Informatics, Guardian of the North",
+      "kind": "secondary_source",
+      "url": "https://dsr.nii.ac.jp/narratives/discovery/07/",
+      "status": "research/wom30_原典訳文_20261226.md 国立情報学研究所"
+    },
+    {
+      "id": "X-53",
+      "title": "Daikokuten, Encyclopedia of Shinto",
+      "kind": "secondary_source",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9943",
+      "status": "research/wom30_原典訳文_20261226.md 國學院 Daikokuten 第1〜4段落"
+    },
+    {
+      "id": "X-55",
+      "title": "The Met, Mahakala",
+      "kind": "secondary_source",
+      "url": "https://www.metmuseum.org/art/collection/search/74887",
+      "status": "research/wom30_原典訳文_20261226.md F07"
+    },
+    {
+      "id": "X-57",
+      "title": "Fukurokuju, collection record",
+      "kind": "secondary_source",
+      "url": "https://collections.artsmia.org/art/10326",
+      "status": "research/wom30_原典訳文_20261226.md F13の長頭"
+    },
+    {
+      "id": "X-58",
+      "title": "Jurojin on White Deer, collection record",
+      "kind": "secondary_source",
+      "url": "https://collections.artsmia.org/art/105096",
+      "status": "research/wom30_原典訳文_20261226.md F14の白鹿"
+    },
+    {
+      "id": "X-61",
+      "title": "Seven Gods of Good Fortune and Chinese Children, collection record",
+      "kind": "secondary_source",
+      "url": "https://www.metmuseum.org/art/collection/search/45217",
+      "status": "research/wom30_原典訳文_20261226.md F20屏風"
+    },
+    {
+      "id": "X-64",
+      "title": "Noh play synopsis, Shojo",
+      "kind": "secondary_source",
+      "url": "https://www.the-noh.com/jp/plays/data/program_053.html",
+      "status": "research/wom30_原典訳文_20261226.md 能『猩々』あらすじ"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [
+        "X-47",
+        "X-0"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "F01",
+        "F02"
+      ],
+      "text": "宝を積んだ船が、やって来ます。乗っているのは、七人。七福神です。お正月には、あちこちで姿を見かけます。けれど、もう一度よく見てみましょう。鎧の武将。琵琶を弾く女神。袋をかついだ僧。とても、家族には見えません。この七人は、どうして同じ船に乗ることになったのでしょうか。"
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [
+        "X-7",
+        "X-15"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "F33"
+      ],
+      "text": "船に上がって、乗客の名簿を確かめてみましょう。それぞれ、どこから来たのか。そして、顔ぶれは、いつも同じだったのか。"
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-0",
+        "X-23",
+        "X-51",
+        "X-52"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F04",
+        "F05",
+        "F03"
+      ],
+      "text": "三人のルーツは、インドにあります。琵琶を持つ弁財天は、もとをたどるとサラスヴァティー。水と、音楽と、学びの女神です。鎧姿の毘沙門天は、北の方角を守る神。仏教がアジアを東へ伝わるなかで、その姿も変わっていきました。"
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-53",
+        "X-55"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F07",
+        "D_card_dark",
+        "D_card_daikoku",
+        "F08"
+      ],
+      "text": "三人目は、大黒天です。大いなる黒いもの、という名は、マハーカーラを訳したもの。古い絵には、怒りの顔をした、恐ろしい守り神の姿もあります。日本では、大国主の神と結びつきました。大国という字は、だいこくとも読めるからです。いまおなじみなのは、打ち出の小槌を持って米俵に乗る、笑顔の神です。"
+    },
+    {
+      "id": "P05",
+      "chapter": "C02",
+      "sources": [
+        "X-0",
+        "X-36",
+        "X-38",
+        "X-57",
+        "X-58"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F11",
+        "F13",
+        "F14"
+      ],
+      "text": "次の三人は、中国からです。おなかの丸い布袋は、実在の僧だったと伝えられています。およそ千百年前、身の回りの物を布の袋に入れて、町を歩いたといいます。頭の長い福禄寿。鹿を連れた老人、寿老人。この二人のことは、覚えておいてください。あとで、もう一度出てきます。"
+    },
+    {
+      "id": "P06",
+      "chapter": "C02",
+      "sources": [
+        "X-41",
+        "X-43",
+        "X-44"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F16",
+        "F15"
+      ],
+      "text": "残るは、ひとり。釣り竿と鯛を持った、恵比寿です。七人のうち、ただひとり日本生まれとされています。漁村によっては、浜に流れ着いた石まで、えびすと呼ぶことがありました。福は、潮に乗ってやって来たのです。"
+    },
+    {
+      "id": "P07",
+      "chapter": "C03",
+      "sources": [
+        "X-0",
+        "X-5",
+        "X-61"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_list",
+        "F18",
+        "F20"
+      ],
+      "text": "インドから三人、中国から三人、日本からひとり。この顔合わせは、室町時代に始まったとされています。狂言の舞台にも、福の神は登場します。ある曲では、恵比寿と毘沙門が、同じ家の婿の座を争います。やがて江戸時代の絵には、七人がそろって描かれました。"
+    },
+    {
+      "id": "P08",
+      "chapter": "C03",
+      "sources": [
+        "X-0",
+        "X-19",
+        "X-23"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_sutra",
+        "F22"
+      ],
+      "text": "では、なぜ七人なのでしょう。ひとつの説は、『仁王経』という仏教の経典に手がかりを求めます。古い漢訳に、七つの難が消え、七つの福が生まれる、とあるのです。もうひとつの説は、絵の題材に注目します。竹林の七賢。中国の七人の賢者が、手本になったのかもしれません。どちらも、決め手はありません。"
+    },
+    {
+      "id": "P09",
+      "chapter": "C04",
+      "sources": [
+        "X-7",
+        "X-8",
+        "X-64"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F23",
+        "F24"
+      ],
+      "text": "しかも、名簿はいつも同じではありませんでした。1717年に刊行された、日本の辞書を開いてみましょう。七福神の項に、見慣れた名前がひとつありません。鹿を連れた、寿老人です。最後に書かれているのは、別の名前。猩々です。能の舞台では、赤い髪をした、酒の好きな海の精として登場します。"
+    },
+    {
+      "id": "P10",
+      "chapter": "C04",
+      "sources": [
+        "X-7",
+        "X-10",
+        "X-12",
+        "X-13",
+        "X-15",
+        "X-16"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F25",
+        "F27",
+        "F28",
+        "D_card_star"
+      ],
+      "text": "なぜ、猩々なのか。辞書は、理由を書いていません。けれど、二人の老人を思い出してください。別の古い本は、福禄寿と寿老人を、同じひとつの星を描いた二枚の絵だと説明します。長寿のしるし、南極老人星です。ひとつの星が、切符を二枚持っていたようなもの。その本では老人をひとりと数え、福の女神、吉祥天が名簿に入っています。"
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [
+        "X-30",
+        "X-31",
+        "X-34",
+        "X-47"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F29",
+        "F30",
+        "F31",
+        "F32"
+      ],
+      "text": "いまの宝船には、たいてい二人とも乗っています。そして江戸の町では、この船が正月の習わしになりました。正月二日の夜、宝船の絵を枕の下に敷いて、よい初夢を願ったのです。宮中の絵には、帆に獏という字が書かれていた、とも伝わります。悪い夢を食べるという、生きものの名です。"
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [
+        "X-0",
+        "X-5",
+        "X-7",
+        "X-15",
+        "X-30",
+        "X-61"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F34",
+        "F19",
+        "D_card_oldlists"
+      ],
+      "text": "では、なぜこの七人なのでしょうか。この本が選んだ、と言える一冊は、見つかっていません。由来をたどると、三つの国へ、別々の道が続いています。わたしたちが出会うのは、舞台の上や、絵の中や、正月の刷り物です。そして古い名簿は、乗客がいつも同じではなかったことを、教えてくれます。"
+    },
+    {
+      "id": "P13",
+      "chapter": "C05",
+      "sources": [
+        "X-30",
+        "X-47"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "F01"
+      ],
+      "text": "すべての物語には、はじまりがあります。この物語には、七つありました。それがみな、ひとつの船に乗っています。どうぞ、よい初夢を。"
+    },
+    {
+      "id": "P14",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "この動画は、歴史資料と、美術館・図書館の公開コレクションにもとづいています。ナレーションには合成音声を使っています。出典と利用条件は概要欄に記載しています。気に入っていただけたら、高評価とチャンネル登録をお願いします。ご覧いただき、ありがとうございました。"
+    }
+  ]
+}

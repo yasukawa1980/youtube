@@ -1,0 +1,451 @@
+{
+  "episode_id": "EP030",
+  "series": "Quiet Origins",
+  "language": "en",
+  "title": "Why These Seven? Japan's Lucky Gods",
+  "subtitle": "A treasure ship, an old dictionary, and a missing passenger",
+  "script_version": "v02 (2026-12-26, approved by the owner 2026-12-26)",
+  "opening_after": "P02",
+  "format": "passenger list (乗船名簿型)",
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "All Aboard"
+    },
+    {
+      "id": "C02",
+      "title": "From Three Lands"
+    },
+    {
+      "id": "C03",
+      "title": "Why Seven?"
+    },
+    {
+      "id": "C04",
+      "title": "The Missing Passenger"
+    },
+    {
+      "id": "C05",
+      "title": "So, Why These Seven?"
+    }
+  ],
+  "sources": [
+    {
+      "id": "X-0",
+      "title": "H. Iwai, Shichifukujin, Encyclopedia of Shinto, Kokugakuin University",
+      "kind": "secondary_source",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9974",
+      "status": "research/wom30_原典訳文_20261226.md 國學院大學『Encyclopedia of Shinto』Shichifukujin"
+    },
+    {
+      "id": "X-5",
+      "title": "Izumi-ryu Kyogen Taisei I (1916), Ebisu Bishamon, pp. 10–11",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/926643/1/13",
+      "status": "research/wom30_原典訳文_20261226.md 『夷毘沙門』pp.10–11"
+    },
+    {
+      "id": "X-7",
+      "title": "Wakan Onshaku Shogen Jiko Setsuyoshu, vol. 10, Shichifukujin (1717), frame 26",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/14672360/1/26",
+      "status": "research/wom30_原典訳文_20261226.md 国会図書館・わ813-111、26コマ"
+    },
+    {
+      "id": "X-8",
+      "title": "Setsuyoshu, colophon, frame 49",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/14672360/1/49",
+      "status": "research/wom30_原典訳文_20261226.md 刊記49コマ"
+    },
+    {
+      "id": "X-10",
+      "title": "Nihon Shichifukujinden, NIJL 100311737",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/biblio/100311737",
+      "status": "research/wom30_原典訳文_20261226.md 国書DB・小泉吉永／国文学研究資料館、100311737"
+    },
+    {
+      "id": "X-12",
+      "title": "Nihon Shichifukujinden, frame 19",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00019.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 19コマ左「南極老人傳」"
+    },
+    {
+      "id": "X-13",
+      "title": "Nihon Shichifukujinden, frame 20",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00020.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 20コマ右末〜左冒頭"
+    },
+    {
+      "id": "X-15",
+      "title": "Nihon Shichifukujinden, preface, frame 2",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00002.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 2コマ左・凡例"
+    },
+    {
+      "id": "X-16",
+      "title": "Nihon Shichifukujinden, frame 4",
+      "kind": "primary_text",
+      "url": "https://kokusho.nijl.ac.jp/api/iiif/100311737/v4/ORMK/ORMK-02608/ORMK-02608-00004.tif/full/1250,/0/default.jpg",
+      "status": "research/wom30_原典訳文_20261226.md 4コマ"
+    },
+    {
+      "id": "X-19",
+      "title": "Sutra of the Benevolent Kings, T245, 832b28–c1",
+      "kind": "primary_text",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0245_002#0832b29",
+      "status": "research/wom30_原典訳文_20261226.md T245 巻下 受持品第七 832b28–c1"
+    },
+    {
+      "id": "X-23",
+      "title": "Tendai, Shichifukujin",
+      "kind": "secondary_source",
+      "url": "https://www.tendai.or.jp/houwashuu/kiji.php?nid=61",
+      "status": "research/wom30_原典訳文_20261226.md 天台宗法話「七福神」"
+    },
+    {
+      "id": "X-30",
+      "title": "Kitagawa Morisada, Morisada Manko, vol. 26, frame 10",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/2592412/1/10",
+      "status": "research/wom30_原典訳文_20261226.md 10コマ左「正月二日」"
+    },
+    {
+      "id": "X-31",
+      "title": "Morisada Manko, frame 11",
+      "kind": "primary_text",
+      "url": "https://dl.ndl.go.jp/pid/2592412/1/11",
+      "status": "research/wom30_原典訳文_20261226.md 11コマ左"
+    },
+    {
+      "id": "X-34",
+      "title": "Nihon Kokugo Daijiten, Takarabune (as cited by Komazawa)",
+      "kind": "secondary_source",
+      "url": "https://www.komazawa-k.org/aigo/procolu_no177/",
+      "status": "research/wom30_原典訳文_20261226.md 『日本国語大辞典』「宝船」語誌(1)の引用"
+    },
+    {
+      "id": "X-36",
+      "title": "Song Gaoseng Zhuan, T2061, 848b–c",
+      "kind": "primary_text",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T2061_021#0848b23",
+      "status": "research/wom30_原典訳文_20261226.md 『宋高僧傳』巻21「唐明州奉化縣契此傳」T2061・848b23–c8"
+    },
+    {
+      "id": "X-38",
+      "title": "Jingde Chuandeng Lu, T2076, 434a–b",
+      "kind": "primary_text",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T2076_027#0434a19",
+      "status": "research/wom30_原典訳文_20261226.md 『景德傳燈錄』巻27「明州布袋和尚」T2076・434a19–24、b22–27"
+    },
+    {
+      "id": "X-41",
+      "title": "Nishinomiya Shrine, Ebisu",
+      "kind": "secondary_source",
+      "url": "https://nishinomiya-ebisu.com/about/",
+      "status": "research/wom30_原典訳文_20261226.md 西宮神社「御祭神」「御由緒」"
+    },
+    {
+      "id": "X-43",
+      "title": "Ebisu Shinko, Encyclopedia of Shinto",
+      "kind": "secondary_source",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9023",
+      "status": "research/wom30_原典訳文_20261226.md 國學院 Ebisu shinkō"
+    },
+    {
+      "id": "X-44",
+      "title": "Ketsudenji, the Seven Gods",
+      "kind": "secondary_source",
+      "url": "https://www.ketsudenji.or.jp/seven02.html",
+      "status": "research/wom30_原典訳文_20261226.md 傑傳寺"
+    },
+    {
+      "id": "X-47",
+      "title": "Minneapolis Institute of Art, 62350",
+      "kind": "secondary_source",
+      "url": "https://collections.artsmia.org/art/62350",
+      "status": "research/wom30_原典訳文_20261226.md F01 柴田是真"
+    },
+    {
+      "id": "X-51",
+      "title": "The Met, Sarasvati, 849503",
+      "kind": "secondary_source",
+      "url": "https://www.metmuseum.org/art/collection/search/849503",
+      "status": "research/wom30_原典訳文_20261226.md Met"
+    },
+    {
+      "id": "X-52",
+      "title": "National Institute of Informatics, Guardian of the North",
+      "kind": "secondary_source",
+      "url": "https://dsr.nii.ac.jp/narratives/discovery/07/",
+      "status": "research/wom30_原典訳文_20261226.md 国立情報学研究所"
+    },
+    {
+      "id": "X-53",
+      "title": "Daikokuten, Encyclopedia of Shinto",
+      "kind": "secondary_source",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9943",
+      "status": "research/wom30_原典訳文_20261226.md 國學院 Daikokuten 第1〜4段落"
+    },
+    {
+      "id": "X-55",
+      "title": "The Met, Mahakala",
+      "kind": "secondary_source",
+      "url": "https://www.metmuseum.org/art/collection/search/74887",
+      "status": "research/wom30_原典訳文_20261226.md F07"
+    },
+    {
+      "id": "X-57",
+      "title": "Fukurokuju, collection record",
+      "kind": "secondary_source",
+      "url": "https://collections.artsmia.org/art/10326",
+      "status": "research/wom30_原典訳文_20261226.md F13の長頭"
+    },
+    {
+      "id": "X-58",
+      "title": "Jurojin on White Deer, collection record",
+      "kind": "secondary_source",
+      "url": "https://collections.artsmia.org/art/105096",
+      "status": "research/wom30_原典訳文_20261226.md F14の白鹿"
+    },
+    {
+      "id": "X-61",
+      "title": "Seven Gods of Good Fortune and Chinese Children, collection record",
+      "kind": "secondary_source",
+      "url": "https://www.metmuseum.org/art/collection/search/45217",
+      "status": "research/wom30_原典訳文_20261226.md F20屏風"
+    },
+    {
+      "id": "X-64",
+      "title": "Noh play synopsis, Shojo",
+      "kind": "secondary_source",
+      "url": "https://www.the-noh.com/jp/plays/data/program_053.html",
+      "status": "research/wom30_原典訳文_20261226.md 能『猩々』あらすじ"
+    }
+  ],
+  "segments": [
+    {
+      "id": "P01",
+      "chapter": "C01",
+      "sources": [
+        "X-47",
+        "X-0"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "F01",
+        "F02"
+      ],
+      "text": "A ship is coming in, loaded with treasure. On deck are seven passengers. In Japan, they are called the Seven Lucky Gods, and at New Year they seem to be everywhere. But look at the group again. A warrior. A musician. A monk with a sack. They don't look like a family. So how did these seven end up in the same boat?"
+    },
+    {
+      "id": "P02",
+      "chapter": "C01",
+      "sources": [
+        "X-7",
+        "X-15"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "F33"
+      ],
+      "text": "Let's go aboard, and check the passenger list. Where did each of them come from? And was everyone always on it?"
+    },
+    {
+      "id": "P03",
+      "chapter": "C02",
+      "sources": [
+        "X-0",
+        "X-23",
+        "X-51",
+        "X-52"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F04",
+        "F05",
+        "F03"
+      ],
+      "text": "Three of them have roots in India. Benzaiten, with her lute, goes back to Sarasvati, a goddess of water, music, and learning. Bishamonten, in armor, is a guardian of the north. As Buddhism spread east across Asia, their images changed along the way."
+    },
+    {
+      "id": "P04",
+      "chapter": "C02",
+      "sources": [
+        "X-53",
+        "X-55"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F07",
+        "D_card_dark",
+        "D_card_daikoku",
+        "F08"
+      ],
+      "text": "The third is Daikokuten. His name means the Great Black One. It translates Mahakala, and some old images show a fierce protector, with an angry face. In Japan, he was linked to a native god, Okuninushi. Part of that name can also be read Daikoku. Today, most people know him as a smiling man with a mallet, standing on bales of rice."
+    },
+    {
+      "id": "P05",
+      "chapter": "C02",
+      "sources": [
+        "X-0",
+        "X-36",
+        "X-38",
+        "X-57",
+        "X-58"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F11",
+        "F13",
+        "F14"
+      ],
+      "text": "The next three are from China. Hotei is the one with the round belly. He is said to have been a real monk, about eleven hundred years ago, who walked around town with his belongings in a cloth sack. Fukurokuju has a very tall head. Jurojin is an old man, often with a deer. Remember those two. We will come back to them."
+    },
+    {
+      "id": "P06",
+      "chapter": "C02",
+      "sources": [
+        "X-41",
+        "X-43",
+        "X-44"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F16",
+        "F15"
+      ],
+      "text": "That leaves one. Ebisu, with his fishing rod and a sea bream. He is usually counted as the only one from Japan. In some fishing villages, even a stone washed up on the shore could be called Ebisu. A little good fortune, arriving on the tide."
+    },
+    {
+      "id": "P07",
+      "chapter": "C03",
+      "sources": [
+        "X-0",
+        "X-5",
+        "X-61"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_list",
+        "F18",
+        "F20"
+      ],
+      "text": "So, three from India, three from China, and one from Japan. The group is usually traced to the Muromachi period, between the fourteenth and sixteenth centuries. Lucky gods also turn up in short comic plays. In one, Ebisu and Bishamonten compete for the same bride. And later, in paintings of the Edo period, all seven appear together."
+    },
+    {
+      "id": "P08",
+      "chapter": "C03",
+      "sources": [
+        "X-0",
+        "X-19",
+        "X-23"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "D_card_sutra",
+        "F22"
+      ],
+      "text": "But why seven? One explanation points to a Buddhist text, the Sutra of the Benevolent Kings. An old Chinese translation promises that seven troubles will vanish, and seven blessings will arise. Another points to a favorite subject of painters, the Seven Sages of the Bamboo Grove. Perhaps seven wise men were the model for seven lucky ones. Neither has been proven."
+    },
+    {
+      "id": "P09",
+      "chapter": "C04",
+      "sources": [
+        "X-7",
+        "X-8",
+        "X-64"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F23",
+        "F24"
+      ],
+      "text": "And the list was not always the same. Open a Japanese dictionary printed in 1717. Under the Seven Lucky Gods, one familiar name is missing. Jurojin, the old man with the deer, is not there. The last name on the list is someone else. A shojo. In Noh theater, that is a red-haired spirit from the sea, who loves to drink sake."
+    },
+    {
+      "id": "P10",
+      "chapter": "C04",
+      "sources": [
+        "X-7",
+        "X-10",
+        "X-12",
+        "X-13",
+        "X-15",
+        "X-16"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F25",
+        "F27",
+        "F28",
+        "D_card_star"
+      ],
+      "text": "Why a shojo? The dictionary doesn't say. But remember the two old men. Another old book explains that Fukurokuju and Jurojin are two pictures of one being, a star called the Old Man of the South Pole. It was a sign of long life. One star, holding two tickets. So that book counts him only once, and its list includes Kichijoten, a goddess of fortune."
+    },
+    {
+      "id": "P11",
+      "chapter": "C05",
+      "sources": [
+        "X-30",
+        "X-31",
+        "X-34",
+        "X-47"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F29",
+        "F30",
+        "F31",
+        "F32"
+      ],
+      "text": "Today, the two old men usually sail together. And in the city of Edo, the ship itself became part of the new year. On the second night, some people slept with a picture of it under their pillow, hoping for a lucky dream. At the imperial court, it is said, the sail carried one more helper. The character for the baku, a creature said to eat bad dreams."
+    },
+    {
+      "id": "P12",
+      "chapter": "C05",
+      "sources": [
+        "X-0",
+        "X-5",
+        "X-7",
+        "X-15",
+        "X-30",
+        "X-61"
+      ],
+      "classification": "historical_fact",
+      "visuals": [
+        "F34",
+        "F19",
+        "D_card_oldlists"
+      ],
+      "text": "So, why these seven? We can't point to one book that chose them. Their stories lead back to three lands, by different roads. We meet them on the stage, in paintings, and in prints for the new year. And the old lists remind us that the passengers were not always the same."
+    },
+    {
+      "id": "P13",
+      "chapter": "C05",
+      "sources": [
+        "X-30",
+        "X-47"
+      ],
+      "classification": "framing",
+      "visuals": [
+        "F01"
+      ],
+      "text": "Every story has an origin. This one has seven of them, all in one boat. May your first dream be a good one."
+    },
+    {
+      "id": "P14",
+      "chapter": "C05",
+      "sources": [],
+      "classification": "credits",
+      "visuals": [
+        "credits"
+      ],
+      "text": "This video is based on historical texts and public museum and library collections. The narration uses synthetic speech. Sources and terms of use are listed in the description. If you enjoyed this story, please like the video and subscribe for more quiet origins. Thank you for watching."
+    }
+  ]
+}
