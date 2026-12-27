@@ -150,3 +150,10 @@ Bassoon bossa nova instrumental. A light-footed, friendly bassoon plays every me
 ```text
 vocals, singing, humming, scat, human whistling, chanting, choir, spoken words, rap, vocal chops, shouts, cafe noise, cups, chatter, rain, wind, birds, waves, clock ticking, city ambience, field recordings, sleigh bells, christmas, lo-fi, vinyl crackle, dark, sad, melancholy, epic, cinematic, distortion, big band, brass section, saxophone, flute, whistle, recorder, trumpet, trombone, french horn, clarinet, oboe, organ, harmonica, accordion, fiddle, violin, viola, string ensemble, pizzicato strings, pedal steel, electric piano, electric guitar, harpsichord, steel drums, ukulele, ocarina, banjo, music box, marimba, kalimba, glockenspiel, synth lead, vibraphone, mandolin, cello, melodica, harp
 ```
+
+## 生成中に変えた指示（2026-12-27）
+
+- B・D・E の2回目：伴奏を `soft syncopated piano chords in a gentle bossa nova pattern, round upright bass, soft brushed drums and light shaker. No guitar at all.` に替え、`guitar and piano never take the lead` を `the piano never takes the lead` に。除外欄に `guitar, acoustic guitar, nylon guitar, classical guitar, strumming` を追加
+- B の3回目：元の指示に戻した
+- C の3・4回目：`Bright, crisp, airy top end.` を `Bright, crisp, sparkling top end with a lively shaker, never dark.` に
+- 画像 S3：服だけ編集（ベージュのパンツ・襟なしの生成りニット）→ `iro32_S3_案2.png`
