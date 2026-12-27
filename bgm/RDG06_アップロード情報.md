@@ -73,4 +73,21 @@
 ## 説明文の入れ直し（2026-12-27 Claude）
 
 - 公開後の説明文が既定の共通文（1,014字）だけになっていたため、本人の依頼で上の文面を共通文の先頭へ入れ直して保存（1,621字）。原因は不明。
-- 同時に見つけた戻り（まだ直していない・本人の返事待ち）：タグが既定の7個、動画の言語が英語、「タイトルと説明の言語」が未選択、英語の題と説明なし。日本語の自動字幕が公開済み1件。
+- 同じ日に、本人の依頼でタグ（朗読用18個）、動画の言語、タイトルと説明の言語（日本語）も戻し、開き直して確認。
+- 英語の題と説明は消えておらず、動画の言語が英語になっていた間、翻訳の一覧に出ていなかっただけ。言語を日本語に戻すと表示され、文面も一致。
+- 日本語の自動字幕には触っていない（焼き込みと二重になるため、消すかは本人の判断待ち）。
+
+- 英語の説明（876字・翻訳欄の実物）：
+```
+Three winter tales by Kenji Miyazawa — "Snow Crossing" (Yukiwatari), "The Fourth Day of the Narcissus Month" (Suisenzuki no Yokka) and "Yamanashi" — read slowly in Japanese by a quiet female voice, for listening before sleep.
+Behind the voice, soft Japanese tones synthesized by Whispers of Japan play quietly.
+It begins on a frozen snowfield where two children meet a little fox and are invited to a magic-lantern show in the moonlit woods, passes through a day of blizzard and a clear morning after, and ends at the bottom of a mountain stream, where a family of crabs looks up at the light in May and at a floating wild pear in December.
+
+0:00 Snow Crossing
+29:05 The Fourth Day of the Narcissus Month
+52:04 Yamanashi
+
+Text: Aozora Bunko. Narration: ElevenLabs synthetic voice (Satomi). Japanese subtitles are shown on screen.
+
+#SleepReading #KenjiMiyazawa #WhispersOfJapan
+```
