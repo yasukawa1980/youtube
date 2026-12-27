@@ -120,3 +120,25 @@ Sparkling Celtic-flavoured folk instrumental led by a bright kalimba in the fore
 ```text
 vocals, singing, humming, human whistling, chanting, choir, spoken words, rap, vocal chops, shouts, rain, wind, birds, clock ticking, city ambience, field recordings, dog sounds, sleigh bells, christmas, lo-fi, vinyl crackle, dark, sad, epic, cinematic, battle, fantasy trailer, pirate, distortion, bagpipes, drone, piano, pizzicato strings, french horn, glockenspiel, string ensemble, saxophone, harp, celesta, bassoon, mandolin, bouzouki, hammered dulcimer, harmonium, clarinet, trombone, organ, harmonica, viola, pedal steel, electric piano, trumpet, jazz guitar, electric guitar, harpsichord, oboe, steel drums, ukulele, ocarina, accordion, concertina, banjo, music box, synth lead
 ```
+
+## 2回目以降の指示（B・D・F。試作で笛とフィドルが前に出たため書き直した）
+
+除外欄は共通分に次を足す：`flute, tin whistle, recorder, pan flute, fiddle, violin, strings, orchestra`
+
+### B（2回目以降）
+
+```text
+Fingerstyle acoustic guitar instrumental. Two acoustic guitars only: one plays a catchy, rolling fingerpicked melody up front, bright and woody, the other strums softly. Cheerful Irish-style folk guitar, G major, 104 BPM. No flute, no whistle, no fiddle, no strings; the guitar carries every melody. Soft bodhran, gentle shaker and light tambourine, a round, moving bass. An original melody with a light folk-dance lilt, not a traditional tune. Bright, crisp, sparkling top end with lively tambourine. Fresh, happy and easygoing, like opening every window on a clear blue morning. The same cheerful groove all the way through, no breakdowns, no dramatic build. It continues in this same way for many minutes. About four minutes, natural gentle ending. For tidying up the house in the morning. Pure instrumental. No vocals, no humming, no whistling, no shouts.
+```
+
+### D（2回目以降）
+
+```text
+Marimba instrumental. A warm wooden marimba plays every melody up front, loud and clear, rounded, hopping and cheerful, over a quiet strummed acoustic guitar. Light folk-dance feel, C major, 106 BPM. No flute, no whistle, no fiddle, no strings; the marimba carries every melody. Soft bodhran, gentle shaker and light tambourine, a round, moving bass. An original melody with a light folk-dance lilt, not a traditional tune. Bright, crisp, sparkling top end with lively tambourine. Fresh, happy and easygoing, like opening every window on a clear blue morning. The same cheerful groove all the way through, no breakdowns, no dramatic build. It continues in this same way for many minutes. About four minutes, natural gentle ending. For tidying up the house in the morning. Pure instrumental. No vocals, no humming, no whistling, no shouts.
+```
+
+### F（2回目以降）
+
+```text
+Kalimba instrumental. A bright kalimba thumb piano plays every melody up front, loud and clear, simple, twinkling and cheerful, never a lullaby, over a quiet strummed acoustic guitar. Light folk-dance feel, F major, 104 BPM. No flute, no whistle, no fiddle, no strings; the kalimba carries every melody. Soft bodhran, gentle shaker and light tambourine, a round, moving bass. An original melody with a light folk-dance lilt, not a traditional tune. Bright, crisp, sparkling top end with lively tambourine. Fresh, happy and easygoing, like opening every window on a clear blue morning. The same cheerful groove all the way through, no breakdowns, no dramatic build. It continues in this same way for many minutes. About four minutes, natural gentle ending. For tidying up the house in the morning. Pure instrumental. No vocals, no humming, no whistling, no shouts.
+```
