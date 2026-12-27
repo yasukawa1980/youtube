@@ -75,4 +75,11 @@ Mac `/Users/ryo/Desktop/BGM/IRO/Morning/30_カーテンを開けたらいい天�
 
 ## 状況
 
-- 2026-12-27：設計・Suno プロンプト・画像プロンプトを作成。**本人の企画OK待ち**。画像と Suno の生成はまだ
+- 2026-12-27：設計・Suno プロンプト・画像プロンプトを作成 → 本人「生成を始める」
+- 画像：Codex が S1 を2案、S2〜S4 を各1枚生成。**S1 は案1を採用**（250以上 0.46%。案2は 1.23% で基準超え）。4枚とも 1672×941・16未満 0.1%以下・250以上 0.9%以下、文字・手指・犬の足の破綻なし（目視）。髪留めの左右が S3 だけ逆に見えるが、そのまま使う
+- Suno：ワークスペース `IRO30_カーテンを開けたらいい天気`（wid `f2748a8e-aba9-427f-a3bb-d6379f812633`）・v6・240秒。18回36曲・**180クレジット**（残高 9,630→9,450）。作成の空振り0。36曲とも尺一致・重複0
+- 試作12曲を IRO08 の採用6曲と同じ物差しで比べ、性格はほぼ同じ。C・E に高域、B・D に「主役を前・ピアノは控えめ」の1文を足して残り24曲を生成（指示の追加文：B `The pizzicato strings stay clearly in front; piano only very quiet in the background.`／D `The glockenspiel stays clearly in front; piano only very quiet in the background, no guitar.`／C・E `Bright, crisp, sparkling top end with lively tambourine.`）
+- 検品で9曲を除外：人声の反応 E-01a 0.148・C-02b 0.059・F-03a 0.060／暗い D-02a・D-03b／末尾に音が残る B-01a・B-03a・B-03b・C-01a（D-03b・F-03a も該当）
+- 選曲：16曲・62.9分（`iro/iro30_選曲.py`・`bgm/volumes/iro30.yaml`）。隣どうしの一致度 最大 0.439・平均 0.410、全組の最大 0.557
+- 試聴ダイジェスト：Mac `試聴/iro30_採用16曲_試聴ダイジェスト.mp3`（各曲15秒・4分）
+- **残り**：本人の試聴 → 音をつなぐ → 映像・サムネ・ショート2本・投稿文 → 本編の検品 → 本人の通し視聴 → 予約
