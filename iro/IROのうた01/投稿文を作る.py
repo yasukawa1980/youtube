@@ -26,7 +26,7 @@ Then a warm chin landed on my wrist, and my very first line went astray.
 
 I was about to rub it out when I noticed something. I had seen that shape before.
 
-"IRO no Uta" (Songs of IRO) is a series of short stories told in song, set in the same room as our background music.
+"IRO no Uta" (Songs of IRO) tells short stories in song. This first one takes us back to the room you may know from our BGM videos.
 An original song in Japanese, with English subtitles. 2 min 48 sec.
 
 ── Lyrics ──
@@ -36,7 +36,7 @@ An original song in Japanese, with English subtitles. 2 min 48 sec.
 '00_説明文_これを貼る.txt':日+'\n\n── English ──\n\n'+英文,'01_タイトル_日本語.txt':題,'02_タイトル_英語.txt':英,'05_説明文_日本語.txt':日,'06_説明文_英語.txt':英文,'07_ハッシュタグ.txt':'#IROのうた #オリジナル曲 #ゴールデンレトリバー',
 '08_タグ.txt':'IROのうた, オリジナル曲, オリジナルソング, 犬の歌, 犬と暮らす, 朝の歌, ゴールデンレトリバー, 犬 イラスト, 物語のある歌, 癒しの歌, やさしい歌, 新しいノート, 日記, アニメーション, 歌詞付き, 英語字幕, dog song, golden retriever, japanese song, original song, english subtitles, cozy song, morning song, IRO Sounds',
 '09_再生リスト_タイトル.txt':'IROのうた（新規の案。作成は本人の了承後）','10_英語ローカライズ_説明文.txt':英+'\n\n'+英文,
-'11_固定コメントの案.txt':'まちがえたのに、消せなかったもの。\nあなたにもありますか？\n\nIs there a mistake you decided to keep?',
+'11_固定コメントの案.txt':'まちがえたけど、あえて残したもの。\nあなたにもありますか？\n\nIs there a mistake you decided to keep?',
 '13_ショートA_あご.txt':短('犬のあごがのって、一行目をまちがえた。🐕 #shorts','新しいノートの、いちばん最初の線でした。','It was the very first line in my new notebook.','#IROのうた #ゴールデンレトリバー #shorts'),
 '14_ショートB_耳.txt':短('まちがえた線に、見覚えがある。🐕 #shorts','どこかで見たよ、そのかたち。','I’ve seen that shape somewhere.','#IROのうた #ゴールデンレトリバー #shorts')}
 for n,t in 書.items():
