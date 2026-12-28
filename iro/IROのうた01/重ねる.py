@@ -11,8 +11,13 @@ W,H=1664,936
 P1=読(A+'P1_鉛筆画.png')
 紙=cv2.GaussianBlur(cv2.morphologyEx(P1,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(27,27))),(0,0),5)
 # 描き跡のしみを避け、手のない所は白い紙の絵（K3b）をそのまま使う
-_k=読(A+'K3b_白い紙と消しゴム.png');_r=cv2.GaussianBlur(紙,(0,0),40)/cv2.GaussianBlur(_k,(0,0),40)
-_m=np.ones((H,W),np.float32);_m[560:,1270:]=0;_m=cv2.GaussianBlur(_m,(0,0),18)[...,None]
+_k=読(A+'K3b_白い紙と消しゴム.png')
+_yy,_xx=np.mgrid[0:H,0:W].astype(np.float32);_yy/=H;_xx/=W
+_q=np.stack([np.ones_like(_xx),_xx,_yy,_xx*_yy,_xx**2,_yy**2],-1) # 手の下の明るさは、まわりの紙から滑らかに推し量る
+_s=np.zeros((H,W),bool);_s[330:900,950:1640]=1;_s[520:,1230:]=0;_s[:, 860:1300]&=(cv2.GaussianBlur(_k,(0,0),3).min(2)>184)[:,860:1300]
+_c=np.linalg.lstsq(_q[_s][::7],_k[_s][::7],rcond=None)[0]
+紙=np.clip(_q@_c+(紙-cv2.GaussianBlur(紙,(0,0),12)),0,255)
+_m=np.ones((H,W),np.float32);_m[590:,1300:]=0;_m=cv2.GaussianBlur(_m,(0,0),30)[...,None]
 紙=_k*_m+紙*(1-_m)
 def 線の層(w=9,割合=1.):
     i=鉛筆(Image.new('RGB',(W,H),(255,255,255)),線,w,割合);return np.asarray(i,np.float32)[...,::-1].min(2)/255
