@@ -1,0 +1,58 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-28",
+  "scheduled_date_jst": "2026-12-28",
+  "collection_date_jst": "2026-12-28",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2026-12-28T11:57:04.839Z",
+  "status": "unavailable_browser_connection",
+  "completed_at_utc": "2026-12-28T11:58:42.712792+00:00",
+  "failure": {
+    "type": "browser_connection_unavailable",
+    "source": "cua.getState",
+    "attempt_count": 1,
+    "observed_browser_count": 0,
+    "reported_error": "Browsers: native pipe path unavailable: No such file or directory (os error 2)",
+    "recorded_at_utc": "2026-12-28T11:58:42.712792+00:00",
+    "timestamp_note": "接続一覧の失敗を取得した後の記録時刻。Studio画面の取得時刻ではない。",
+    "explanation": "接続されたChromeの一覧を取得できず、分析専用タブを作成できなかった。ログイン状態やチャンネルの選択状態は未確認。",
+    "data_policy": "本日の全数値は未取得でnull。推測・前回値・公開ページで補完しない。"
+  },
+  "channel_statuses": {
+    "iro-sounds": "unavailable_browser_connection",
+    "whispers-of-japan": "unavailable_browser_connection"
+  },
+  "original_channel": null,
+  "original_channel_id": null,
+  "restored_channel": null,
+  "restored_channel_id": null,
+  "restoration_verified": null,
+  "restoration_required": false,
+  "channel_switch_performed": false,
+  "restoration_note": "接続できずチャンネル切り替えを行っていないため復元操作は不要。元の選択は未確認。",
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 0,
+  "main_screenshot_count": 0,
+  "restoration_screenshot_count": 0,
+  "analysis_tab_ids": [],
+  "unresolved_failures": [
+    "Chromeの接続一覧を取得できず、両チャンネルの本日の分析値を取得不能。"
+  ],
+  "comparison_basis": {
+    "date_jst": "2026-12-27",
+    "comparison_possible": false,
+    "note": "前回記録は取得済み。本日の値を前回値で補完しない。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "Chromeとの接続が取得不能で、本日の両チャンネル分析を実施できなかった。",
+    "ブラウザー接続の確認・再接続が必要。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 0,
+  "user_action_required": true,
+  "required_user_action": "ChromeとCodexのブラウザー接続を確認・再接続する。接続回復後の定期実行で再取得する。",
+  "automation_should_remain_active": true
+}
