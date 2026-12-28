@@ -1,0 +1,21 @@
+"""本編サムネ（1280×720）と縦サムネ2枚。各作の 設定.py の サムネ・縦サムネ を使う。サムネ.py 2 [本編の複数案の番号]
+サムネ=dict(絵,窓,字=[行],大,xy,影=(r,g,b),側='下'|'左')／縦サムネ={'A':dict(絵,x,大,言=[行],位置)}（xは元絵幅1664での左端。幅526.5を切る）"""
+from 芯 import *
+n=int(sys.argv[1]);m=設定(n);O=m.B+'投稿用/';名=m.フォルダ[3:];os.makedirs(O,exist_ok=True)
+W9='/System/Library/Fonts/ヒラギノ角ゴシック W9.ttc';W8=W9.replace('W9','W8')
+def 開(p,w,W,H):return Image.fromarray(切(読(m,p),w,W,H)[...,::-1])
+s=m.サムネ;i=開(s['絵'],s['窓'],1280,720);f=ImageFont.truetype(W9,s['大']);x,y=s['xy'];行=int(s['大']*1.16)
+k=Image.new('L',i.size,0);d=ImageDraw.Draw(k);r=max(f.getlength(t) for t in s['字'])
+d.rectangle((x-120,y-30,x+r*.96,y+行*len(s['字'])+(200 if s.get('側','下')=='下' else 0)),fill=s.get('濃',150));i=Image.composite(Image.new('RGB',i.size,s['影']),i,k.filter(ImageFilter.GaussianBlur(50)))
+k=Image.new('L',i.size,0);d=ImageDraw.Draw(k)
+for j,t in enumerate(s['字']):d.text((x,y+j*行),t,font=f,fill=255,stroke_width=9,stroke_fill=255)
+i=Image.composite(Image.new('RGB',i.size,s['影']),i,k.filter(ImageFilter.GaussianBlur(3)));d=ImageDraw.Draw(i)
+for j,t in enumerate(s['字']):d.text((x,y+j*行),t,font=f,fill=(255,252,244))
+g=ImageFont.truetype(W8,46);tw=d.textlength('IROのうた',font=g);tx,ty=s.get('札',(30,26))
+d.rounded_rectangle((tx,ty,tx+tw+44,ty+72),36,fill=(243,238,227));d.text((tx+22,ty+36),'IROのうた',font=g,fill=(58,54,56),anchor='lm')
+i.save(f'{O}{名}_サムネ.jpg',quality=93);K=R+'../サムネ確認用/IRO Sounds/';i.save(f'{K}iroのうた0{n}_サムネ.jpg',quality=90)
+q=importlib.util.spec_from_file_location('st',R+'../bgm/IRO/irokit/short_thumb.py');st=importlib.util.module_from_spec(q);q.loader.exec_module(st)
+for a,c in m.縦サムネ.items():st.make(開(c['絵'],(c['x'],0,c.get('幅',526.5)),1080,1920),c['大'],c['言'],c['位置'],f'{O}{名}_ショート_{a}_サムネ.jpg',c.get('y'))
+v=Image.new('RGB',(1280+405*2,720),(90,90,90));v.paste(i,(0,0));v.paste(i.resize((168,95),1),(1100,20))
+for j,a in enumerate('AB'):v.paste(Image.open(f'{O}{名}_ショート_{a}_サムネ.jpg').resize((405,720),1),(1280+405*j,0))
+v.save(sys.argv[2] if len(sys.argv)>2 else '/dev/null','JPEG',quality=88)
