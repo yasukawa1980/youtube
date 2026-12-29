@@ -17,11 +17,13 @@ def 設定(n):
     for k,v in m.直し.items():m.歌[k][0]=v
     ks=list(m.歌)
     # 字幕：歌い始めの0.1秒前から、次の行まで。間が空く所は歌い終わり+0.5秒で消す
+    # 字頭＝耳で聴いた歌い出し。認識の時刻は間奏を含んで早く出ることがあるので、字幕だけここを使う（場面の切り替えは動かさない）
+    聴=m.__dict__.get('字頭',{});assert set(聴)<=set(ks),聴;頭=lambda k:聴[k]-.15 if k in 聴 else m.歌[k][0]-.1
     m.字幕=[]
     for i,k in enumerate(ks):
-        a,b,j,e=m.歌[k];z=m.歌[ks[i+1]][0]-.1 if i<len(ks)-1 else b+m.__dict__.get('結び余白',.8)
+        a,b,j,e=m.歌[k];z=頭(ks[i+1]) if i<len(ks)-1 else b+m.__dict__.get('結び余白',.8)
         if z-b>.9 and (i==len(ks)-1 or k.rsplit('-')[0]!=ks[i+1].rsplit('-')[0] or z-b>2.2):z=min(z,b+.6)
-        m.字幕.append((round(a-.1,2),round(z,2),j,e))
+        m.字幕.append((round(頭(k),2),round(z,2),j,e))
     def t(x):
         if isinstance(x,(int,float)):return float(x)
         k,_,d=x.partition('+');return m.歌[k][0]-.12+(float(d) if d else 0)

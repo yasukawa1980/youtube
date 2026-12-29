@@ -23,7 +23,7 @@ def 画面(t):
     return o
 if len(sys.argv)>3:cv2.imencode('.jpg',np.hstack([cv2.resize(画面(s[0]+(z-s[0])*.75),(324,576),interpolation=cv2.INTER_AREA) for s,z in zip(L,E)]))[1].tofile(sys.argv[3])
 else:
-    N=round((en-st)*F);D=N/F;f=f'{m.出}/投稿用/{m.フォルダ[3:]}_ショート_{k}.mp4';os.makedirs(os.path.dirname(f),exist_ok=True)
-    p=ff(None,1080,SH,m.B+'音源/採用.wav',st,D,f'volume={m.音量}dB,afade=t=in:d=0.04,afade=t=out:st={D-.35}:d=0.35',f)
+    N=round((en-st)*F);D=N/F;消=c.get('消し',.35);f=f'{m.出}/投稿用/{m.フォルダ[3:]}_ショート_{k}.mp4';os.makedirs(os.path.dirname(f),exist_ok=True)
+    p=ff(None,1080,SH,m.B+'音源/採用.wav',st,D,f'volume={m.音量}dB,afade=t=in:d=0.04,afade=t=out:st={D-消}:d={消}',f)
     for i in range(N):p.stdin.write(画面(st+i/F).tobytes())
     p.stdin.close();assert p.wait()==0;print(k,N,'コマ',round(D,2),'秒')
