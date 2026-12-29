@@ -4,6 +4,8 @@ from functools import lru_cache
 from pathlib import Path
 import cv2 as cv
 import numpy as np
+from PIL import Image,ImageDraw,ImageFont
+from DOYO11_映画版_v02 import JP,IVORY,GOLD
 import DOYO11_映画版_v04 as prev
 from DOYO11_映画版_v04 import BASE,ROOT,film,old,draw,probe,sha,F,N,W,H,FF
 
@@ -11,16 +13,19 @@ WORK=ROOT/'_work/仕上げ_v05'
 OUT=WORK/'仕上がり'
 OUT.mkdir(exist_ok=True,parents=True)
 V4=BASE/'映画版_v04_20261229'
-V5=BASE/'映画版_v05_20261229'
+V5=BASE/'映画版_v05_20261230'
 SRC=V4/'お正月_映画版_v04.mp4'
 REF='d0d8a15b4540b8f74af7b5144b0891ea6bace86d7379c70eb2a5fbf8b4cf3c94'
 MAIN=OUT/'お正月_映画版_v05.mp4'
 PRE=OUT/'お正月_映画版_v05_スマホ試写.mp4'
 TABLE='場面表_v05.csv'
-CUTS={4:(0,187),13:(0,174),15:(0,168),20:(0,144)}
+CUTS={4:(0,187),13:(0,174),15:(0,76),20:(0,144)}
 TITLES={4:'父娘の約束',13:'柱からのぞく娘',15:'凧を見せる父',20:'空を見上げる娘'}
 with (V4/'場面表_v04.csv').open(encoding='utf-8-sig') as f:
     cues={int(r['ID']):r for r in csv.DictReader(f)}
+for k,values in {4:(1.0,1.024,.54,.04),13:(1.02,1.10,.74,.32),
+                 15:(1.0,1.025,.48,.06),20:(1.0,1.043,.34,.12)}.items():
+    cues[k].update(zip(('寄り始','寄り終','基準x','基準y'),values))
 
 def span(k):
     return tuple(int(cues[k][key]) for key in ('描画開始F','描画終了F除外'))
@@ -36,7 +41,8 @@ def validate(k):
     assert v['codec_type']=='video' and v['avg_frame_rate']=='24/1'
     assert v['width']==1280 and v['height']==720 and 0<=CUTS[k][0]<CUTS[k][1]<=int(v['nb_frames'])
     a,b=span(k)
-    assert CUTS[k][1]-CUTS[k][0]==b-a
+    assert len(streams)==1 and int(v['nb_frames'])==241
+    assert k==15 or CUTS[k][1]-CUTS[k][0]==b-a
     sp.run(FF+['-i',str(p),'-f','null','-'],check=True)
     return dict(streams=streams,sha256=sha(p),source=CUTS[k],timeline=(a,b))
 
@@ -94,18 +100,47 @@ def inspect():
 def reader(k):
     return cv.VideoCapture(str(path(k)))
 
+@lru_cache(4)
+def raw(k,j):
+    cap=reader(k)
+    if round(cap.get(cv.CAP_PROP_POS_FRAMES))!=j:
+        assert cap.set(cv.CAP_PROP_POS_FRAMES,j)
+    ok,im=cap.read()
+    assert ok and round(cap.get(cv.CAP_PROP_POS_FRAMES))==j+1
+    return im
+
+@lru_cache(1)
+def motion(j):
+    x,y=[cv.cvtColor(raw(15,r),cv.COLOR_BGR2GRAY) for r in (j,j+1)]
+    alg=cv.DISOpticalFlow_create(cv.DISOPTICAL_FLOW_PRESET_MEDIUM)
+    return alg.calc(x,y,None),alg.calc(y,x,None)
+
+@lru_cache(1)
+def grid():
+    y,x=np.mgrid[:720,:1280].astype('f')
+    return cv.merge((x,y))
+
+def father(n,length):
+    # Time-stretch the first smile, stopping before his expression changes.
+    lo,hi=CUTS[15]
+    j,remainder=divmod(n*(hi-1-lo),length-1)
+    j+=lo
+    if not remainder:return raw(15,j)
+    t=remainder/(length-1)
+    fwd,back=motion(j)
+    def sample(img,flow,w):
+        p=grid()-flow*w
+        v=cv.remap(flow,p,None,cv.INTER_LINEAR,borderMode=cv.BORDER_REPLICATE)
+        return cv.remap(img,grid()-v*w,None,cv.INTER_CUBIC,borderMode=cv.BORDER_REPLICATE)
+    return cv.addWeighted(sample(raw(15,j),fwd,t),1-t,sample(raw(15,j+1),back,1-t),t,0)
+
 base_camera=film.camera
 def camera(i,n):
     k=i+1
     if k not in CUTS:return base_camera(i,n)
     a,b=span(k)
     assert a<=n<b
-    j=CUTS[k][0]+n-a
-    cap=reader(k)
-    if round(cap.get(cv.CAP_PROP_POS_FRAMES))!=j:
-        assert cap.set(cv.CAP_PROP_POS_FRAMES,j)
-    ok,im=cap.read()
-    assert ok and round(cap.get(cv.CAP_PROP_POS_FRAMES))==j+1
+    im=father(n-a,b-a) if k==15 else raw(k,CUTS[k][0]+n-a)
     u=(n-a)/(b-a)
     z0,z1,cx,cy=[float(cues[k][key]) for key in ('寄り始','寄り終','基準x','基準y')]
     z=z0+(z1-z0)*(.55*u+.45*film.smooth(u))
@@ -121,7 +156,8 @@ def write_table():
         row=dict(r,人物動画='',素材開始F='',素材終了F除外='')
         if k in CUTS:
             row.update(内容=TITLES[k],人物動画='人物素材/'+path(k).name,素材開始F=CUTS[k][0],素材終了F除外=CUTS[k][1])
-            row['動きと文字']='。'.join(x for x in (row['動きと文字'].rstrip('。'),'DomoAI 2.5 Relax、24fps等速',TITLES[k]) if x)
+            mode='先頭76Fを168Fへ双方向動き補間' if k==15 else '24fps等速'
+            row['動きと文字']='。'.join(x for x in (row['動きと文字'].rstrip('。'),'DomoAI 2.5 Relax、'+mode,TITLES[k]) if x)
         rows.append(row)
     with (OUT/TABLE).open('w',encoding='utf-8-sig',newline='') as fp:
         w=csv.DictWriter(fp,fieldnames=rows[0].keys(),lineterminator='\n')
@@ -173,5 +209,44 @@ def verify():
     (OUT/'検査結果_v05.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print('4 scenes OK')
 
+# Vertical, silent before/after reel for phone review. Both panels always use the same frame.
+def comparison():
+    sections=[(TITLES[k],int(cues[k]['開始F']),int(cues[k]['終了F除外'])) for k in CUTS]
+    dest=OUT/'人物4場面_上下比較_無音.mp4'
+    args=FF+['-f','rawvideo','-s','960x1224','-pix_fmt','bgr24','-r','24','-i','-','-an',
+             '-vf','scale=out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709',
+             '-color_trc','bt709','-c:v','libx264','-crf','18','-threads','4','-preset','veryfast','-movflags','+faststart',str(dest)]
+    inputs=[cv.VideoCapture(str(x)) for x in (SRC,MAIN)]
+    with sp.Popen(args,stdin=sp.PIPE) as proc:
+        for title,lo,hi in sections:
+            panel=Image.new('RGB',(960,1224),(17,22,32))
+            d=ImageDraw.Draw(panel)
+            font=ImageFont.truetype(str(JP),34,index=2)
+            info=f'{lo//1440}:{lo//24%60:02d}   {title}'
+            for text,y,colour in [('v04　元の映像',0,IVORY),('v05　人物の動き',612,GOLD)]:
+                d.text((33,y+34),text,font=font,fill=colour,anchor='lm')
+                d.text((923,y+34),info,font=font,fill=colour,anchor='rm')
+            out=cv.cvtColor(np.asarray(panel),cv.COLOR_RGB2BGR)
+            for inp in inputs:assert inp.set(cv.CAP_PROP_POS_FRAMES,lo)
+            for n in range(lo,hi):
+                for c,inp in enumerate(inputs):
+                    ok,frame=inp.read()
+                    assert ok and round(inp.get(cv.CAP_PROP_POS_FRAMES))==n+1
+                    y=72+c*612
+                    cv.resize(frame,(960,540),dst=out[y:y+540],interpolation=cv.INTER_AREA)
+                proc.stdin.write(memoryview(out))
+        proc.stdin.close()
+        assert proc.wait()==0
+    for inp in inputs:inp.release()
+    count=sum(b-a for _,a,b in sections)
+    sp.run(FF+['-i',str(dest),'-f','null','-'],check=True)
+    meta=probe(dest,['-show_entries','stream=nb_frames,duration,width,height'])
+    assert int(meta['streams'][0]['nb_frames'])==count
+    print(meta,count,sha(dest))
+    record=OUT/'検査結果_v05.json'
+    data=json.loads(record.read_text())
+    data[dest.name]=dict(sha256=sha(dest),video=meta['streams'][0],decode='OK',sections=sections)
+    record.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+
 if __name__=='__main__':
-    {'match':match,'inspect':inspect,'build':build,'verify':verify,'table':write_table}[sys.argv[1]]()
+    {'compare':comparison,'match':match,'inspect':inspect,'build':build,'verify':verify,'table':write_table}[sys.argv[1]]()
