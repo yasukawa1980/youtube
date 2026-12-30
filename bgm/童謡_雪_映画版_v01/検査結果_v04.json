@@ -1,0 +1,173 @@
+{
+  "DomoAI": {
+    "S07_Relax_v04.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "24/1",
+          "duration": "10.041667",
+          "nb_frames": "241"
+        }
+      ],
+      "sha256": "18a8e16e09483c0c49d08769c0fd85827b5e0c4538f98453be9f0cd3a8a743bf",
+      "first_frame_match": [
+        [
+          22.137013888888887,
+          7
+        ],
+        [
+          58.42625,
+          17
+        ]
+      ],
+      "source_sha256": "8f2ada7da6dc23a8e1ed632f450f49bd7a248caa64257b093f0dcab8d6bbfe5b"
+    },
+    "S17_Relax_v04.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "24/1",
+          "duration": "10.041667",
+          "nb_frames": "241"
+        }
+      ],
+      "sha256": "02585e4103db20d8359c4fef71a3e1e20d7a569dfe3094f0c3eb65b8fd7890f6",
+      "first_frame_match": [
+        [
+          18.676203703703703,
+          17
+        ],
+        [
+          61.17418981481482,
+          7
+        ]
+      ],
+      "source_sha256": "e9b8a6edff665c0b14b294462c7e1c753ac3e68afb35cf7e48bfee0c0c514473"
+    }
+  },
+  "cuts": {
+    "7": [
+      1039,
+      1147,
+      8,
+      116
+    ],
+    "17": [
+      2396,
+      2541,
+      0,
+      53
+    ]
+  },
+  "雪_映画版_v03.mp4": {
+    "sha256": "0f4ae3a6d554dd2d54ecd5ccb1dc1d04016c69f1474cc9c2cf7e88fd2150428f",
+    "bytes": 133088139,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "3738"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "7302"
+    },
+    "audio_packets_identical": 7302,
+    "decoded": true,
+    "pts": 3738
+  },
+  "雪_映画版_v04.mp4": {
+    "sha256": "93557566e85dc275cac41c183d93741134b4be484429bba957b50640a832f491",
+    "bytes": 133989146,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "3738"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "7302"
+    },
+    "audio_packets_identical": 7302,
+    "decoded": true,
+    "pts": 3738
+  },
+  "雪_映画版_v04_スマホ試写.mp4": {
+    "sha256": "2f97989b7d75558469294c285dd3f909a91949701d577d298ef3c366c1fedbf3",
+    "bytes": 27436988,
+    "video": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "3738"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "7302"
+    },
+    "audio_packets_identical": 7302,
+    "decoded": true,
+    "pts": 3738
+  },
+  "checks": {
+    "replaced": 253,
+    "unchanged": 3485,
+    "draw_checks": 344,
+    "max_draw_mae": 3.84341322659465,
+    "max_unchanged_mae": 1.7893462255658437,
+    "mean_unchanged_mae": 0.1322583600221555
+  },
+  "玄関と手袋_2場面_上下比較_無音.mp4": {
+    "sha256": "bc3dbc1d6b8324678b5934e71f7b43d3b5d10faba1693a52e3999ae177f4305c",
+    "video": {
+      "width": 960,
+      "height": 1224,
+      "duration": "14.083333",
+      "nb_frames": "338"
+    },
+    "decode": "OK",
+    "sections": [
+      [
+        "玄関で雪を見る",
+        1039,
+        1193
+      ],
+      [
+        "手袋に積もった雪",
+        2350,
+        2534
+      ]
+    ]
+  }
+}
