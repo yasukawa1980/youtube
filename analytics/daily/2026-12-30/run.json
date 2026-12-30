@@ -1,0 +1,60 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2026-12-30",
+  "scheduled_date_jst": "2026-12-30",
+  "collection_date_jst": "2026-12-30",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2026-12-30T12:01:10.051Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2026-12-30T12:12:02.300821+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "restored_at_utc": "2026-12-30T12:05:42.691Z",
+  "final_selection_verified_at_utc": "2026-12-30T12:08:04.484Z",
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png",
+    "final-channel-selection.txt"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-30",
+  "analysis_tab_ids": [
+    "604617435"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "supplemental_latest_video_source_count": 4,
+  "supplemental_latest_video_screenshot_count": 4,
+  "total_analytics_source_count": 31,
+  "restoration_screenshot_count": 1,
+  "official_issue_source": "official-shorts-issue.txt",
+  "unresolved_failures": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-29",
+    "gap_days": 1,
+    "previous_attempt_date_jst": "2026-12-29",
+    "previous_attempt_status": "completed_with_limitations",
+    "intervening_missing_dates": [],
+    "note": "12/29の記録と重複する移動窓を比較。7日窓から12/22が外れ12/29が入り、28日窓から12/1が外れ12/29が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは今回未確認。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "IRO48時間141→234回。最新ショートは公開約3時間で100回・平均35秒・割合223.5%と通常表示を上回る。",
+    "同ショートのフィード継続13.0%、エンゲージ13、維持率グラフ準備中。平均の高さと継続を分け、同尺・同じ公開後経過の比較候補を更新。",
+    "Whispers7日長尺50.8→54.6時間、関連45.9→39.4時間・再生リスト0.0→9.2時間と流入構成が変化。原因・施策効果は未確定。",
+    "両チャンネル取得と元Whispersへの復帰を確認。提案記録のみ、Studio変更とユーザー操作は不要。"
+  ],
+  "new_recommendations_count": 0,
+  "existing_recommendations_revalidated_count": 2,
+  "existing_recommendations_updated_count": 1,
+  "total_recommendations_count": 3,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}

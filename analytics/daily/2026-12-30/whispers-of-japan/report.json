@@ -1,0 +1,2927 @@
+{
+  "channel_name": "Whispers of Japan",
+  "channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "handle": "@WhispersofJapan-22",
+  "limitations": [
+    "丸め表示から正確な件数を推定しない。欠測はnull。",
+    "形式別平均時間から総再生時間や全体への寄与を逆算しない。",
+    "画面の期間末日と公開日表示には日界・反映時差がある可能性。表示を保持し、公開後・48時間・7日・28日の数値を相互補完しない。",
+    "上位表・公開後・48時間・全体ファネルの指標を混同しない。",
+    "動画の形式は形式別画面・過去確認済み分類を使用。分類できないものはnot_classified。平均時間・割合だけで形式を断定しない。"
+  ],
+  "date_jst": "2026-12-30",
+  "scheduled_date_jst": "2026-12-30",
+  "collection_date_jst": "2026-12-30",
+  "report_date_basis": "scheduled_run_date",
+  "status": "completed_with_limitations",
+  "periods": {
+    "7d": {
+      "start": "2026-12-23",
+      "end": "2026-12-29"
+    },
+    "28d": {
+      "start": "2026-12-02",
+      "end": "2026-12-29"
+    }
+  },
+  "source": "ログイン済みChromeのYouTube Studio。主要指標は保存画像を目視し、詳細表はアクセシビリティ表示から取得。",
+  "overview": {
+    "7d": {
+      "views": 902,
+      "watch_time_hours": 55.6,
+      "net_subscribers": 2
+    },
+    "28d": {
+      "views": 2652,
+      "watch_time_hours": 117.6,
+      "net_subscribers": 6
+    },
+    "current_subscribers": 75,
+    "realtime_48h_views": 198,
+    "realtime_top_content": [
+      {
+        "title": "新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+        "views_48h": 63,
+        "video_id": "7kps33BFQ7s"
+      },
+      {
+        "title": "二番線の約束 🌙 同じ歌詞を、昭和と令和の二つの曲で｜The Promise on Platform 2",
+        "views_48h": 27,
+        "video_id": "RlKRhZyPm30"
+      },
+      {
+        "title": "喫茶みずいろ 🌙 雪の夜の電話を、昭和と令和の二つの曲で｜The Café That Kept a Secret",
+        "views_48h": 14,
+        "video_id": "sicEoHgUyzQ"
+      }
+    ],
+    "realtime_observations": [
+      {
+        "source": "overview-28d.txt",
+        "captured_at_utc": "2026-12-30T12:05:53.628Z",
+        "views_48h": 198
+      },
+      {
+        "source": "overview-7d.txt",
+        "captured_at_utc": "2026-12-30T12:05:56.159Z",
+        "views_48h": 198
+      }
+    ]
+  },
+  "detailed_traffic_7d": {
+    "shorts": {
+      "source": "followup-shorts-traffic-7d.txt",
+      "total": {
+        "views": 444,
+        "watch_time_hours": 1.0,
+        "average_view_duration": "0:23",
+        "impressions": 1289,
+        "ctr_percent": 1.6
+      },
+      "rows": [
+        {
+          "source": "ブラウジング機能",
+          "views": 2,
+          "views_percent": 0.5,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 1.3,
+          "average_view_duration": "0:45",
+          "impressions": 24,
+          "ctr_percent": 4.2
+        },
+        {
+          "source": "ショート フィード",
+          "views": 388,
+          "views_percent": 87.4,
+          "watch_time_hours": 0.9,
+          "watch_time_percent": 89.8,
+          "average_view_duration": "0:26",
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "YouTube 検索",
+          "views": 52,
+          "views_percent": 11.7,
+          "watch_time_hours": 0.1,
+          "watch_time_percent": 8.7,
+          "average_view_duration": "0:12",
+          "impressions": 1256,
+          "ctr_percent": 1.6
+        },
+        {
+          "source": "直接入力または不明",
+          "views": 0,
+          "views_percent": 0.0,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": null,
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "チャンネル ページ",
+          "views": null,
+          "views_percent": null,
+          "watch_time_hours": null,
+          "watch_time_percent": null,
+          "average_view_duration": null,
+          "impressions": 8,
+          "ctr_percent": 0
+        },
+        {
+          "source": "その他の YouTube 機能",
+          "views": 1,
+          "views_percent": 0.2,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.1,
+          "average_view_duration": null,
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "外部",
+          "views": 1,
+          "views_percent": 0.2,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.1,
+          "average_view_duration": null,
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "再生リスト",
+          "views": null,
+          "views_percent": null,
+          "watch_time_hours": null,
+          "watch_time_percent": null,
+          "average_view_duration": null,
+          "impressions": 1,
+          "ctr_percent": 0
+        }
+      ]
+    },
+    "videos": {
+      "source": "followup-videos-traffic-7d.txt",
+      "total": {
+        "views": 458,
+        "watch_time_hours": 54.6,
+        "average_view_duration": "11:26",
+        "impressions": 4134,
+        "ctr_percent": 3.1
+      },
+      "rows": [
+        {
+          "source": "関連動画",
+          "views": 151,
+          "views_percent": 33.0,
+          "watch_time_hours": 39.4,
+          "watch_time_percent": 72.2,
+          "average_view_duration": "16:03",
+          "impressions": 3114,
+          "ctr_percent": 2.4
+        },
+        {
+          "source": "再生リスト",
+          "views": 43,
+          "views_percent": 9.4,
+          "watch_time_hours": 9.2,
+          "watch_time_percent": 16.9,
+          "average_view_duration": "11:45",
+          "impressions": 63,
+          "ctr_percent": 14.3
+        },
+        {
+          "source": "ブラウジング機能",
+          "views": 230,
+          "views_percent": 50.2,
+          "watch_time_hours": 5.8,
+          "watch_time_percent": 10.6,
+          "average_view_duration": "5:09",
+          "impressions": 758,
+          "ctr_percent": 3.8
+        },
+        {
+          "source": "YouTube 検索",
+          "views": 22,
+          "views_percent": 4.8,
+          "watch_time_hours": 0.1,
+          "watch_time_percent": 0.2,
+          "average_view_duration": "0:28",
+          "impressions": 180,
+          "ctr_percent": 7.2
+        },
+        {
+          "source": "その他の YouTube 機能",
+          "views": 2,
+          "views_percent": 0.4,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": "0:24",
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "外部",
+          "views": 2,
+          "views_percent": 0.4,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": "0:11",
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "直接入力または不明",
+          "views": 7,
+          "views_percent": 1.5,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": "0:10",
+          "impressions": null,
+          "ctr_percent": null
+        },
+        {
+          "source": "チャンネル ページ",
+          "views": 1,
+          "views_percent": 0.2,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": null,
+          "impressions": 19,
+          "ctr_percent": 0
+        }
+      ]
+    }
+  },
+  "detailed_format_retention": {
+    "7d": {
+      "shorts": {
+        "source": "followup-shorts-retention-7d.txt",
+        "total": {
+          "average_view_duration": "0:23",
+          "average_view_percentage": 48.7,
+          "views": 444,
+          "continued_viewing_percent": 25.3
+        },
+        "rows": [
+          {
+            "duration_display": "0:39",
+            "title": "銀河鉄道の夜 🌙 午后の授業",
+            "average_view_duration": "0:14",
+            "average_view_percentage": 38.1,
+            "views": 256,
+            "views_percent": 57.7,
+            "continued_viewing_percent": 13.7,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:55",
+            "title": "おじいさんのランプ 🌙 お前たちの時世はすぎた",
+            "average_view_duration": "0:42",
+            "average_view_percentage": 77.5,
+            "views": 49,
+            "views_percent": 11.0,
+            "continued_viewing_percent": 24.4,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:57",
+            "title": "満願 🌙 八月のおわり、美しいものを見た",
+            "average_view_duration": "0:41",
+            "average_view_percentage": 73.4,
+            "views": 24,
+            "views_percent": 5.4,
+            "continued_viewing_percent": 42.9,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:58",
+            "title": "走れメロス 🌙 信じられているから走るのだ",
+            "average_view_duration": "0:30",
+            "average_view_percentage": 53.3,
+            "views": 23,
+            "views_percent": 5.2,
+            "continued_viewing_percent": 76.2,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:51",
+            "title": "夢十夜 第三夜 🌙 背中の子が言う",
+            "average_view_duration": "0:20",
+            "average_view_percentage": 40.6,
+            "views": 20,
+            "views_percent": 4.5,
+            "continued_viewing_percent": 72.2,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:01",
+            "title": "杜子春 🌙 母の声",
+            "average_view_duration": "0:40",
+            "average_view_percentage": 66.5,
+            "views": 19,
+            "views_percent": 4.3,
+            "continued_viewing_percent": 41.2,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:53",
+            "title": "トロッコ 🌙 われはもう帰んな",
+            "average_view_duration": "0:31",
+            "average_view_percentage": 59.2,
+            "views": 9,
+            "views_percent": 2.0,
+            "continued_viewing_percent": 33.3,
+            "format": "short",
+            "video_id": "WU8t_nOUnu4",
+            "publish_date_display": null,
+            "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+          },
+          {
+            "duration_display": "1:02",
+            "title": "手袋を買いに 🌙 人間ってちっとも恐かないや",
+            "average_view_duration": "0:28",
+            "average_view_percentage": 46.4,
+            "views": 5,
+            "views_percent": 1.1,
+            "continued_viewing_percent": 75.0,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:05",
+            "title": "銀河鉄道の夜 🌙 銀河ステーション",
+            "average_view_duration": "0:28",
+            "average_view_percentage": 44.6,
+            "views": 5,
+            "views_percent": 1.1,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:03",
+            "title": "銀河鉄道の夜 🌙 ほんとうのさいわい",
+            "average_view_duration": "0:18",
+            "average_view_percentage": 29.5,
+            "views": 4,
+            "views_percent": 0.9,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "アヴェ・マリアを、笙で",
+            "average_view_duration": "0:25",
+            "average_view_percentage": 54.6,
+            "views": 3,
+            "views_percent": 0.7,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "シューマン トロイメライ 律｜箏・尺八・笙による和風編曲",
+            "average_view_duration": "0:02",
+            "average_view_percentage": 4.9,
+            "views": 3,
+            "views_percent": 0.7,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "ショパンの前奏曲 第13番を、陰の音階で",
+            "average_view_duration": "0:15",
+            "average_view_percentage": 34.1,
+            "views": 2,
+            "views_percent": 0.5,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "月の沙漠 🌙 箏と尺八で聴く童謡 #童謡 #和風BGM",
+            "average_view_duration": "0:10",
+            "average_view_percentage": 23.9,
+            "views": 2,
+            "views_percent": 0.5,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "グノシエンヌ 第1番｜箏・尺八・笙による和風編曲",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:55",
+            "title": "蜘蛛の糸 🌙 この糸は己のものだぞ",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "未明の薄青｜花明かりの丘・7.6Hz バイノーラルビート #Shorts",
+            "average_view_duration": "0:01",
+            "average_view_percentage": 2.2,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "荒城の月 🌙 箏と尺八で聴く唱歌 #唱歌 #和風BGM",
+            "average_view_duration": "0:07",
+            "average_view_percentage": 17.0,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "冬の夜 🌙 箏と尺八で聴く唱歌 #唱歌 #和風BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "雪（ゆきやこんこ）🌙 箏と尺八で聴く童謡 #童謡 #和風BGM",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 0,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "シューベルトのアヴェ・マリアを、尺八で",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "古民家カフェBGM｜蔵の二階 ☕",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "ベートーヴェン ソナタ Op.79 第2楽章 律｜箏・尺八・笙による和風編曲",
+            "average_view_duration": "0:08",
+            "average_view_percentage": 18.7,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 50.0,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "Op.9-1 律｜箏・尺八・笙による和風編曲",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "バッハのアリオーソを、尺八で",
+            "average_view_duration": "0:04",
+            "average_view_percentage": 8.9,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "冬景色 🌙 箏と尺八で聴く唱歌 #唱歌 #和風BGM",
+            "average_view_duration": "0:33",
+            "average_view_percentage": 73.8,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:01",
+            "title": "ごん狐 🌙 ごん、お前だったのか",
+            "average_view_duration": "0:47",
+            "average_view_percentage": 77.2,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "月夜の山寺 🌙 谷の上の縁",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "アラベスク第2番を、陰の音階で",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "ベートーヴェン 熱情 第2楽章 律｜箏・尺八・笙による和風編曲",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "十五夜お月さん 🌙 箏と尺八で聴く童謡 #童謡 #和風BGM",
+            "average_view_duration": "0:03",
+            "average_view_percentage": 7.9,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "第1番 律・60bpm｜箏・尺八・笙による和風編曲",
+            "average_view_duration": "0:04",
+            "average_view_percentage": 10.2,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "アラベスク第2番 律｜箏・尺八・笙による和風編曲",
+            "average_view_duration": "0:00",
+            "average_view_percentage": 1.8,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:46",
+            "title": "グノーのアヴェ・マリアを、尺八で",
+            "average_view_duration": "0:11",
+            "average_view_percentage": 25.2,
+            "views": 1,
+            "views_percent": 0.2,
+            "continued_viewing_percent": 100,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "0:35",
+            "title": "お正月｜凧も寝るの？【創作歌詞】大みそかの夜",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 0,
+            "views_percent": 0.0,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": "G_VH1hpXWGg",
+            "publish_date_display": null,
+            "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+          },
+          {
+            "duration_display": "0:46",
+            "title": "ジムノペディ　第3番 律・54bpm｜箏・尺八・笙による和風編曲",
+            "average_view_duration": null,
+            "average_view_percentage": null,
+            "views": 0,
+            "views_percent": 0.0,
+            "continued_viewing_percent": null,
+            "format": "short",
+            "video_id": null,
+            "publish_date_display": null
+          }
+        ],
+        "sort_basis": "画面に表示された順序を保持。全動画の取得は未保証。"
+      },
+      "videos": {
+        "source": "followup-videos-retention-7d.txt",
+        "total": {
+          "average_view_percentage": 21.8,
+          "views": 458,
+          "watch_time_hours": 54.6,
+          "net_subscribers": 1,
+          "average_view_duration": "11:26",
+          "impressions": 4134,
+          "ctr_percent": 3.1
+        },
+        "rows": [
+          {
+            "duration_display": "1:04:17",
+            "title": "小川未明『赤いろうそくと人魚』『野ばら』『眠い町』『月夜と眼鏡』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+            "average_view_percentage": 60.7,
+            "views": 40,
+            "views_percent": 8.7,
+            "watch_time_hours": 18.9,
+            "watch_time_percent": 34.5,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "38:59",
+            "impressions": 489,
+            "ctr_percent": 1.6,
+            "format": "video",
+            "video_id": "Kcw6vrgT5rU",
+            "publish_date_display": null,
+            "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+          },
+          {
+            "duration_display": "1:44:35",
+            "title": "新美南吉『手袋を買いに』『ごん狐』『おじいさんのランプ』『狐』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間半",
+            "average_view_percentage": 21.1,
+            "views": 36,
+            "views_percent": 7.9,
+            "watch_time_hours": 10.3,
+            "watch_time_percent": 18.8,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "22:01",
+            "impressions": 304,
+            "ctr_percent": 5.6,
+            "format": "video",
+            "video_id": "RCNsRfjixUU",
+            "publish_date_display": null,
+            "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+          },
+          {
+            "duration_display": "1:04:26",
+            "title": "宮沢賢治『雪渡り』『水仙月の四日』『やまなし』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+            "average_view_percentage": 33.4,
+            "views": 45,
+            "views_percent": 9.8,
+            "watch_time_hours": 9.4,
+            "watch_time_percent": 17.2,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "21:30",
+            "impressions": 230,
+            "ctr_percent": 5.2,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:16:33",
+            "title": "新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+            "average_view_percentage": 9.1,
+            "views": 151,
+            "views_percent": 33.0,
+            "watch_time_hours": 3.3,
+            "watch_time_percent": 6.1,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "6:55",
+            "impressions": 598,
+            "ctr_percent": 3.9,
+            "format": "video",
+            "video_id": "7kps33BFQ7s",
+            "publish_date_display": null,
+            "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+          },
+          {
+            "duration_display": "1:36:40",
+            "title": "古民家カフェBGM｜本棚の間 ☕ 読書・作業用ピアノ | 97 Min Japanese Book Cafe Piano",
+            "average_view_percentage": 43.0,
+            "views": 4,
+            "views_percent": 0.9,
+            "watch_time_hours": 3.1,
+            "watch_time_percent": 5.7,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "41:31",
+            "impressions": 8,
+            "ctr_percent": 12.5,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:42:49",
+            "title": "古民家カフェBGM｜囲炉裏端 ☕ 作業・読書用ピアノ | 103 Min Japanese Cafe Piano",
+            "average_view_percentage": 13.5,
+            "views": 9,
+            "views_percent": 2.0,
+            "watch_time_hours": 2.8,
+            "watch_time_percent": 5.0,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "13:52",
+            "impressions": 6,
+            "ctr_percent": 33.3,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:17:10",
+            "title": "古民家カフェBGM｜土間の午後 ☕ 作業用ピアノ | 77 Min Japanese Cafe Piano",
+            "average_view_percentage": 33.5,
+            "views": 6,
+            "views_percent": 1.3,
+            "watch_time_hours": 2.6,
+            "watch_time_percent": 4.7,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "25:49",
+            "impressions": 4,
+            "ctr_percent": 25.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:27:16",
+            "title": "古民家カフェBGM｜雨の日の窓辺 ☕ 作業用ピアノ | 87 Min Japanese Cafe Piano",
+            "average_view_percentage": 33.4,
+            "views": 4,
+            "views_percent": 0.9,
+            "watch_time_hours": 1.5,
+            "watch_time_percent": 2.7,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "29:08",
+            "impressions": 4,
+            "ctr_percent": 25.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "5:35",
+            "title": "二番線の約束 🌙 同じ歌詞を、昭和と令和の二つの曲で｜The Promise on Platform 2",
+            "average_view_percentage": 18.1,
+            "views": 70,
+            "views_percent": 15.3,
+            "watch_time_hours": 0.9,
+            "watch_time_percent": 1.6,
+            "net_subscribers": 1,
+            "net_subscribers_percent": 100,
+            "average_view_duration": "1:00",
+            "impressions": 1383,
+            "ctr_percent": 1.9,
+            "format": "video",
+            "video_id": "RlKRhZyPm30",
+            "publish_date_display": null,
+            "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+          },
+          {
+            "duration_display": "1:17:19",
+            "title": "太宰治『走れメロス』『満願』『黄金風景』『雪の夜の話』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+            "average_view_percentage": 8.2,
+            "views": 8,
+            "views_percent": 1.8,
+            "watch_time_hours": 0.8,
+            "watch_time_percent": 1.6,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "6:20",
+            "impressions": 78,
+            "ctr_percent": 2.6,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "3:29",
+            "title": "浜千鳥 🌙 和楽器で聴く童謡｜尺八・箏",
+            "average_view_percentage": 26.7,
+            "views": 25,
+            "views_percent": 5.5,
+            "watch_time_hours": 0.4,
+            "watch_time_percent": 0.7,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:55",
+            "impressions": 23,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "2:26:01",
+            "title": "宮沢賢治『銀河鉄道の夜』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜2時間",
+            "average_view_percentage": 4.0,
+            "views": 2,
+            "views_percent": 0.4,
+            "watch_time_hours": 0.2,
+            "watch_time_percent": 0.4,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "5:47",
+            "impressions": 8,
+            "ctr_percent": 25.0,
+            "format": "video",
+            "video_id": "ZmtLfq5yTBs",
+            "publish_date_display": null,
+            "identity_source": "同題個別流入表URLのentity_idを照合。"
+          },
+          {
+            "duration_display": "1:12:36",
+            "title": "Moonlit Cliff Temple 🌙 Japanese Ambient Music for Relaxation & Focus | 73 Min",
+            "average_view_percentage": 2.2,
+            "views": 7,
+            "views_percent": 1.5,
+            "watch_time_hours": 0.2,
+            "watch_time_percent": 0.3,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "1:34",
+            "impressions": 83,
+            "ctr_percent": 4.8,
+            "format": "video",
+            "video_id": "ki3FtFWqT14",
+            "publish_date_display": null,
+            "identity_source": "前回ID付き同題行に一意に一致。今回個別ID再照合は未実施。"
+          },
+          {
+            "duration_display": "1:45:26",
+            "title": "古民家カフェBGM｜冬の薪火 ☕ 作業用ピアノ | 105 Min Japanese Cafe Piano",
+            "average_view_percentage": 0.8,
+            "views": 7,
+            "views_percent": 1.5,
+            "watch_time_hours": 0.1,
+            "watch_time_percent": 0.2,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "0:50",
+            "impressions": 8,
+            "ctr_percent": 12.5,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "5:32",
+            "title": "喫茶みずいろ 🌙 雪の夜の電話を、昭和と令和の二つの曲で｜The Café That Kept a Secret",
+            "average_view_percentage": 7.7,
+            "views": 13,
+            "views_percent": 2.8,
+            "watch_time_hours": 0.1,
+            "watch_time_percent": 0.2,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "0:25",
+            "impressions": 745,
+            "ctr_percent": 1.2,
+            "format": "video",
+            "video_id": "sicEoHgUyzQ",
+            "publish_date_display": null,
+            "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+          },
+          {
+            "duration_display": "1:37:27",
+            "title": "古民家カフェBGM｜小春日和 ☕ 作業・読書用ピアノ | 97 Min Japanese Cafe Piano",
+            "average_view_percentage": 0.4,
+            "views": 4,
+            "views_percent": 0.9,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "0:23",
+            "impressions": 6,
+            "ctr_percent": 16.7,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "4:31",
+            "title": "夕焼け小焼け 🍁 和楽器で聴く童謡｜箏・尺八・笙",
+            "average_view_percentage": 7.7,
+            "views": 4,
+            "views_percent": 0.9,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:20",
+            "impressions": 8,
+            "ctr_percent": 12.5,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "3:00:01",
+            "title": "5Hz to 10Hz Binaural Beats | Morning Glories at Dawn — Japanese Summer Ambient | 3 Hours",
+            "average_view_percentage": 0.7,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "1:18",
+            "impressions": 4,
+            "ctr_percent": 25.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "3:00:01",
+            "title": "4Hz to 1.5Hz Binaural Beats | Moonshadow Cove — Japanese Koto & Strings | 3 Hours",
+            "average_view_percentage": 0.6,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "1:05",
+            "impressions": 3,
+            "ctr_percent": 33.3,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:43:47",
+            "title": "古民家カフェBGM｜蔵の二階 ☕ 作業用ピアノ | 104 Min Japanese Cafe Piano",
+            "average_view_percentage": 0.2,
+            "views": 5,
+            "views_percent": 1.1,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "0:13",
+            "impressions": 6,
+            "ctr_percent": 16.7,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "3:38",
+            "title": "七つの子 🍁 和楽器で聴く童謡｜尺八・箏",
+            "average_view_percentage": 8.9,
+            "views": 3,
+            "views_percent": 0.7,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:19",
+            "impressions": 20,
+            "ctr_percent": 15.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "4:02",
+            "title": "十五夜お月さん 🌙 和楽器で聴く童謡｜尺八・箏",
+            "average_view_percentage": 11.3,
+            "views": 2,
+            "views_percent": 0.4,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:27",
+            "impressions": 6,
+            "ctr_percent": 33.3,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:29:26",
+            "title": "古民家カフェBGM｜紅葉の中庭 ☕ 作業用ピアノ | 89 Min Japanese Cafe Piano",
+            "average_view_percentage": 0.2,
+            "views": 4,
+            "views_percent": 0.9,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": "0:12",
+            "impressions": 4,
+            "ctr_percent": 25.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "4:31",
+            "title": "虫のこえ 🌙 和楽器で聴く唱歌｜箏・尺八",
+            "average_view_percentage": 16.6,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:45",
+            "impressions": 5,
+            "ctr_percent": 20.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "4:14",
+            "title": "赤とんぼ 🍁 和楽器で聴く童謡｜箏・尺八・笙",
+            "average_view_percentage": 6.8,
+            "views": 2,
+            "views_percent": 0.4,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:17",
+            "impressions": 8,
+            "ctr_percent": 25.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "11:31",
+            "title": "Raindrop Prelude on Koto and Shakuhachi — Chopin, Four Preludes from Op. 28",
+            "average_view_percentage": 2.6,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:17",
+            "impressions": 2,
+            "ctr_percent": 50.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:59:04",
+            "title": "Silent Night, Slowed to Two Hours 🌙 Koto and Shakuhachi Japanese Christmas Ambient | 2 Hours",
+            "average_view_percentage": 0.2,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:13",
+            "impressions": 1,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "31:27",
+            "title": "Moonlit Sea of Clouds 🌙 Japanese Ambient Music for Relaxation & Focus | 31 Min",
+            "average_view_percentage": 0.7,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:12",
+            "impressions": 5,
+            "ctr_percent": 20.0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "1:01:32",
+            "title": "Moonlit Tea House 🌙 Japanese Ambient Music for Relaxation & Focus | 62 Min",
+            "average_view_percentage": 0.2,
+            "views": 1,
+            "views_percent": 0.2,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": 0,
+            "net_subscribers_percent": 0,
+            "average_view_duration": "0:08",
+            "impressions": 16,
+            "ctr_percent": 6.3,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          },
+          {
+            "duration_display": "58:12",
+            "title": "Moonlit Silver Grass 🌙 Japanese Ambient Music with Cricket Sounds | 58 Min",
+            "average_view_percentage": null,
+            "views": 0,
+            "views_percent": 0.0,
+            "watch_time_hours": 0.0,
+            "watch_time_percent": 0.0,
+            "net_subscribers": null,
+            "net_subscribers_percent": null,
+            "average_view_duration": null,
+            "impressions": 9,
+            "ctr_percent": 0,
+            "format": "video",
+            "video_id": null,
+            "publish_date_display": null
+          }
+        ],
+        "sort_basis": "画面に表示された順序を保持。全動画の取得は未保証。"
+      }
+    }
+  },
+  "format_metrics": {
+    "7d": {
+      "videos": {
+        "views": 458,
+        "impressions": 4134,
+        "impressions_display": "4134",
+        "ctr_percent": 3.1,
+        "average_view_duration": "11:26",
+        "traffic_percent": {
+          "関連動画": 33.0,
+          "再生リスト": 9.4,
+          "ブラウジング機能": 50.2,
+          "YouTube 検索": 4.8,
+          "その他の YouTube 機能": 0.4,
+          "外部": 0.4,
+          "直接入力または不明": 1.5,
+          "チャンネル ページ": 0.2
+        },
+        "watch_time_hours": 54.6,
+        "average_view_percentage": 21.8,
+        "net_subscribers": 1,
+        "detailed_ctr_percent": 3.1
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "impressions_display": "0",
+        "ctr_percent": 0.0,
+        "average_view_duration": "0:00",
+        "traffic_percent": {},
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "shorts": {
+        "views": 444,
+        "engaged_views": 130,
+        "likes_net": 8,
+        "net_subscribers": 1,
+        "continued_viewing_percent": 25.3,
+        "swiped_away_percent": null,
+        "traffic_percent": {
+          "ブラウジング機能": 0.5,
+          "ショート フィード": 87.4,
+          "YouTube 検索": 11.7,
+          "直接入力または不明": 0.0,
+          "チャンネル ページ": null,
+          "その他の YouTube 機能": 0.2,
+          "外部": 0.2,
+          "再生リスト": null
+        },
+        "watch_time_hours": 1.0,
+        "average_view_percentage": 48.7,
+        "average_view_duration": "0:23",
+        "thumbnail_impressions": 1289,
+        "thumbnail_ctr_percent": 1.6,
+        "thumbnail_metrics_scope": "詳細モードのショート集計。ショートフィード欄のインプレッションとCTRは未表示。"
+      },
+      "views_by_format_card": {
+        "videos": 458,
+        "shorts": 444,
+        "live": 0
+      },
+      "all_traffic_percent": {},
+      "net_subscribers_by_format_card": {}
+    },
+    "28d": {
+      "videos": {
+        "views": 1243,
+        "impressions": null,
+        "impressions_display": "1.2万",
+        "ctr_percent": 3.0,
+        "average_view_duration": "8:19",
+        "traffic_percent": {
+          "ブラウジング機能": 54.5,
+          "関連動画": 30.1,
+          "YouTube 検索": 5.6,
+          "再生リスト": 3.5,
+          "チャンネル ページ": 2.6
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "live": {
+        "views": 2,
+        "impressions": 6,
+        "impressions_display": "6",
+        "ctr_percent": 33.3,
+        "average_view_duration": "0:02",
+        "traffic_percent": {
+          "チャンネル ページ": 100.0
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null,
+        "net_subscribers": null
+      },
+      "shorts": {
+        "views": 1407,
+        "engaged_views": 436,
+        "likes_net": 60,
+        "net_subscribers": 4,
+        "continued_viewing_percent": 31.4,
+        "swiped_away_percent": 68.6,
+        "traffic_percent": {
+          "ショート フィード": 78.5,
+          "YouTube 検索": 17.1,
+          "チャンネル ページ": 2.9,
+          "その他の YouTube 機能": 0.7,
+          "外部": 0.4
+        },
+        "watch_time_hours": null,
+        "average_view_percentage": null
+      },
+      "views_by_format_card": {
+        "videos": 1243,
+        "shorts": 1407,
+        "live": 2
+      },
+      "all_traffic_percent": {},
+      "net_subscribers_by_format_card": {}
+    }
+  },
+  "overview_minus_format_card_views": {
+    "7d": 0,
+    "28d": 0
+  },
+  "latest_content": {
+    "7d": {
+      "title": "二番線の約束 🌙 昭和版と令和版、どっちが好き？｜The Promise on Platform 2 #Shorts",
+      "video_id": "j5Npjt6mxPU",
+      "elapsed_time_display": "最初の 5 分間",
+      "views": 0,
+      "average_view_percentage": null,
+      "average_view_duration": null,
+      "ctr_percent": null,
+      "likes": null,
+      "format": "short",
+      "related_7d_detail": null,
+      "identity_source": "whispers-dashboard.txtの最新種別見出しと分析リンク。",
+      "decision": "公開後カードと7日集計は別期間。公開後の経過とフィード分母を揃えた動画間比較は未実施。小標本のため変更判断は保留。"
+    },
+    "28d": {
+      "title": "二番線の約束 🌙 昭和版と令和版、どっちが好き？｜The Promise on Platform 2 #Shorts",
+      "video_id": "j5Npjt6mxPU",
+      "elapsed_time_display": "最初の 5 分間",
+      "views": 0,
+      "average_view_percentage": null,
+      "average_view_duration": null,
+      "ctr_percent": null,
+      "likes": null,
+      "format": "short",
+      "related_7d_detail": null,
+      "identity_source": "whispers-dashboard.txtの最新種別見出しと分析リンク。",
+      "decision": "公開後カードと7日集計は別期間。公開後の経過とフィード分母を揃えた動画間比較は未実施。小標本のため変更判断は保留。"
+    }
+  },
+  "latest_dashboard_observations": [
+    {
+      "source": "whispers-dashboard.txt",
+      "source_saved_at_utc": "2026-12-30T12:02:02.036956+00:00",
+      "video_id": "j5Npjt6mxPU",
+      "elapsed_time_display": "最初の 1分",
+      "views": 0,
+      "average_view_percentage": null,
+      "average_view_duration": null,
+      "ctr_percent": null,
+      "likes": null
+    }
+  ],
+  "supplemental_dashboard_sources": [
+    {
+      "file": "whispers-dashboard.txt",
+      "source_saved_at_utc": "2026-12-30T12:02:02.036956+00:00",
+      "timestamp_note": "保存時刻。画面取得と保存の間には短い処理時間がある。",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw",
+      "sha256": "d6e2323ada148029cedad0ee0c8725f2329fd1f1ad0c4b4d5cede626aff0c76e",
+      "identity_verified": true
+    }
+  ],
+  "raw_sources": [
+    {
+      "file": "content-live-28d.txt",
+      "captured_at_utc": "2026-12-30T12:06:30.423Z",
+      "captured_at_jst": "2026-12-30T21:06:30.423000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/02～2026/12/29",
+      "screenshot": "content-live-28d.png",
+      "sha256": "ac0ba4447b4e739838f9e23d87293dc9950ad4f7f8109f6d6a946490ff72a365",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content"
+    },
+    {
+      "file": "content-live-7d.txt",
+      "captured_at_utc": "2026-12-30T12:06:32.405Z",
+      "captured_at_jst": "2026-12-30T21:06:32.405000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": "content-live-7d.png",
+      "sha256": "4cbcf32748415c5fdfc6119873689c2961cdebdabbffb4777b4205c10fa04ddd",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content"
+    },
+    {
+      "file": "content-shorts-28d.txt",
+      "captured_at_utc": "2026-12-30T12:06:19.789Z",
+      "captured_at_jst": "2026-12-30T21:06:19.789000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/02～2026/12/29",
+      "screenshot": "content-shorts-28d.png",
+      "sha256": "49ab5cc26f9f5cc53fca5fc266ce32a09f4053cf72ecdae9b10a1124245e7417",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content"
+    },
+    {
+      "file": "content-shorts-7d.txt",
+      "captured_at_utc": "2026-12-30T12:06:21.912Z",
+      "captured_at_jst": "2026-12-30T21:06:21.912000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": "content-shorts-7d.png",
+      "sha256": "f414e9fd5333ed4b30f54c04e14b60d419ca0e2fd856db75f009ea88755f6c5b",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content"
+    },
+    {
+      "file": "content-videos-28d.txt",
+      "captured_at_utc": "2026-12-30T12:06:07.307Z",
+      "captured_at_jst": "2026-12-30T21:06:07.307000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/02～2026/12/29",
+      "screenshot": "content-videos-28d.png",
+      "sha256": "6a9f4e55a2caa8defed8a843d32335566ef011b63377c55d7ee9fadb7e5a64d6",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content"
+    },
+    {
+      "file": "content-videos-7d.txt",
+      "captured_at_utc": "2026-12-30T12:06:09.597Z",
+      "captured_at_jst": "2026-12-30T21:06:09.597000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": "content-videos-7d.png",
+      "sha256": "f1e76c7c821377d1bfaa180c2a9dbebe1bf860c8b932673c772ed4b2fa4ab959",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content"
+    },
+    {
+      "file": "followup-ginga-traffic-7d.txt",
+      "captured_at_utc": "2026-12-30T12:07:25.242Z",
+      "captured_at_jst": "2026-12-30T21:07:25.242000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": null,
+      "sha256": "be50bab9fb59644cf421b726de3551175ed4bdc488302d5c04644daab78feec3",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=VIDEO&entity_id=ZmtLfq5yTBs&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27VIDEO_ON_DEMAND%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-koharubiyori-traffic-28d.txt",
+      "captured_at_utc": "2026-12-30T12:07:47.385Z",
+      "captured_at_jst": "2026-12-30T21:07:47.385000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/02～2026/12/29",
+      "screenshot": null,
+      "sha256": "08148ebb11edaf23bb11c90a18abd7255e56cc80fdd619ffcb4fda4988303acb",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=VIDEO&entity_id=xQTjB-nWbqk&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=AVERAGE_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-koharubiyori-traffic-7d.txt",
+      "captured_at_utc": "2026-12-30T12:07:34.619Z",
+      "captured_at_jst": "2026-12-30T21:07:34.619000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": null,
+      "sha256": "dda42bf3de1a78839c2596b8ac4a8740d3f67c49004f9cbaec32e259dd6867dc",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=VIDEO&entity_id=xQTjB-nWbqk&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=AVERAGE_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-shorts-retention-7d.txt",
+      "captured_at_utc": "2026-12-30T12:07:17.144Z",
+      "captured_at_jst": "2026-12-30T21:07:17.144000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": null,
+      "sha256": "ba1fd20ee71c77664687b97d03b9fed14733dc9a5d5d6574920dfe438812a1be",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCx4mLEohO3XCVxZajUynLzw&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=SHORTS_FEED_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-shorts-traffic-7d.txt",
+      "captured_at_utc": "2026-12-30T12:07:07.072Z",
+      "captured_at_jst": "2026-12-30T21:07:07.072000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": null,
+      "sha256": "df32d67d825bcf4d7b153d1c6234abf57e495e60766d1375a0235a37e00765d3",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCx4mLEohO3XCVxZajUynLzw&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=AVERAGE_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-videos-retention-7d.txt",
+      "captured_at_utc": "2026-12-30T12:06:55.978Z",
+      "captured_at_jst": "2026-12-30T21:06:55.978000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": null,
+      "sha256": "0d884f06f1242383d7f369820029be6efd9717403c365f61b52088712080c02f",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCx4mLEohO3XCVxZajUynLzw&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27VIDEO_ON_DEMAND%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "followup-videos-traffic-7d.txt",
+      "captured_at_utc": "2026-12-30T12:06:44.728Z",
+      "captured_at_jst": "2026-12-30T21:06:44.728000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": null,
+      "sha256": "e1ab8cbc0785567371db1277e76d6be63bd657c8300e3c2cae75719f7c41d805",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCx4mLEohO3XCVxZajUynLzw&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27VIDEO_ON_DEMAND%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=week&explore_type=TABLE_AND_CHART&metric=AVERAGE_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=TRAFFIC_SOURCE_TYPE&o_column=AVERAGE_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC"
+    },
+    {
+      "file": "overview-28d.txt",
+      "captured_at_utc": "2026-12-30T12:05:53.628Z",
+      "captured_at_jst": "2026-12-30T21:05:53.628000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/02～2026/12/29",
+      "screenshot": "overview-28d.png",
+      "sha256": "65f3196a6b3ca667bbeb4db6ee30ec5da5d35d1c22b5b25006e087f34eb9bff2",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_overview"
+    },
+    {
+      "file": "overview-7d.txt",
+      "captured_at_utc": "2026-12-30T12:05:56.159Z",
+      "captured_at_jst": "2026-12-30T21:05:56.159000+09:00",
+      "identity_verified": true,
+      "visible_period": "2026/12/23～2026/12/29",
+      "screenshot": "overview-7d.png",
+      "sha256": "ad875719d94f193cfaaeddc2c93f4fafecd72d4b59e9e599f43693c001455fb2",
+      "url": "https://studio.youtube.com/channel/UCx4mLEohO3XCVxZajUynLzw/analytics/hub_overview"
+    }
+  ],
+  "capture_window_utc": {
+    "start": "2026-12-30T12:05:53.628Z",
+    "end": "2026-12-30T12:07:47.385Z"
+  },
+  "acquired_at_jst": {
+    "start": "2026-12-30T21:05:53.628000+09:00",
+    "end": "2026-12-30T21:07:47.385000+09:00"
+  },
+  "overview_supplemental_screenshots": [],
+  "comparison_to_previous_record": {
+    "previous_date_jst": "2026-12-29",
+    "previous_attempt_date_jst": "2026-12-29",
+    "previous_attempt_status": "completed_with_limitations",
+    "comparison_gap_days": 1,
+    "actual_capture_start_gap_hours": 24.046,
+    "intervening_missing_dates": [],
+    "note": "12/29の記録と重複する移動窓を比較。7日窓から12/22が外れ12/29が入り、28日窓から12/1が外れ12/29が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは今回未確認。",
+    "overview": {
+      "7d": {
+        "views": 44,
+        "watch_time_hours": 3.6,
+        "net_subscribers": 1
+      },
+      "28d": {
+        "views": 76,
+        "watch_time_hours": 11.4,
+        "net_subscribers": 1
+      }
+    },
+    "current_subscribers_delta": 0,
+    "realtime_48h_views_delta": -43,
+    "format_7d": {
+      "shorts": {
+        "views": -15,
+        "engaged_views": -9,
+        "likes_net": 1,
+        "net_subscribers": 0,
+        "continued_viewing_percent": -1.5,
+        "watch_time_hours": -0.2,
+        "average_view_percentage": -8.3,
+        "thumbnail_impressions": -73,
+        "thumbnail_ctr_percent": -0.3
+      },
+      "videos": {
+        "views": 59,
+        "impressions": 748,
+        "ctr_percent": -0.1,
+        "watch_time_hours": 3.8,
+        "average_view_percentage": -2.4,
+        "net_subscribers": 0,
+        "detailed_ctr_percent": -0.1
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "ctr_percent": 0.0
+      }
+    },
+    "format_28d": {
+      "shorts": {
+        "views": -3,
+        "engaged_views": -1,
+        "likes_net": 1,
+        "net_subscribers": 0,
+        "continued_viewing_percent": -0.2,
+        "swiped_away_percent": 0.2
+      },
+      "videos": {
+        "views": 79,
+        "ctr_percent": -0.1
+      },
+      "live": {
+        "views": 0,
+        "impressions": 0,
+        "ctr_percent": 0.0
+      }
+    },
+    "realtime_48h_views_percent_delta": -17.8
+  },
+  "video_sample_comparison": {
+    "period": "7d",
+    "note": "一意に同題で一致する前回行との表示比較。ID未照合行の同一性や同じ公開後経過は未確認。",
+    "rows": [
+      {
+        "format": "shorts",
+        "title": "銀河鉄道の夜 🌙 午后の授業",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:39",
+          "title": "銀河鉄道の夜 🌙 午后の授業",
+          "average_view_duration": "0:14",
+          "average_view_percentage": 38.1,
+          "views": 256,
+          "views_percent": 55.8,
+          "continued_viewing_percent": 13.7,
+          "format": "short",
+          "video_id": "7bXmN4SNVlA",
+          "publish_date_display": null,
+          "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+        },
+        "current": {
+          "duration_display": "0:39",
+          "title": "銀河鉄道の夜 🌙 午后の授業",
+          "average_view_duration": "0:14",
+          "average_view_percentage": 38.1,
+          "views": 256,
+          "views_percent": 57.7,
+          "continued_viewing_percent": 13.7,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 1.9,
+          "continued_viewing_percent": 0.0
+        }
+      },
+      {
+        "format": "shorts",
+        "title": "おじいさんのランプ 🌙 お前たちの時世はすぎた",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:55",
+          "title": "おじいさんのランプ 🌙 お前たちの時世はすぎた",
+          "average_view_duration": "0:42",
+          "average_view_percentage": 77.5,
+          "views": 49,
+          "views_percent": 10.7,
+          "continued_viewing_percent": 24.4,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "0:55",
+          "title": "おじいさんのランプ 🌙 お前たちの時世はすぎた",
+          "average_view_duration": "0:42",
+          "average_view_percentage": 77.5,
+          "views": 49,
+          "views_percent": 11.0,
+          "continued_viewing_percent": 24.4,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 0.3,
+          "continued_viewing_percent": 0.0
+        }
+      },
+      {
+        "format": "shorts",
+        "title": "満願 🌙 八月のおわり、美しいものを見た",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:57",
+          "title": "満願 🌙 八月のおわり、美しいものを見た",
+          "average_view_duration": "0:41",
+          "average_view_percentage": 73.4,
+          "views": 24,
+          "views_percent": 5.2,
+          "continued_viewing_percent": 42.9,
+          "format": "short",
+          "video_id": "PMlL6ai8xzE",
+          "publish_date_display": null,
+          "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+        },
+        "current": {
+          "duration_display": "0:57",
+          "title": "満願 🌙 八月のおわり、美しいものを見た",
+          "average_view_duration": "0:41",
+          "average_view_percentage": 73.4,
+          "views": 24,
+          "views_percent": 5.4,
+          "continued_viewing_percent": 42.9,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 0.2,
+          "continued_viewing_percent": 0.0
+        }
+      },
+      {
+        "format": "shorts",
+        "title": "走れメロス 🌙 信じられているから走るのだ",
+        "video_id": null,
+        "previous": {
+          "duration_display": "0:58",
+          "title": "走れメロス 🌙 信じられているから走るのだ",
+          "average_view_duration": "0:30",
+          "average_view_percentage": 53.3,
+          "views": 23,
+          "views_percent": 5.0,
+          "continued_viewing_percent": 76.2,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "0:58",
+          "title": "走れメロス 🌙 信じられているから走るのだ",
+          "average_view_duration": "0:30",
+          "average_view_percentage": 53.3,
+          "views": 23,
+          "views_percent": 5.2,
+          "continued_viewing_percent": 76.2,
+          "format": "short",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": 0,
+          "views_percent": 0.2,
+          "continued_viewing_percent": 0.0
+        }
+      },
+      {
+        "format": "videos",
+        "title": "小川未明『赤いろうそくと人魚』『野ばら』『眠い町』『月夜と眼鏡』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+        "video_id": null,
+        "previous": {
+          "duration_display": "1:04:17",
+          "title": "小川未明『赤いろうそくと人魚』『野ばら』『眠い町』『月夜と眼鏡』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+          "average_view_percentage": 62.9,
+          "views": 40,
+          "views_percent": 10.0,
+          "watch_time_hours": 20.9,
+          "watch_time_percent": 41.1,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "40:25",
+          "impressions": 445,
+          "ctr_percent": 1.8,
+          "format": "video",
+          "video_id": "Kcw6vrgT5rU",
+          "publish_date_display": null,
+          "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+        },
+        "current": {
+          "duration_display": "1:04:17",
+          "title": "小川未明『赤いろうそくと人魚』『野ばら』『眠い町』『月夜と眼鏡』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+          "average_view_percentage": 60.7,
+          "views": 40,
+          "views_percent": 8.7,
+          "watch_time_hours": 18.9,
+          "watch_time_percent": 34.5,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "38:59",
+          "impressions": 489,
+          "ctr_percent": 1.6,
+          "format": "video",
+          "video_id": "Kcw6vrgT5rU",
+          "publish_date_display": null,
+          "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+        },
+        "delta": {
+          "average_view_percentage": -2.2,
+          "views": 0,
+          "views_percent": -1.3,
+          "watch_time_hours": -2.0,
+          "watch_time_percent": -6.6,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": 44,
+          "ctr_percent": -0.2
+        }
+      },
+      {
+        "format": "videos",
+        "title": "新美南吉『手袋を買いに』『ごん狐』『おじいさんのランプ』『狐』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間半",
+        "video_id": null,
+        "previous": {
+          "duration_display": "1:44:35",
+          "title": "新美南吉『手袋を買いに』『ごん狐』『おじいさんのランプ』『狐』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間半",
+          "average_view_percentage": 21.1,
+          "views": 48,
+          "views_percent": 12.0,
+          "watch_time_hours": 13.6,
+          "watch_time_percent": 26.8,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "22:04",
+          "impressions": 475,
+          "ctr_percent": 4.0,
+          "format": "video",
+          "video_id": "RCNsRfjixUU",
+          "publish_date_display": null,
+          "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+        },
+        "current": {
+          "duration_display": "1:44:35",
+          "title": "新美南吉『手袋を買いに』『ごん狐』『おじいさんのランプ』『狐』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間半",
+          "average_view_percentage": 21.1,
+          "views": 36,
+          "views_percent": 7.9,
+          "watch_time_hours": 10.3,
+          "watch_time_percent": 18.8,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "22:01",
+          "impressions": 304,
+          "ctr_percent": 5.6,
+          "format": "video",
+          "video_id": "RCNsRfjixUU",
+          "publish_date_display": null,
+          "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+        },
+        "delta": {
+          "average_view_percentage": 0.0,
+          "views": -12,
+          "views_percent": -4.1,
+          "watch_time_hours": -3.3,
+          "watch_time_percent": -8.0,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": -171,
+          "ctr_percent": 1.6
+        }
+      },
+      {
+        "format": "videos",
+        "title": "宮沢賢治『雪渡り』『水仙月の四日』『やまなし』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+        "video_id": null,
+        "previous": {
+          "duration_display": "1:04:26",
+          "title": "宮沢賢治『雪渡り』『水仙月の四日』『やまなし』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+          "average_view_percentage": 35.9,
+          "views": 51,
+          "views_percent": 12.8,
+          "watch_time_hours": 11.6,
+          "watch_time_percent": 22.8,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "23:07",
+          "impressions": 253,
+          "ctr_percent": 5.5,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "current": {
+          "duration_display": "1:04:26",
+          "title": "宮沢賢治『雪渡り』『水仙月の四日』『やまなし』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+          "average_view_percentage": 33.4,
+          "views": 45,
+          "views_percent": 9.8,
+          "watch_time_hours": 9.4,
+          "watch_time_percent": 17.2,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "21:30",
+          "impressions": 230,
+          "ctr_percent": 5.2,
+          "format": "video",
+          "video_id": null,
+          "publish_date_display": null
+        },
+        "delta": {
+          "average_view_percentage": -2.5,
+          "views": -6,
+          "views_percent": -3.0,
+          "watch_time_hours": -2.2,
+          "watch_time_percent": -5.6,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": -23,
+          "ctr_percent": -0.3
+        }
+      },
+      {
+        "format": "videos",
+        "title": "新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+        "video_id": "7kps33BFQ7s",
+        "previous": {
+          "duration_display": "1:16:33",
+          "title": "新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+          "average_view_percentage": 6.4,
+          "views": 128,
+          "views_percent": 32.1,
+          "watch_time_hours": 2.0,
+          "watch_time_percent": 4.0,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "4:52",
+          "impressions": 530,
+          "ctr_percent": 4.0,
+          "format": "video",
+          "video_id": "7kps33BFQ7s",
+          "publish_date_display": null,
+          "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+        },
+        "current": {
+          "duration_display": "1:16:33",
+          "title": "新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+          "average_view_percentage": 9.1,
+          "views": 151,
+          "views_percent": 33.0,
+          "watch_time_hours": 3.3,
+          "watch_time_percent": 6.1,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "average_view_duration": "6:55",
+          "impressions": 598,
+          "ctr_percent": 3.9,
+          "format": "video",
+          "video_id": "7kps33BFQ7s",
+          "publish_date_display": null,
+          "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+        },
+        "delta": {
+          "average_view_percentage": 2.7,
+          "views": 23,
+          "views_percent": 0.9,
+          "watch_time_hours": 1.3,
+          "watch_time_percent": 2.1,
+          "net_subscribers": 0,
+          "net_subscribers_percent": 0,
+          "impressions": 68,
+          "ctr_percent": -0.1
+        }
+      }
+    ]
+  },
+  "sharing": {
+    "repository": "yasukawa1980/youtube",
+    "branch": "bgm/production",
+    "shared_scope": "数値と検証結果のreport.json。原文と画面証拠はMacの一時フォルダ。",
+    "raw_sources_location": "/private/tmp/youtube-analytics-2026-12-30/whispers-of-japan"
+  },
+  "publication_constraints_respected": "Studioの動画・設定・公開状態・予約・コメントは変更なし。",
+  "studio_measurement_notice": {
+    "notice": null,
+    "source": "overview-28d.txt",
+    "status": "not_displayed",
+    "comparison_limit": "共視聴等の寄与量や反映遅延の個別影響は未確認。"
+  },
+  "data_quality": {
+    "channel_identity_verified_on_all_sources": true,
+    "core_sources_validated": 8,
+    "additional_detail_sources": 7,
+    "flags": [
+      "12/29の記録と重複する移動窓を比較。7日窓から12/22が外れ12/29が入り、28日窓から12/1が外れ12/29が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは今回未確認。",
+      "下部の流入・エンゲージメントカードは主要指標の選択期間とは独立して28日表示。",
+      "7日スワイプ率・形式別登録純増合計カードは未取得。",
+      "形式別28日再生時間・平均割合・長尺/ライブ登録純増と7日ライブ時間は未取得でnull。平均から逆算しない。",
+      "公開日時・個別フィード分母は未取得。公開後同条件比較は未実施。",
+      "時間は小数1桁の丸め。合計差を補正しない。",
+      "最新カード・ダッシュボードは取得時点・丸めが異なる。—はnull。",
+      "共視聴・反映時点の個別影響は未確認。",
+      "最新動画に7日詳細表の一致行なし。別画面・期間で欠測を補完しない。",
+      "公式元投稿とTeamYouTubeの更新を確認。一般利用者の返信は事実判断の根拠にしない。",
+      "7日個別回数・時間・平均は—でnull。28日外部行は未表示。",
+      "「午后の授業」は継続対象であり今日の最新動画ではない。公開後エンゲージメント画面だけを再確認し、概要・リーチの今回値はnull。",
+      "28日長尺インプレッション1.2万は丸め表示。数値null・表示保持。",
+      "最新ショートの平均割合・高評価は—でnull。公開後1～5分の観測。",
+      "個別回数・平均・時間は反映や分母の差が未確認。表示を保持し、逆算しない。"
+    ]
+  },
+  "shorts_long_average_review": {
+    "period": {
+      "start": "2026-12-23",
+      "end": "2026-12-29"
+    },
+    "rows": [],
+    "interpretation": "100%超の表示を保持。継続率とは別指標。原因未確定で、回数・平均から再生時間を逆算しない。"
+  },
+  "recommendations": [
+    {
+      "id": "whispers-reading-related-traffic",
+      "status": "既存候補を維持・流入構成と同条件比較待ち",
+      "proposal": "次の朗読企画の比較候補に宮沢賢治に加えて新美南吉・小川未明を入れる。睡眠用途・声の入り・尺を揃え、公開後7日の関連動画経由時間と登録純増を同条件で比べる。",
+      "evidence": "7日長尺は50.8→54.6時間、関連45.9→39.4時間、再生リスト0.0→9.2時間。小川未明20.9→18.9時間、旧新美南吉13.6→10.3時間。作品ごとの流入時間は未取得。",
+      "execution": "提案記録のみ。制作・投稿・設定変更は行わない。"
+    },
+    {
+      "id": "whispers-ginga-gogo-opening-review",
+      "status": "公開約75時間で同値を再確認・冒頭比較待ち",
+      "proposal": "「銀河鉄道の夜 🌙 午后の授業」の冒頭の声入り・画・字幕を、同尺・同じ公開後経過の朗読ショートと比較する。フィード継続率と視聴開始後の平均時間を分けて評価し、次作の冒頭改善候補を検討する。",
+      "evidence": "公開後エンゲージメント48・平均14秒・割合38%・継続13.7%。前日と同値、維持率グラフ表示あり。同尺・同じ公開後経過の比較は未実施。",
+      "execution": "提案記録のみ。制作・投稿・設定・公開状態変更は行わない。"
+    }
+  ],
+  "facts": [
+    "7日（12/23～12/29）は902回・55.6時間・登録純増+2。28日（12/02～12/29）は2652回・117.6時間・登録純増+6。現在登録75人。",
+    "48時間241→198回。上位表示は「新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間」63回、「二番線の約束 🌙 同じ歌詞を、昭和と令和の二つの曲で｜The Promise on Platform 2」27回、「喫茶みずいろ 🌙 雪の夜の電話を、昭和と令和の二つの曲で｜The Café That Kept a Secret」14回。",
+    "7日長尺458回・54.6時間・平均11:26・平均割合21.8%。インプレッション4134、CTR3.1%。",
+    "7日ショート444回・エンゲージ130・1.0時間。平均0:23・割合48.7%・継続25.3%。28日継続31.4%・スワイプ68.6%。",
+    "概要と形式別視聴合計は7日・28日とも一致。再生時間の丸め差は補正しない。",
+    "公式ショート表示・リーチ問題は12/21更新の解決済みを12/30に再確認。個別チャンネルへの影響・回復や長尺への影響は未確認。",
+    "12/29記録から7dの移動窓は858→902回、52.0→55.6時間、登録純増+1→+2。1日差の移動窓比較であり、日別実績ではない。",
+    "12/29記録から28dの移動窓は2576→2652回、106.2→117.6時間、登録純増+5→+6。1日差の移動窓比較であり、日別実績ではない。",
+    "現在登録者75→75人。移動窓の純増とは別。",
+    "最新「二番線の約束 🌙 昭和版と令和版、どっちが好き？｜The Promise on Platform 2 #Shorts」（j5Npjt6mxPU、short）は概要最初の 5 分間・0回・平均割合None%・高評価None。先に取得したダッシュボードは最初の 1分・0回・平均割合None・高評価None。Noneは未表示。取得時刻と丸めの違いを保持。",
+    "新美南吉（手袋など）の7日表示は48→36回、13.6→10.3時間、平均22:04→22:01、割合21.1→21.1%。個別流入別の時間は未取得。",
+    "小川未明の7日表示は40→40回、20.9→18.9時間、平均40:25→38:59、割合62.9→60.7%。個別流入別の時間は未取得。",
+    "新美南吉（花のき村など）の7日表示は128→151回、2.0→3.3時間、平均4:52→6:55、割合6.4→9.1%。個別流入別の時間は未取得。",
+    "長尺関連動画は148→151回、45.9→39.4時間、平均18:54→16:03。",
+    "長尺ブラウジング機能は214→230回、4.7→5.8時間、平均4:28→5:09。",
+    "長尺再生リストは2→43回、0.0→9.2時間、平均0:13→11:45。",
+    "継続対象「午后の授業」は今日の最新「二番線の約束」ショートとは別。公開約75時間のエンゲージメント画面は前日と同じ48エンゲージ、平均14秒・割合38%、継続13.7%・スワイプ86.3%、高評価2・共有0。維持率グラフ表示あり。",
+    "最新の二番線ショートは開始時公開後1分0回・平均割合/高評価—、概要5分も0回・平均割合/高評価—。公開直後で評価を保留。"
+  ],
+  "platform_issue_notice": {
+    "title": "[解決済み] YouTube ショートの視聴回数が0回と表示される、または視聴回数が急減する",
+    "url": "https://support.google.com/youtube/thread/482115875",
+    "author_display": "Alexanderia - TeamYouTube（元投稿）／Vernielyne - TeamYouTube（更新）",
+    "source": "official-shorts-issue.txt",
+    "source_sha256": "da17f5fe1e5c3f0497176c45a01346d55ca1b5b3cf1fbfd6a2044e79e197ebab",
+    "captured_at_utc": "2026-12-30T12:08:30.767Z",
+    "posted_relative_time_display": null,
+    "last_edited_relative_time_display": null,
+    "reported_update_date": "2026-12-21",
+    "status": "resolved",
+    "changed_from_previous": false,
+    "previous_status": "resolved",
+    "summary": "12/21更新の解決済み表示を再確認。個別動画の低視聴が必ずしも技術的問題とは限らないとの案内。状態変更なし。",
+    "individual_channel_impact": "両チャンネルがこの問題で受けた影響や、個別動画の回復は未確認。",
+    "scope_limit": "更新された元投稿とTeamYouTubeの更新だけを根拠とする。一般ユーザーの返信から長尺への影響などを推定しない。",
+    "follow_up": "個別動画は同じ公開後経過と露出分母を揃えて観測する。",
+    "studio_notice_source": null,
+    "studio_notice_displayed": false,
+    "posted_date_display": "2026年12月21日",
+    "last_edited_date_display": "2026年12月22日"
+  },
+  "individual_video_traffic_7d": {
+    "traffic": {
+      "source": "followup-ginga-traffic-7d.txt",
+      "total": {
+        "views": 2,
+        "watch_time_hours": 0.2,
+        "average_view_duration": "5:47",
+        "impressions": 8,
+        "ctr_percent": 25.0
+      },
+      "rows": [
+        {
+          "source": "ブラウジング機能",
+          "views": 2,
+          "views_percent": 100,
+          "watch_time_hours": 0.2,
+          "watch_time_percent": 100,
+          "average_view_duration": "5:47",
+          "impressions": 4,
+          "ctr_percent": 50.0
+        },
+        {
+          "source": "YouTube 検索",
+          "views": null,
+          "views_percent": null,
+          "watch_time_hours": null,
+          "watch_time_percent": null,
+          "average_view_duration": null,
+          "impressions": 4,
+          "ctr_percent": 0
+        }
+      ],
+      "video_id": "ZmtLfq5yTBs",
+      "title": "宮沢賢治『銀河鉄道の夜』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜2時間",
+      "period": {
+        "start": "2026-12-23",
+        "end": "2026-12-29"
+      }
+    }
+  },
+  "individual_video_traffic_comparison": {
+    "previous_date_jst": "2026-12-29",
+    "comparison_gap_days": 1,
+    "video_id": "ZmtLfq5yTBs",
+    "total": {
+      "views": -2,
+      "watch_time_hours": 0.0,
+      "impressions": -21,
+      "ctr_percent": 18.1
+    },
+    "note": "12/29の記録と重複する移動窓を比較。7日窓から12/22が外れ12/29が入り、28日窓から12/1が外れ12/29が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは今回未確認。"
+  },
+  "measurement_outlier_review": {
+    "video_id": "xQTjB-nWbqk",
+    "title": "古民家カフェBGM｜小春日和 ☕",
+    "status": "7日個別値未表示・28日検索突出値を継続観測",
+    "period": {
+      "start": "2026-12-23",
+      "end": "2026-12-29"
+    },
+    "duration_display": "0:46",
+    "duration_identity_source": "前回までの個別動画照合記録。",
+    "views": null,
+    "watch_time_hours": null,
+    "average_view_duration": null,
+    "average_view_percentage": null,
+    "continued_viewing_percent": null,
+    "individual_traffic": {
+      "source": "followup-koharubiyori-traffic-7d.txt",
+      "total": {
+        "views": null,
+        "watch_time_hours": null,
+        "average_view_duration": null,
+        "impressions": 3,
+        "ctr_percent": 0
+      },
+      "rows": [
+        {
+          "source": "YouTube 検索",
+          "views": null,
+          "views_percent": null,
+          "watch_time_hours": null,
+          "watch_time_percent": null,
+          "average_view_duration": null,
+          "impressions": 3,
+          "ctr_percent": 0
+        }
+      ]
+    },
+    "individual_traffic_28d": {
+      "source": "followup-koharubiyori-traffic-28d.txt",
+      "total": {
+        "views": 7,
+        "watch_time_hours": 0.9,
+        "average_view_duration": "17:18",
+        "impressions": 44,
+        "ctr_percent": 4.6
+      },
+      "rows": [
+        {
+          "source": "YouTube 検索",
+          "views": 6,
+          "views_percent": 85.7,
+          "watch_time_hours": 0.9,
+          "watch_time_percent": 99.7,
+          "average_view_duration": "25:52",
+          "impressions": 30,
+          "ctr_percent": 3.3
+        },
+        {
+          "source": "再生リスト",
+          "views": 1,
+          "views_percent": 14.3,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.4,
+          "average_view_duration": "0:11",
+          "impressions": 14,
+          "ctr_percent": 7.1
+        },
+        {
+          "source": "直接入力または不明",
+          "views": 0,
+          "views_percent": 0.0,
+          "watch_time_hours": 0.0,
+          "watch_time_percent": 0.0,
+          "average_view_duration": null,
+          "impressions": null,
+          "ctr_percent": null
+        }
+      ]
+    },
+    "search_7d": {
+      "source": "YouTube 検索",
+      "views": null,
+      "views_percent": null,
+      "watch_time_hours": null,
+      "watch_time_percent": null,
+      "average_view_duration": null,
+      "impressions": 3,
+      "ctr_percent": 0
+    },
+    "external_28d": null,
+    "external_referrers": null,
+    "retention_same_title_candidates": [],
+    "retention_identity_note": "今回7日の維持率表に同題行なし。個別流入URLのIDを確認。割合と継続はnull。",
+    "previous_date_jst": "2026-12-29",
+    "previous_7d_measurement": {
+      "period": {
+        "start": "2026-12-22",
+        "end": "2026-12-28"
+      },
+      "views": null,
+      "watch_time_hours": null,
+      "average_view_duration": null,
+      "average_view_percentage": null
+    },
+    "historical_outlier_reference": {
+      "record_date_jst": "2026-12-04",
+      "period": {
+        "start": "2026-11-27",
+        "end": "2026-12-03"
+      },
+      "views": 5,
+      "average_view_duration": "1:14:14",
+      "average_view_percentage": 9683.0
+    },
+    "comparison": "7日個別の回数・時間・平均は—。28日7回・0.9時間・平均17:18、検索平均25:52は前回同様。外部行は未表示。原因解消や外部0と断定しない。",
+    "interpretation": "通常視聴回数と平均時間の分母は確認していない。平均・回数から再生時間を逆算しない。7日では以前の突出平均が見えず28日外部の突出値は残る。改善/悪化や不正再生と断定しない。",
+    "follow_up": "7日と28日・検索と外部を分けて継続観測。欠測はnull。",
+    "data_availability_note": "7日個別回数・時間・平均は—でnull。28日外部行は未表示。"
+  },
+  "new_reading_observation": {
+    "video_id": "RCNsRfjixUU",
+    "period": {
+      "start": "2026-12-23",
+      "end": "2026-12-29"
+    },
+    "metrics": {
+      "duration_display": "1:44:35",
+      "title": "新美南吉『手袋を買いに』『ごん狐』『おじいさんのランプ』『狐』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間半",
+      "average_view_percentage": 21.1,
+      "views": 36,
+      "views_percent": 7.9,
+      "watch_time_hours": 10.3,
+      "watch_time_percent": 18.8,
+      "net_subscribers": 0,
+      "net_subscribers_percent": 0,
+      "average_view_duration": "22:01",
+      "impressions": 304,
+      "ctr_percent": 5.6,
+      "format": "video",
+      "video_id": "RCNsRfjixUU",
+      "publish_date_display": null,
+      "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+    },
+    "realtime_48h_views": null,
+    "publication_elapsed_hours": null,
+    "note": "個別48時間値と公開後経過は未取得。同条件比較は未実施。"
+  },
+  "new_ogawa_reading_observation": {
+    "video_id": "Kcw6vrgT5rU",
+    "period": {
+      "start": "2026-12-23",
+      "end": "2026-12-29"
+    },
+    "metrics": {
+      "duration_display": "1:04:17",
+      "title": "小川未明『赤いろうそくと人魚』『野ばら』『眠い町』『月夜と眼鏡』🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+      "average_view_percentage": 60.7,
+      "views": 40,
+      "views_percent": 8.7,
+      "watch_time_hours": 18.9,
+      "watch_time_percent": 34.5,
+      "net_subscribers": 0,
+      "net_subscribers_percent": 0,
+      "average_view_duration": "38:59",
+      "impressions": 489,
+      "ctr_percent": 1.6,
+      "format": "video",
+      "video_id": "Kcw6vrgT5rU",
+      "publish_date_display": null,
+      "identity_source": "前回ID付き同題行に一意に一致。今回個別IDの再照合は未実施。"
+    },
+    "realtime_48h_views": null,
+    "publication_elapsed_hours": null,
+    "note": "個別48時間値と公開後経過は未取得。同条件比較は未実施。"
+  },
+  "recent_long_video_observations": [
+    {
+      "metrics": {
+        "duration_display": "1:12:36",
+        "title": "Moonlit Cliff Temple 🌙 Japanese Ambient Music for Relaxation & Focus | 73 Min",
+        "average_view_percentage": 2.2,
+        "views": 7,
+        "views_percent": 1.5,
+        "watch_time_hours": 0.2,
+        "watch_time_percent": 0.3,
+        "net_subscribers": 0,
+        "net_subscribers_percent": 0,
+        "average_view_duration": "1:34",
+        "impressions": 83,
+        "ctr_percent": 4.8,
+        "format": "video",
+        "video_id": "ki3FtFWqT14",
+        "publish_date_display": null,
+        "identity_source": "前回ID付き同題行に一意に一致。今回個別ID再照合は未実施。"
+      },
+      "period": {
+        "start": "2026-12-23",
+        "end": "2026-12-29"
+      },
+      "note": "表示範囲の7日値。公開後経過未確認。"
+    },
+    {
+      "metrics": {
+        "duration_display": "1:16:33",
+        "title": "新美南吉『花のき村と盗人たち』『去年の木』『赤い蝋燭』ほか全11編 🌙 睡眠用朗読｜静かな女性の声とやさしいBGM｜1時間",
+        "average_view_percentage": 9.1,
+        "views": 151,
+        "views_percent": 33.0,
+        "watch_time_hours": 3.3,
+        "watch_time_percent": 6.1,
+        "net_subscribers": 0,
+        "net_subscribers_percent": 0,
+        "average_view_duration": "6:55",
+        "impressions": 598,
+        "ctr_percent": 3.9,
+        "format": "video",
+        "video_id": "7kps33BFQ7s",
+        "publish_date_display": null,
+        "identity_source": "同題ダッシュボードURL・最新動画見出しとIDを照合。"
+      },
+      "period": {
+        "start": "2026-12-23",
+        "end": "2026-12-29"
+      },
+      "realtime_48h_views": 63,
+      "publication_elapsed_hours": null,
+      "note": "7日151回・3.3時間と48時間63回は別期間。正確な公開後経過は未取得。回数と平均から再生時間を逆算しない。"
+    }
+  ],
+  "supplemental_latest_video_sources": [
+    {
+      "file": "latest-published-engagement.txt",
+      "screenshot": "latest-published-engagement.png",
+      "captured_at_utc": "2026-12-30T12:08:03.213Z",
+      "url": "https://studio.youtube.com/video/7bXmN4SNVlA/analytics/hub_engagement",
+      "sha256": "bc824eb1bfc522b05481a365119887d4ab5df0755c4390cf1b6b3afb6cb4b406",
+      "screenshot_sha256": "3992e682631841caa69fa98eb8bb6cb5e2b1453a4f0841c3bd964e044e90611f",
+      "video_id": "7bXmN4SNVlA",
+      "channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+      "identity_verified": true,
+      "visible_period": "公開後",
+      "metrics_basis": "画面の画像とアクセシビリティ表示を照合。"
+    }
+  ],
+  "latest_published_video_followup": {
+    "video_id": "7bXmN4SNVlA",
+    "title": "銀河鉄道の夜 🌙 午后の授業",
+    "format": "short",
+    "duration_display": "0:39",
+    "period_display": "公開後",
+    "monitored_since_date_jst": "2026-12-27",
+    "is_current_latest": false,
+    "chart_range_display": "2026/12/27 18:00～2026/12/30 21:07",
+    "chart_timezone": null,
+    "publication_elapsed_approx_hours": 75,
+    "views": null,
+    "watch_time_hours": null,
+    "net_subscribers": null,
+    "engaged_views": 48,
+    "average_view_duration": "0:14",
+    "average_view_percentage": 38,
+    "average_view_percentage_source": "latest-published-engagement.png（7日詳細38.1%）",
+    "continued_viewing_percent": 13.7,
+    "swiped_away_percent": 86.3,
+    "likes": 2,
+    "shares": 0,
+    "traffic_percent": null,
+    "realtime_48h_views": null,
+    "unique_viewers_display": null,
+    "audience_retention_graph": "表示あり。冒頭から低下する曲線を目視。時点ごとの厳密な割合は未取得。",
+    "source_files": [
+      "latest-published-engagement.txt"
+    ],
+    "interpretation": "公開後のエンゲージメント画面で前日同値を確認。今回は概要とリーチを再取得せず、それらの公開後数値はnull。7日表の256回を公開後総回数の代用にしない。"
+  },
+  "monitored_published_video_comparison": {
+    "previous_date_jst": "2026-12-29",
+    "previous_elapsed_approx_hours": 51,
+    "current_elapsed_approx_hours": 75,
+    "video_id": "7bXmN4SNVlA",
+    "numeric_delta": {
+      "publication_elapsed_approx_hours": 24,
+      "engaged_views": 0,
+      "average_view_percentage": 0,
+      "continued_viewing_percent": 0.0,
+      "swiped_away_percent": 0.0,
+      "likes": 0,
+      "shares": 0
+    },
+    "note": "エンゲージメント画面だけを再取得。平均時間・割合・継続・エンゲージ数・高評価・共有の表示は同値。"
+  },
+  "hypotheses": [
+    "長尺再生時間の増加と関連動画経由時間の減少が同時に表示されている。再生リスト経由時間の増加を含む流入構成の変化と整合するが、どの動画・リストが増えた原因かは未確認。",
+    "再生リストの移動窓増分は前日の反映修正も含む可能性があるため、新規9.2時間獲得や施策効果とは扱わない。",
+    "公開直後の最新ショート0回は内容や障害を判断する根拠として不足。継続対象の「午后の授業」は既存の冒頭比較候補を維持。"
+  ],
+  "recommendation_tracking": [
+    {
+      "id": "whispers-koharubiyori-measurement-followup",
+      "status": "既存欠測と突出値を継続観測",
+      "reason": "7日個別の回数・時間・平均は—。28日7回・0.9時間・平均17:18、検索平均25:52は前回同様。外部行は未表示。原因解消や外部0と断定しない。"
+    },
+    {
+      "id": "whispers-browse-watch-time-decrease",
+      "status": "流入構成変化を継続観測",
+      "reason": "関連45.9→39.4時間、ブラウジング4.7→5.8時間、再生リスト0.0→9.2時間。個別リスト・動画の寄与と反映の影響は未確認。"
+    }
+  ],
+  "multi_day_review": {
+    "observations": [
+      {
+        "record_date_jst": "2026-12-02",
+        "collection_date_jst": "2026-12-02",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-11-25",
+          "end": "2026-12-01"
+        },
+        "views_7d": 375,
+        "watch_time_hours_7d": 21.4,
+        "long_watch_time_hours_7d": 20.0,
+        "shorts_watch_time_hours_7d": 1.4,
+        "long_related_watch_time_hours_7d": 17.6,
+        "current_subscribers": 69,
+        "realtime_48h_views": 70
+      },
+      {
+        "record_date_jst": "2026-12-03",
+        "collection_date_jst": "2026-12-03",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-11-26",
+          "end": "2026-12-02"
+        },
+        "views_7d": 356,
+        "watch_time_hours_7d": 16.2,
+        "long_watch_time_hours_7d": 14.7,
+        "shorts_watch_time_hours_7d": 1.4,
+        "long_related_watch_time_hours_7d": 13.6,
+        "current_subscribers": 69,
+        "realtime_48h_views": 81
+      },
+      {
+        "record_date_jst": "2026-12-04",
+        "collection_date_jst": "2026-12-04",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-11-27",
+          "end": "2026-12-03"
+        },
+        "views_7d": 349,
+        "watch_time_hours_7d": 11.6,
+        "long_watch_time_hours_7d": 10.2,
+        "shorts_watch_time_hours_7d": 1.4,
+        "long_related_watch_time_hours_7d": 9.1,
+        "current_subscribers": 69,
+        "realtime_48h_views": 85
+      },
+      {
+        "record_date_jst": "2026-12-05",
+        "collection_date_jst": "2026-12-05",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-11-28",
+          "end": "2026-12-04"
+        },
+        "views_7d": 317,
+        "watch_time_hours_7d": 6.3,
+        "long_watch_time_hours_7d": 6.1,
+        "shorts_watch_time_hours_7d": 0.2,
+        "long_related_watch_time_hours_7d": 5.0,
+        "current_subscribers": 69,
+        "realtime_48h_views": 57
+      },
+      {
+        "record_date_jst": "2026-12-06",
+        "collection_date_jst": "2026-12-06",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-11-29",
+          "end": "2026-12-05"
+        },
+        "views_7d": 261,
+        "watch_time_hours_7d": 1.6,
+        "long_watch_time_hours_7d": 1.4,
+        "shorts_watch_time_hours_7d": 0.2,
+        "long_related_watch_time_hours_7d": 0.7,
+        "current_subscribers": 69,
+        "realtime_48h_views": 110
+      },
+      {
+        "record_date_jst": "2026-12-07",
+        "collection_date_jst": "2026-12-07",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-11-30",
+          "end": "2026-12-06"
+        },
+        "views_7d": 332,
+        "watch_time_hours_7d": 1.9,
+        "long_watch_time_hours_7d": 1.5,
+        "shorts_watch_time_hours_7d": 0.4,
+        "long_related_watch_time_hours_7d": 0.9,
+        "current_subscribers": 70,
+        "realtime_48h_views": 178
+      },
+      {
+        "record_date_jst": "2026-12-08",
+        "collection_date_jst": "2026-12-08",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-01",
+          "end": "2026-12-07"
+        },
+        "views_7d": 378,
+        "watch_time_hours_7d": 6.0,
+        "long_watch_time_hours_7d": 4.7,
+        "shorts_watch_time_hours_7d": 1.3,
+        "long_related_watch_time_hours_7d": 3.4,
+        "current_subscribers": 70,
+        "realtime_48h_views": 172
+      },
+      {
+        "record_date_jst": "2026-12-09",
+        "collection_date_jst": "2026-12-09",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-02",
+          "end": "2026-12-08"
+        },
+        "views_7d": 424,
+        "watch_time_hours_7d": 7.1,
+        "long_watch_time_hours_7d": 5.6,
+        "shorts_watch_time_hours_7d": 1.4,
+        "long_related_watch_time_hours_7d": 3.1,
+        "current_subscribers": 71,
+        "realtime_48h_views": 129
+      },
+      {
+        "record_date_jst": "2026-12-10",
+        "collection_date_jst": "2026-12-10",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-03",
+          "end": "2026-12-09"
+        },
+        "views_7d": 403,
+        "watch_time_hours_7d": 7.7,
+        "long_watch_time_hours_7d": 6.4,
+        "shorts_watch_time_hours_7d": 1.4,
+        "long_related_watch_time_hours_7d": 3.1,
+        "current_subscribers": 71,
+        "realtime_48h_views": 107
+      },
+      {
+        "record_date_jst": "2026-12-11",
+        "collection_date_jst": "2026-12-11",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-04",
+          "end": "2026-12-10"
+        },
+        "views_7d": 514,
+        "watch_time_hours_7d": 11.6,
+        "long_watch_time_hours_7d": 10.0,
+        "shorts_watch_time_hours_7d": 1.6,
+        "long_related_watch_time_hours_7d": 5.5,
+        "current_subscribers": 71,
+        "realtime_48h_views": 185
+      },
+      {
+        "record_date_jst": "2026-12-12",
+        "collection_date_jst": "2026-12-12",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-05",
+          "end": "2026-12-11"
+        },
+        "views_7d": 624,
+        "watch_time_hours_7d": 17.1,
+        "long_watch_time_hours_7d": 15.4,
+        "shorts_watch_time_hours_7d": 1.7,
+        "long_related_watch_time_hours_7d": 5.9,
+        "current_subscribers": 71,
+        "realtime_48h_views": 270
+      },
+      {
+        "record_date_jst": "2026-12-13",
+        "collection_date_jst": "2026-12-13",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-06",
+          "end": "2026-12-12"
+        },
+        "views_7d": 709,
+        "watch_time_hours_7d": 21.3,
+        "long_watch_time_hours_7d": 19.6,
+        "shorts_watch_time_hours_7d": 1.7,
+        "long_related_watch_time_hours_7d": 6.4,
+        "current_subscribers": 71,
+        "realtime_48h_views": 300
+      },
+      {
+        "record_date_jst": "2026-12-14",
+        "status": "unavailable",
+        "visible_period": null,
+        "views_7d": null,
+        "watch_time_hours_7d": null,
+        "long_watch_time_hours_7d": null,
+        "shorts_watch_time_hours_7d": null,
+        "long_related_watch_time_hours_7d": null,
+        "current_subscribers": null,
+        "realtime_48h_views": null
+      },
+      {
+        "record_date_jst": "2026-12-15",
+        "collection_date_jst": "2026-12-15",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-08",
+          "end": "2026-12-14"
+        },
+        "views_7d": 725,
+        "watch_time_hours_7d": 26.6,
+        "long_watch_time_hours_7d": 25.8,
+        "shorts_watch_time_hours_7d": 0.9,
+        "long_related_watch_time_hours_7d": 12.7,
+        "current_subscribers": 71,
+        "realtime_48h_views": 199
+      },
+      {
+        "record_date_jst": "2026-12-16",
+        "collection_date_jst": "2026-12-16",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-09",
+          "end": "2026-12-15"
+        },
+        "views_7d": 788,
+        "watch_time_hours_7d": 29.0,
+        "long_watch_time_hours_7d": 28.0,
+        "shorts_watch_time_hours_7d": 1.0,
+        "long_related_watch_time_hours_7d": 15.9,
+        "current_subscribers": 71,
+        "realtime_48h_views": 204
+      },
+      {
+        "record_date_jst": "2026-12-17",
+        "collection_date_jst": "2026-12-18",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-10",
+          "end": "2026-12-16"
+        },
+        "views_7d": 856,
+        "watch_time_hours_7d": 28.7,
+        "long_watch_time_hours_7d": 27.4,
+        "shorts_watch_time_hours_7d": 1.3,
+        "long_related_watch_time_hours_7d": 16.9,
+        "current_subscribers": 73,
+        "realtime_48h_views": 170
+      },
+      {
+        "record_date_jst": "2026-12-18",
+        "collection_date_jst": "2026-12-18",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-11",
+          "end": "2026-12-17"
+        },
+        "views_7d": 778,
+        "watch_time_hours_7d": 25.2,
+        "long_watch_time_hours_7d": 24.1,
+        "shorts_watch_time_hours_7d": 1.1,
+        "long_related_watch_time_hours_7d": 14.9,
+        "current_subscribers": 73,
+        "realtime_48h_views": 139
+      },
+      {
+        "record_date_jst": "2026-12-19",
+        "collection_date_jst": "2026-12-19",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-12",
+          "end": "2026-12-18"
+        },
+        "views_7d": 691,
+        "watch_time_hours_7d": 19.9,
+        "long_watch_time_hours_7d": 18.8,
+        "shorts_watch_time_hours_7d": 1.1,
+        "long_related_watch_time_hours_7d": 14.7,
+        "current_subscribers": 73,
+        "realtime_48h_views": 91
+      },
+      {
+        "record_date_jst": "2026-12-20",
+        "collection_date_jst": "2026-12-20",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-13",
+          "end": "2026-12-19"
+        },
+        "views_7d": 617,
+        "watch_time_hours_7d": 17.5,
+        "long_watch_time_hours_7d": 16.4,
+        "shorts_watch_time_hours_7d": 1.1,
+        "long_related_watch_time_hours_7d": 16.0,
+        "current_subscribers": 73,
+        "realtime_48h_views": 87
+      },
+      {
+        "record_date_jst": "2026-12-21",
+        "collection_date_jst": "2026-12-21",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-14",
+          "end": "2026-12-20"
+        },
+        "views_7d": 612,
+        "watch_time_hours_7d": 22.3,
+        "long_watch_time_hours_7d": 21.4,
+        "shorts_watch_time_hours_7d": 0.9,
+        "long_related_watch_time_hours_7d": 19.4,
+        "current_subscribers": 73,
+        "realtime_48h_views": 205
+      },
+      {
+        "record_date_jst": "2026-12-22",
+        "collection_date_jst": "2026-12-22",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-15",
+          "end": "2026-12-21"
+        },
+        "views_7d": 616,
+        "watch_time_hours_7d": 21.5,
+        "long_watch_time_hours_7d": 20.5,
+        "shorts_watch_time_hours_7d": 1.0,
+        "long_related_watch_time_hours_7d": 16.2,
+        "current_subscribers": 73,
+        "realtime_48h_views": 216
+      },
+      {
+        "record_date_jst": "2026-12-23",
+        "collection_date_jst": "2026-12-23",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-16",
+          "end": "2026-12-22"
+        },
+        "views_7d": 541,
+        "watch_time_hours_7d": 26.0,
+        "long_watch_time_hours_7d": 25.0,
+        "shorts_watch_time_hours_7d": 1.0,
+        "long_related_watch_time_hours_7d": 18.5,
+        "current_subscribers": 74,
+        "realtime_48h_views": 132
+      },
+      {
+        "record_date_jst": "2026-12-24",
+        "collection_date_jst": "2026-12-24",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-17",
+          "end": "2026-12-23"
+        },
+        "views_7d": 531,
+        "watch_time_hours_7d": 38.9,
+        "long_watch_time_hours_7d": 38.0,
+        "shorts_watch_time_hours_7d": 0.9,
+        "long_related_watch_time_hours_7d": 30.5,
+        "current_subscribers": 74,
+        "realtime_48h_views": 137
+      },
+      {
+        "record_date_jst": "2026-12-25",
+        "collection_date_jst": "2026-12-25",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-18",
+          "end": "2026-12-24"
+        },
+        "views_7d": 520,
+        "watch_time_hours_7d": 43.6,
+        "long_watch_time_hours_7d": 42.8,
+        "shorts_watch_time_hours_7d": 0.9,
+        "long_related_watch_time_hours_7d": 35.0,
+        "current_subscribers": 74,
+        "realtime_48h_views": 119
+      },
+      {
+        "record_date_jst": "2026-12-26",
+        "collection_date_jst": "2026-12-26",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-19",
+          "end": "2026-12-25"
+        },
+        "views_7d": 523,
+        "watch_time_hours_7d": 48.1,
+        "long_watch_time_hours_7d": 47.2,
+        "shorts_watch_time_hours_7d": 0.9,
+        "long_related_watch_time_hours_7d": 37.5,
+        "current_subscribers": 74,
+        "realtime_48h_views": 108
+      },
+      {
+        "record_date_jst": "2026-12-27",
+        "collection_date_jst": "2026-12-27",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-20",
+          "end": "2026-12-26"
+        },
+        "views_7d": 560,
+        "watch_time_hours_7d": 53.5,
+        "long_watch_time_hours_7d": 52.5,
+        "shorts_watch_time_hours_7d": 1.0,
+        "long_related_watch_time_hours_7d": 43.1,
+        "current_subscribers": 74,
+        "realtime_48h_views": 408
+      },
+      {
+        "record_date_jst": "2026-12-28",
+        "collection_date_jst": "2026-12-28",
+        "status": "unavailable_browser_connection",
+        "visible_period": null,
+        "views_7d": null,
+        "watch_time_hours_7d": null,
+        "long_watch_time_hours_7d": null,
+        "shorts_watch_time_hours_7d": null,
+        "long_related_watch_time_hours_7d": null,
+        "current_subscribers": null,
+        "realtime_48h_views": null
+      },
+      {
+        "record_date_jst": "2026-12-29",
+        "collection_date_jst": "2026-12-29",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-22",
+          "end": "2026-12-28"
+        },
+        "views_7d": 858,
+        "watch_time_hours_7d": 52.0,
+        "long_watch_time_hours_7d": 50.8,
+        "shorts_watch_time_hours_7d": 1.2,
+        "long_related_watch_time_hours_7d": 45.9,
+        "current_subscribers": 75,
+        "realtime_48h_views": 241
+      },
+      {
+        "record_date_jst": "2026-12-30",
+        "collection_date_jst": "2026-12-30",
+        "status": "completed_with_limitations",
+        "visible_period": {
+          "start": "2026-12-23",
+          "end": "2026-12-29"
+        },
+        "views_7d": 902,
+        "watch_time_hours_7d": 55.6,
+        "long_watch_time_hours_7d": 54.6,
+        "shorts_watch_time_hours_7d": 1.0,
+        "long_related_watch_time_hours_7d": 39.4,
+        "current_subscribers": 75,
+        "realtime_48h_views": 198
+      }
+    ],
+    "interpretation": "移動窓で日別実績ではない。過去の欠測を保持。12/29の成功記録と比較。"
+  }
+}
