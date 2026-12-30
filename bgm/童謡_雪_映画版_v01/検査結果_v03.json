@@ -1,0 +1,178 @@
+{
+  "元絵": {
+    "S07.png": "8f2ada7da6dc23a8e1ed632f450f49bd7a248caa64257b093f0dcab8d6bbfe5b",
+    "S17.png": "e9b8a6edff665c0b14b294462c7e1c753ac3e68afb35cf7e48bfee0c0c514473"
+  },
+  "v02動画": {
+    "S07_Relax_v01.mp4": "919e58fcb292043413e207288bd7fcb710699d23a24308ce3febe7eb84a09a81",
+    "S15_Relax_v01.mp4": "1bcbbfbc6a13af39f5228410a63aa44e4b8f60f05ac80334cf52e9525dd3ad84",
+    "S17_Relax_v01.mp4": "d2358df2cbc07a3d2ef8b55c26dba3d83938740256e267f976d69f3d5b499a92"
+  },
+  "cuts": {
+    "7": [
+      [
+        1039,
+        1147,
+        null,
+        null,
+        "立ったまま外を眺める。両足を画面に残す"
+      ],
+      [
+        1147,
+        1193,
+        0,
+        24,
+        "柴犬が敷居の先をのぞく。顔の寄り"
+      ]
+    ],
+    "15": [
+      [
+        1946,
+        2056,
+        0,
+        86,
+        "女の子と犬"
+      ],
+      [
+        2056,
+        2134,
+        86,
+        164,
+        "柴犬の鼻先を追う。等速"
+      ],
+      [
+        2134,
+        2162,
+        164,
+        179,
+        "ふたりの笑顔に戻る"
+      ]
+    ],
+    "17": [
+      [
+        2350,
+        2396,
+        0,
+        23,
+        "赤い手袋で粉雪を受ける。手元の寄り"
+      ],
+      [
+        2396,
+        2541,
+        null,
+        null,
+        "手元の雪を目で追う。降雪と次場面への重なりを含む"
+      ]
+    ]
+  },
+  "雪_映画版_v02.mp4": {
+    "sha256": "1cda64b8bda50b3b2340701a1d7f87cd3ff89b629a9663a61c2426ffbe0968ff",
+    "bytes": 135239373,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "3738"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "7302"
+    },
+    "audio_packets_identical": 7302,
+    "decoded": true,
+    "pts": 3738
+  },
+  "雪_映画版_v03.mp4": {
+    "sha256": "0f4ae3a6d554dd2d54ecd5ccb1dc1d04016c69f1474cc9c2cf7e88fd2150428f",
+    "bytes": 133088139,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "3738"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "7302"
+    },
+    "audio_packets_identical": 7302,
+    "decoded": true,
+    "pts": 3738
+  },
+  "雪_映画版_v03_スマホ試写.mp4": {
+    "sha256": "123e467a3f0704fc04a08cf80cb68bcb96bbbb78b3511ba79cc2f600a1bffd70",
+    "bytes": 27707175,
+    "video": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "3738"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "155.750000",
+      "nb_frames": "7302"
+    },
+    "audio_packets_identical": 7302,
+    "decoded": true,
+    "pts": 3738
+  },
+  "checks": {
+    "replaced": 561,
+    "unchanged": 3177,
+    "draw_checks": 643,
+    "max_draw_mae": 3.8870193544238685,
+    "max_unchanged_mae": 1.8431069958847737,
+    "mean_unchanged_mae": 0.13955560405915524
+  },
+  "修正3場面_上下比較_無音.mp4": {
+    "sha256": "ddcd13fb410f46aca64c6eed0bf911d82f75186efcfb2ec337853df043102dc5",
+    "video": {
+      "width": 960,
+      "height": 1224,
+      "duration": "23.083333",
+      "nb_frames": "554"
+    },
+    "decode": "OK",
+    "sections": [
+      [
+        "玄関で雪を見る",
+        1039,
+        1193
+      ],
+      [
+        "鼻の雪",
+        1946,
+        2162
+      ],
+      [
+        "手袋に積もった雪",
+        2350,
+        2534
+      ]
+    ]
+  }
+}
