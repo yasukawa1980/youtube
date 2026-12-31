@@ -1,0 +1,45 @@
+genre: waves
+volume: 16
+slug: wave16
+dir: /Users/ryo/youtube/bgm/WAVE16_かまくらの灯り
+# ★2026/10/8〜の標準：題字は [用途, 名前]。
+title_lines:
+- 雪の夜に眠る
+- かまくらの灯り
+thumb_sub: 4Hz バイノーラルビート
+thumb:
+  sub_family: jp
+runtime: 3 HOURS
+# ★画題は「山里の雪の夜。かまくら3つと中の灯り」。人物・降る雪・月・星・祭壇・炎を出さない巻。
+# ★サムネの地は本編と別に起こした専用画（Codexの生成後に置く）。
+background: /Users/ryo/youtube/bgm/WAVE16_かまくらの灯り/画像/wave16_サムネ_v1.png
+cta: true
+thumb_layout:
+  brand: 260
+  t1: 370
+  sub: 840
+images:
+- wave16_01_雪の暮れ方.png
+- wave16_02_灯ともる頃.png
+- wave16_03_かまくらの夜.png
+- wave16_04_夜更けの雪あかり.png
+- wave16_05_未明のかまくら.png
+scenes:
+- 雪の暮れ方
+- 灯ともる頃
+- かまくらの夜
+- 夜更けの雪あかり
+- 未明のかまくら
+
+video:
+  still: true
+  card: /Users/ryo/youtube/bgm/WAVE05_雪明かりの書院/画像/エンドカード_waves.png
+  xfade: 10
+  supersample: [1920, 1080]
+  zoom_max: 1.0
+  encode: {vcodec: libx264, preset: fast, crf: 18}
+  card_len: 15
+  card_xfade: 2
+
+# ★実際の本編は bgmkit ではなく wavekit/連続合成.py（音）と wavekit/静止本編.py（映像）で作る。
+#   この yaml はサムネ生成と設定の記録のためだけに置いている。

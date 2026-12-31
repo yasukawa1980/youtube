@@ -1,0 +1,649 @@
+{
+  "work": "WAVE16「かまくらの灯り」",
+  "channel": "Whispers of Japan",
+  "series": "Waves of Japan",
+  "prompt": "画像プロンプト.md",
+  "prompt_file_sha256": "940514bb8cfd9081bac0be45d3907793fe9784981542b0477ed8a2f27ec58d98",
+  "generator": "OpenAI内蔵画像生成。各コードブロックの全文を使用。第3場面原版を直接の編集元として第1・2・4・5場面を作成。サムネは第3場面の完成PNGを参照して専用プロンプトで生成。",
+  "generated_at_source": "生成ツール出力PNGの更新日時（JST）。finished_atは完成PNGの更新日時。",
+  "finishing": "原版は無加工で保存。本編は中心66%の縦切りに合わせ、5枚に同じ非等倍の位置別リサンプリングを適用。第3場面の画素を基準に各編集原版の色・光量を反映し、暖色の明るさと全体の露出を調整。サムネはLanczos拡大と暗部補正。",
+  "luma_method": "Pillow RGB→L、Rec.601、0〜255。割合は%。サムネは168×94にLanczos縮小後、左56列の輝度中央値。",
+  "shift_method": "第3場面の完成PNGとのずれ推定。13地点の104px四方で輝度を半径1.2pxのガウスぼかし後、XY勾配の正規化相互相関を各軸±5pxで探索し、ピークを放物線補間。max_pxは測定地点の推定距離の最大。自己比較は0。",
+  "region_centers_xy": {
+    "行灯": [
+      1254,
+      751
+    ],
+    "入口": [
+      1227,
+      618
+    ],
+    "かまくら上": [
+      1269,
+      463
+    ],
+    "左裾": [
+      1044,
+      690
+    ],
+    "右裾": [
+      1485,
+      664
+    ],
+    "奥・左": [
+      924,
+      642
+    ],
+    "奥・右": [
+      1666,
+      635
+    ],
+    "家・軒": [
+      1743,
+      536
+    ],
+    "家・屋根": [
+      1521,
+      316
+    ],
+    "杉": [
+      434,
+      548
+    ],
+    "稜線": [
+      726,
+      439
+    ],
+    "雪面": [
+      1080,
+      850
+    ],
+    "雪原と森": [
+      572,
+      663
+    ]
+  },
+  "scene_03_visual_review": "拡大目視で手前の行灯1つと奥の小さなかまくら2つの内側だけに灯りを確認。禁止事項は見当たらず。左1/3に家・かまくら・灯りなし。",
+  "portrait_crop": {
+    "x": 963,
+    "y": 0,
+    "width": 608,
+    "height": 1080,
+    "comment": "手前のかまくらと行灯が収まる。左右端に奥のかまくらの雪の一部が入る。"
+  },
+  "thumbnail_note": "本編とは別構図。指定の目安より大きく、かまくらの右裾が画面外。左の題字スペースと行灯は保持。",
+  "assets": [
+    {
+      "scene": 1,
+      "label": "雪の暮れ方",
+      "generated_at": "2026-12-31T14:51:31.053+09:00",
+      "prompt_sha256": "3b3b52449ffb6b43b9faf603515ced2206afb6e0509abffaa188b83be525801b",
+      "original": {
+        "path": "画像/生成直後/wave16_01_雪の暮れ方.png",
+        "sha256": "bd7c29f0568dfec9af768032e4789c48b8792f9b62ddced3520a4a9e94c6091f",
+        "width": 1672,
+        "height": 941,
+        "mean_luma": 147.682567,
+        "luma_lt_16_pct": 0.30203,
+        "luma_ge_250_pct": 0.000381
+      },
+      "png": {
+        "path": "画像/wave16_01_雪の暮れ方.png",
+        "sha256": "4ac1b20d0de2e25f14de67689184b795e1d94e633cad6d8e34e80d36d7571636",
+        "width": 1920,
+        "height": 1080,
+        "mean_luma": 56.990988,
+        "luma_lt_16_pct": 0.051698,
+        "luma_ge_250_pct": 0.0
+      },
+      "finished_at": "2026-12-31T14:57:39.275+09:00",
+      "shift_vs_scene_03": {
+        "max_px": 0.2659,
+        "min_correlation": 0.8925,
+        "regions": {
+          "行灯": {
+            "dx": -0.0007,
+            "dy": 0.2395,
+            "distance_px": 0.2395,
+            "correlation": 0.9896
+          },
+          "入口": {
+            "dx": 0.0324,
+            "dy": 0.0871,
+            "distance_px": 0.0929,
+            "correlation": 0.9449
+          },
+          "かまくら上": {
+            "dx": -0.0091,
+            "dy": 0.0958,
+            "distance_px": 0.0963,
+            "correlation": 0.9619
+          },
+          "左裾": {
+            "dx": 0.114,
+            "dy": 0.2296,
+            "distance_px": 0.2564,
+            "correlation": 0.9274
+          },
+          "右裾": {
+            "dx": -0.007,
+            "dy": 0.2374,
+            "distance_px": 0.2375,
+            "correlation": 0.9292
+          },
+          "奥・左": {
+            "dx": 0.0996,
+            "dy": 0.2466,
+            "distance_px": 0.2659,
+            "correlation": 0.8925
+          },
+          "奥・右": {
+            "dx": 0.0923,
+            "dy": 0.2022,
+            "distance_px": 0.2223,
+            "correlation": 0.9169
+          },
+          "家・軒": {
+            "dx": 0.004,
+            "dy": 0.1271,
+            "distance_px": 0.1271,
+            "correlation": 0.9421
+          },
+          "家・屋根": {
+            "dx": 0.0556,
+            "dy": 0.0782,
+            "distance_px": 0.096,
+            "correlation": 0.9665
+          },
+          "杉": {
+            "dx": -0.1625,
+            "dy": 0.1356,
+            "distance_px": 0.2117,
+            "correlation": 0.9236
+          },
+          "稜線": {
+            "dx": -0.0721,
+            "dy": 0.0689,
+            "distance_px": 0.0997,
+            "correlation": 0.9003
+          },
+          "雪面": {
+            "dx": -0.0077,
+            "dy": 0.0809,
+            "distance_px": 0.0812,
+            "correlation": 0.9792
+          },
+          "雪原と森": {
+            "dx": 0.0188,
+            "dy": 0.2517,
+            "distance_px": 0.2524,
+            "correlation": 0.9261
+          }
+        }
+      }
+    },
+    {
+      "scene": 2,
+      "label": "灯ともる頃",
+      "generated_at": "2026-12-31T14:51:58.649+09:00",
+      "prompt_sha256": "b03cfab952e3588bb95d74d2fca813b9be063aee234aa4643ecaf65155bdea14",
+      "original": {
+        "path": "画像/生成直後/wave16_02_灯ともる頃.png",
+        "sha256": "398d06634de20257b7b632fa2370e65de71357b24d587db905c5be279ab8d0cc",
+        "width": 1672,
+        "height": 941,
+        "mean_luma": 55.24642,
+        "luma_lt_16_pct": 9.080422,
+        "luma_ge_250_pct": 0.000254
+      },
+      "png": {
+        "path": "画像/wave16_02_灯ともる頃.png",
+        "sha256": "c72098a5bdfdb1fc9990929380670ebbb21f7fc73323ad3805df834daf279e80",
+        "width": 1920,
+        "height": 1080,
+        "mean_luma": 49.997602,
+        "luma_lt_16_pct": 0.185619,
+        "luma_ge_250_pct": 0.0
+      },
+      "finished_at": "2026-12-31T14:57:40.236+09:00",
+      "shift_vs_scene_03": {
+        "max_px": 0.1384,
+        "min_correlation": 0.9404,
+        "regions": {
+          "行灯": {
+            "dx": -0.0091,
+            "dy": 0.1013,
+            "distance_px": 0.1017,
+            "correlation": 0.9963
+          },
+          "入口": {
+            "dx": -0.0039,
+            "dy": 0.0541,
+            "distance_px": 0.0542,
+            "correlation": 0.9725
+          },
+          "かまくら上": {
+            "dx": -0.022,
+            "dy": -0.018,
+            "distance_px": 0.0285,
+            "correlation": 0.9737
+          },
+          "左裾": {
+            "dx": 0.0316,
+            "dy": 0.0812,
+            "distance_px": 0.0872,
+            "correlation": 0.9456
+          },
+          "右裾": {
+            "dx": -0.0389,
+            "dy": 0.0836,
+            "distance_px": 0.0922,
+            "correlation": 0.9492
+          },
+          "奥・左": {
+            "dx": -0.0458,
+            "dy": 0.1306,
+            "distance_px": 0.1384,
+            "correlation": 0.9584
+          },
+          "奥・右": {
+            "dx": -0.0439,
+            "dy": 0.0823,
+            "distance_px": 0.0933,
+            "correlation": 0.9708
+          },
+          "家・軒": {
+            "dx": -0.0214,
+            "dy": 0.0151,
+            "distance_px": 0.0262,
+            "correlation": 0.9591
+          },
+          "家・屋根": {
+            "dx": -0.0352,
+            "dy": -0.0624,
+            "distance_px": 0.0717,
+            "correlation": 0.9759
+          },
+          "杉": {
+            "dx": -0.0877,
+            "dy": 0.0051,
+            "distance_px": 0.0878,
+            "correlation": 0.9628
+          },
+          "稜線": {
+            "dx": -0.0476,
+            "dy": -0.0215,
+            "distance_px": 0.0522,
+            "correlation": 0.9404
+          },
+          "雪面": {
+            "dx": -0.0076,
+            "dy": 0.0799,
+            "distance_px": 0.0803,
+            "correlation": 0.985
+          },
+          "雪原と森": {
+            "dx": -0.046,
+            "dy": 0.0845,
+            "distance_px": 0.0962,
+            "correlation": 0.9625
+          }
+        }
+      }
+    },
+    {
+      "scene": 3,
+      "label": "かまくらの夜",
+      "generated_at": "2026-12-31T14:49:53.085+09:00",
+      "prompt_sha256": "406e42271a2436a3a16fe1ef05a4a90e419c15cbfaa09f0b153109449bc96fba",
+      "original": {
+        "path": "画像/生成直後/wave16_03_かまくらの夜.png",
+        "sha256": "de4401689cf62de83715966b0424e4e05ba2a3094f7cf8e4136139fbe12a7ca4",
+        "width": 1672,
+        "height": 941,
+        "mean_luma": 79.720074,
+        "luma_lt_16_pct": 4.423931,
+        "luma_ge_250_pct": 0.000699
+      },
+      "png": {
+        "path": "画像/wave16_03_かまくらの夜.png",
+        "sha256": "d53dd8cf7cc2d48599bcb26ceb81aeec967b92d5708bd38feacad16ab27e97bf",
+        "width": 1920,
+        "height": 1080,
+        "mean_luma": 43.990352,
+        "luma_lt_16_pct": 2.022714,
+        "luma_ge_250_pct": 0.0
+      },
+      "finished_at": "2026-12-31T14:57:38.293+09:00",
+      "shift_vs_scene_03": {
+        "max_px": 0.0,
+        "min_correlation": 1.0,
+        "regions": {
+          "行灯": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "入口": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "かまくら上": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "左裾": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "右裾": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "奥・左": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "奥・右": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "家・軒": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "家・屋根": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "杉": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "稜線": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "雪面": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          },
+          "雪原と森": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "distance_px": 0.0,
+            "correlation": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scene": 4,
+      "label": "夜更けの雪あかり",
+      "generated_at": "2026-12-31T14:52:25.363+09:00",
+      "prompt_sha256": "238ad6730c64881a10b8f085de3554222aab0a6fd38c2f7ffc3f910670541ffd",
+      "original": {
+        "path": "画像/生成直後/wave16_04_夜更けの雪あかり.png",
+        "sha256": "1fa75e6121c1aabd29871eab450285e094d1629adb8725a73874583b5f5a3c53",
+        "width": 1672,
+        "height": 941,
+        "mean_luma": 37.018368,
+        "luma_lt_16_pct": 12.057251,
+        "luma_ge_250_pct": 0.0
+      },
+      "png": {
+        "path": "画像/wave16_04_夜更けの雪あかり.png",
+        "sha256": "7918010fd12f1933b82a7f67c0ee142693a3b762569bb4a05893fc720fe8aec0",
+        "width": 1920,
+        "height": 1080,
+        "mean_luma": 39.001106,
+        "luma_lt_16_pct": 4.86521,
+        "luma_ge_250_pct": 0.0
+      },
+      "finished_at": "2026-12-31T14:57:41.200+09:00",
+      "shift_vs_scene_03": {
+        "max_px": 0.231,
+        "min_correlation": 0.924,
+        "regions": {
+          "行灯": {
+            "dx": 0.0001,
+            "dy": 0.1497,
+            "distance_px": 0.1497,
+            "correlation": 0.9935
+          },
+          "入口": {
+            "dx": 0.0179,
+            "dy": 0.1107,
+            "distance_px": 0.1121,
+            "correlation": 0.9683
+          },
+          "かまくら上": {
+            "dx": -0.0095,
+            "dy": 0.0592,
+            "distance_px": 0.0599,
+            "correlation": 0.9683
+          },
+          "左裾": {
+            "dx": 0.0412,
+            "dy": 0.1452,
+            "distance_px": 0.1509,
+            "correlation": 0.9302
+          },
+          "右裾": {
+            "dx": -0.0574,
+            "dy": 0.1578,
+            "distance_px": 0.1679,
+            "correlation": 0.9339
+          },
+          "奥・左": {
+            "dx": -0.0291,
+            "dy": 0.1467,
+            "distance_px": 0.1496,
+            "correlation": 0.9665
+          },
+          "奥・右": {
+            "dx": -0.0071,
+            "dy": 0.1139,
+            "distance_px": 0.1141,
+            "correlation": 0.9777
+          },
+          "家・軒": {
+            "dx": -0.0351,
+            "dy": 0.0538,
+            "distance_px": 0.0643,
+            "correlation": 0.9511
+          },
+          "家・屋根": {
+            "dx": -0.164,
+            "dy": -0.1627,
+            "distance_px": 0.231,
+            "correlation": 0.9649
+          },
+          "杉": {
+            "dx": -0.1561,
+            "dy": 0.0506,
+            "distance_px": 0.1641,
+            "correlation": 0.9491
+          },
+          "稜線": {
+            "dx": -0.0813,
+            "dy": 0.0153,
+            "distance_px": 0.0828,
+            "correlation": 0.924
+          },
+          "雪面": {
+            "dx": -0.0024,
+            "dy": 0.0553,
+            "distance_px": 0.0554,
+            "correlation": 0.9868
+          },
+          "雪原と森": {
+            "dx": -0.0876,
+            "dy": 0.1451,
+            "distance_px": 0.1695,
+            "correlation": 0.9467
+          }
+        }
+      }
+    },
+    {
+      "scene": 5,
+      "label": "未明のかまくら",
+      "generated_at": "2026-12-31T14:52:58.146+09:00",
+      "prompt_sha256": "fbbd35b3ff7ed490fbe6b23196a9fbcfeffe2cbc40313c8827b91c6a670bad87",
+      "original": {
+        "path": "画像/生成直後/wave16_05_未明のかまくら.png",
+        "sha256": "0b0bf7937fa7b563421d08007bc89aa81631f934d88e727e58d89864a010e009",
+        "width": 1672,
+        "height": 941,
+        "mean_luma": 85.443064,
+        "luma_lt_16_pct": 2.064064,
+        "luma_ge_250_pct": 0.0
+      },
+      "png": {
+        "path": "画像/wave16_05_未明のかまくら.png",
+        "sha256": "3c44ab7159075c09684c31c33bb71e25981108dff9217babb5db290172317ad5",
+        "width": 1920,
+        "height": 1080,
+        "mean_luma": 45.008449,
+        "luma_lt_16_pct": 1.150415,
+        "luma_ge_250_pct": 0.0
+      },
+      "finished_at": "2026-12-31T14:57:42.128+09:00",
+      "shift_vs_scene_03": {
+        "max_px": 0.2096,
+        "min_correlation": 0.8973,
+        "regions": {
+          "行灯": {
+            "dx": -0.0111,
+            "dy": 0.1033,
+            "distance_px": 0.1039,
+            "correlation": 0.9959
+          },
+          "入口": {
+            "dx": 0.0193,
+            "dy": 0.0302,
+            "distance_px": 0.0358,
+            "correlation": 0.9783
+          },
+          "かまくら上": {
+            "dx": -0.0044,
+            "dy": 0.0398,
+            "distance_px": 0.04,
+            "correlation": 0.9564
+          },
+          "左裾": {
+            "dx": 0.0597,
+            "dy": 0.2009,
+            "distance_px": 0.2096,
+            "correlation": 0.9082
+          },
+          "右裾": {
+            "dx": 0.0003,
+            "dy": 0.1779,
+            "distance_px": 0.1779,
+            "correlation": 0.914
+          },
+          "奥・左": {
+            "dx": 0.001,
+            "dy": 0.1093,
+            "distance_px": 0.1093,
+            "correlation": 0.9815
+          },
+          "奥・右": {
+            "dx": 0.0226,
+            "dy": 0.0618,
+            "distance_px": 0.0658,
+            "correlation": 0.9892
+          },
+          "家・軒": {
+            "dx": 0.0228,
+            "dy": 0.0671,
+            "distance_px": 0.0708,
+            "correlation": 0.9322
+          },
+          "家・屋根": {
+            "dx": 0.0741,
+            "dy": 0.1161,
+            "distance_px": 0.1377,
+            "correlation": 0.9537
+          },
+          "杉": {
+            "dx": -0.1629,
+            "dy": 0.0557,
+            "distance_px": 0.1722,
+            "correlation": 0.9171
+          },
+          "稜線": {
+            "dx": -0.0561,
+            "dy": -0.0046,
+            "distance_px": 0.0563,
+            "correlation": 0.8973
+          },
+          "雪面": {
+            "dx": 0.0045,
+            "dy": 0.0296,
+            "distance_px": 0.0299,
+            "correlation": 0.9916
+          },
+          "雪原と森": {
+            "dx": -0.0631,
+            "dy": 0.1583,
+            "distance_px": 0.1704,
+            "correlation": 0.9327
+          }
+        }
+      }
+    },
+    {
+      "scene": "thumbnail",
+      "label": "サムネ専用",
+      "generated_at": "2026-12-31T14:58:12.006+09:00",
+      "prompt_sha256": "7a4342f6d96d092dfd2e078bfd1ef26de191f920cb4cdcfb89e6a431fd69ecea",
+      "original": {
+        "path": "画像/生成直後/wave16_サムネ_v1.png",
+        "sha256": "b1428ff3502c664484925aeb643e8df4d22effed7e466cf76d78149dbf57e158",
+        "width": 1672,
+        "height": 941,
+        "mean_luma": 55.439384,
+        "luma_lt_16_pct": 21.591036,
+        "luma_ge_250_pct": 0.000445
+      },
+      "png": {
+        "path": "画像/wave16_サムネ_v1.png",
+        "sha256": "4a251639cac9ced637764b392703c5de87682a8d31c815279af8336a5813319a",
+        "width": 1920,
+        "height": 1080,
+        "mean_luma": 58.320531,
+        "luma_lt_16_pct": 13.133825,
+        "luma_ge_250_pct": 0.000579
+      },
+      "finished_at": "2026-12-31T14:58:26.700+09:00",
+      "shift_vs_scene_03": null,
+      "left_third_median_168": 19.0
+    }
+  ]
+}
