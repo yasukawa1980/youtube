@@ -1,0 +1,57 @@
+{
+  "version": "DOYO14 v03",
+  "images": [
+    {
+      "output": "10_v03.png",
+      "source": "v01/元絵/10.png",
+      "prompt": "Use case: precise-object-edit. A single widescreen 16:9 cinematic film still for a gentle Japanese family story. Redo the hands in this shot to fix exaggerated scale, anatomy and finger length. Reframe from further away with a normal lens so we see more of BOTH long sleeves, on the same focal plane, the pair of joined hands together take up ONLY the central quarter to third of the picture. The tender, ordinary gesture of walking with grandma: a Japanese girl aged about 8 on left, mustard cotton sleeve, holding hands palm to palm with her petite elderly Japanese grandmother on right, indigo sleeve. The child's right hand and grandmother's left hand meet in a relaxed handshake-like walking clasp, grandma's fingers naturally curled protectively over the girl's smaller palm. Adult hand ONLY 25 percent larger than the child's. Slim, fine-boned old woman's small hand, slender short fingers naturally bent, realistic wrinkles. NO isolated long extended fingers, no index finger grip, no interlaced fingers. Both wrists clearly connected to forearms. No extra digits. Keep the original rural background of rapeseed flowers and blurred thatched village homes, golden rim light, muted rose and violet sunset, film grain, mood, realism, colors and the two fabrics. Hands only, do not show faces. No text, no writing, no watermark."
+    },
+    {
+      "output": "19_v03.png",
+      "source": "v01/元絵/19.png",
+      "prompt": "Use case: precise-object-edit. One full-bleed widescreen 16:9 photographic film still. Same two people in the same clothes, walking away together, same composition and moon and village at blue hour. Fix the elderly woman's hair so there is absolutely no confusion about her being bareheaded. Make the two walkers a little closer to the camera so we can really see the hair texture; feet remain visible. Both small in the landscape, the woman should occupy 34 percent of frame height. She tilts her head to her left a little to look affectionately down at her granddaughter walking next to her. Her left ear and a thin sliver of cheek are clearly visible. Her hair is soft natural dark charcoal with wispy silver streaks and individual flyaways. Several grey loose strands over her ear and along her neck, naturally parted strands swept back into one small open-textured loose low chignon at nape, irregular silhouette, not a uniform dome. No headwear of any sort, no headband, no cap, no brim, no scarf, no highlights outlining the head. The little girl's dark bob, russet trousers, mustard coat and black boots remain. Grandmother in indigo jacket. Their inner hands holding. Keep the moon high in the right, same distant mountains, fields of yellow flowers and glowing traditional farmhouse windows and delicate evening haze. Camera behind them. Preserve an unposed realistic cinematic softness, quiet, richly detailed, no text."
+    },
+    {
+      "output": "07_v03.png",
+      "source": "v01/元絵/07.png",
+      "prompt": "Use case: precise-object-edit. Create a single full-bleed 16:9 cinematic live-action film still. Fix the child's eye line by turning the SAME little girl's whole head further to her right into a clean side profile facing screen RIGHT. Only ONE eye should be visible. Let the whole face tilt up gently towards the moon offscreen rather than rotating the eye upward. Her one visible eye looks naturally straight ahead relative to her face. Natural centered dark brown iris framed by relaxed lids, tiny catchlight, subtle warm smile. Preserve the moment of delighted discovery. Keep her bent slightly and resting hands on her knees, same mustard woven jacket, red floral trousers, black bob and bangs, same identity, same black boots, gold rapeseed flowers, countryside thatched house on the right and soft hazy Japanese pink lavender twilight. Camera a little further back to leave clear sky for headroom above her hair and leave the house on the right. Delicate photoreal linen texture and hair in rim light, cinematic realism. No visible moon, text, props, other people, or graphics."
+    },
+    {
+      "output": "18b_v03.png",
+      "source": "18_v03.png（v02動画素材S23の76Fを抽出）",
+      "prompt": "Use case: precise-object-edit. Reframe this same film scene as an unposed medium two-shot seen from a little further away, 16:9 cinematic. Grandmother and granddaughter at the same eye level sharing an infectious smile at a funny family joke, with a full arm's length between them. Each has a relaxed smile and smiling eyes, grandma's lips lightly closed, no stray artifacts near the mouth. Leave a very clear gap of sky and distant village between their profiles, showing two complete separate heads in profile with space above the hair. Young girl on left with her familiar bob and mustard coat. On the right, the petite Japanese grandmother with fine grey hair in a loose natural bun, deep indigo work jacket, pink inner collar, crouching at the girl's level. Preserve their identities, clothes, and the warm, rosy dusk lighting and family mood. The grandmother's posture is upright, backs straight. Behind them the same soft distant mountains, village, yellow flowers and afterglow at sunset. Natural photographic texture and fine film grain. No text, no extra people, no touching."
+    }
+  ],
+  "service": "DomoAI 2.5 Relax 16:9 720p 10s 音声オフ 透かしなし",
+  "balance": {
+    "before": [
+      2200,
+      0
+    ],
+    "after": [
+      2200,
+      0
+    ],
+    "individual": "未確認"
+  },
+  "scenes": [
+    {
+      "scene": 12,
+      "image": "07_v03.png",
+      "job": "0e4f522b-d5e7-4424-a666-85bb9a765053",
+      "prompt": "Locked camera. Profile throughout. She stays in this exact pose, hands on knees, softly smiling, gazing steadily at one fixed point in the upper right. Just a subtle breath, a few loose hairs moving slowly in the breeze and very slight motion in the flowers. Keep her eye steady and clear. No head turns, jumping or speaking."
+    },
+    {
+      "scene": 23,
+      "image": "18b_v03.png",
+      "job": "f27ab21f-df72-4104-ae21-1cf39f927462",
+      "prompt": "Locked medium shot. Grandmother and granddaughter remain seated far apart, smiling at each other. Their smiles blossom into soft natural laughter, cheeks lifting, shoulders moving gently. They lean back slightly. Maintain the wide empty gap of scenery between their profiles throughout. Never move closer, no physical contact, no talking. Preserve identity and clothing."
+    },
+    {
+      "scene": 26,
+      "image": "19_v03.png",
+      "job": "4f41ca36-9da5-468f-b0e5-00592b3195e5",
+      "prompt": "Quiet landscape of a Japanese village at dusk. The two figures walk slowly away along the footpath, hand in hand. Preserve the loose grey hair bun exactly as in the reference. A breeze moves the yellow flowers. Locked tripod, moon and mountains stay still."
+    }
+  ]
+}
