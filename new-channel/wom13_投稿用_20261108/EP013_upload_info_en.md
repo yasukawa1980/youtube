@@ -53,6 +53,8 @@ https://id.rijksmuseum.nl/2001905
 Adolphe Mouilleron, after Rembrandt, La ronde de nuit, 19th century — Rijksmuseum, Amsterdam, RP-P-1896-A-19326 (Public Domain).
 https://id.rijksmuseum.nl/200398943
 
+The thumbnail shows a detail of Rembrandt’s The Night Watch (Rijksmuseum, Amsterdam, SK-C-5).
+
 Voice: Kokoro / Heart (af_heart)
 Music: QO_THEME_A02 / Suno.
 Narration uses synthetic speech.
