@@ -1,0 +1,60 @@
+{
+  "automation_id": "youtube-2",
+  "date_jst": "2027-01-01",
+  "scheduled_date_jst": "2027-01-01",
+  "collection_date_jst": "2027-01-01",
+  "report_date_basis": "scheduled_run_date",
+  "heartbeat_at_utc": "2027-01-01T12:02:59.552Z",
+  "status": "completed_with_limitations",
+  "completed_at_utc": "2027-01-01T12:15:46.426274+00:00",
+  "original_channel": "Whispers of Japan",
+  "original_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restored_channel": "Whispers of Japan",
+  "restored_channel_id": "UCx4mLEohO3XCVxZajUynLzw",
+  "restoration_verified": true,
+  "restored_at_utc": "2027-01-01T12:07:59.079Z",
+  "final_selection_verified_at_utc": "2027-01-01T12:10:23.241Z",
+  "channel_switch_performed": true,
+  "restoration_evidence": [
+    "original-channel.txt",
+    "restoration.txt",
+    "restoration.png",
+    "final-channel-selection.txt"
+  ],
+  "raw_sources_location": "/private/tmp/youtube-analytics-2027-01-01",
+  "analysis_tab_ids": [
+    "604617971"
+  ],
+  "user_tabs_changed": false,
+  "studio_content_settings_or_publication_changes": false,
+  "authentication_actions_performed": false,
+  "source_files_count": 27,
+  "main_screenshot_count": 16,
+  "supplemental_latest_video_source_count": 4,
+  "supplemental_latest_video_screenshot_count": 4,
+  "total_analytics_source_count": 31,
+  "restoration_screenshot_count": 1,
+  "official_issue_source": "official-shorts-issue.txt",
+  "unresolved_failures": [],
+  "comparison_basis": {
+    "date_jst": "2026-12-31",
+    "gap_days": 1,
+    "previous_attempt_date_jst": "2026-12-31",
+    "previous_attempt_status": "completed_with_limitations",
+    "intervening_missing_dates": [],
+    "note": "12/31の記録と重複する移動窓を比較。7日窓から12/24が外れ12/31が入り、28日窓から12/3が外れ12/31が入る。差を当日実績や施策効果とは扱わない。Studio集計日のタイムゾーンは未確認。"
+  },
+  "notification_decision": "NOTIFY",
+  "notification_reason": [
+    "IRO7日長尺3.4→15.2時間、検索経由142回・13.2時間。",
+    "お正月本編は公開約14時間153回・12.1時間、検索88.9%。季節の検索語を同条件比較の新規候補として記録。",
+    "Whispers48時間1222回は前日ほぼ同水準。二番線は公開後367エンゲージ・平均19秒・継続35.2%、維持率グラフが反映。",
+    "両チャンネル取得・元選択復帰。記録だけでStudio変更はなく、ユーザー操作不要。"
+  ],
+  "new_recommendations_count": 1,
+  "existing_recommendations_revalidated_count": 2,
+  "existing_recommendations_updated_count": 0,
+  "total_recommendations_count": 3,
+  "user_action_required": false,
+  "automation_should_remain_active": true
+}
